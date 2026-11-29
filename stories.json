@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-nov-29-pm",
+      "title": "Nov 29 1 PM run: no qualifying new stories; nothing held or scheduled",
+      "event": null,
+      "first_reported": "2026-11-29",
+      "people": [],
+      "facts": [
+        "Sweep since 9 AM Nov 29 (UFC, PFL, ONE, bookings, injuries, signings/releases, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings; no UFC event Nov 28, so no results carousel",
+        "Skipped (unranked, not a star): Baisangur Susurkaev out of his UFC 335 main-card bout vs. Damian Pinas with an injury (his own Instagram, via SI/MMA Mania, Nov 28 evening); no replacement named",
+        "Skipped (camp feature, not news; aggregator via Bloody Elbow): Israel Adesanya finishes first camp outside City Kickboxing ahead of Dec 5 vs. Magomedov",
+        "Old: Superlek vacated ONE flyweight kickboxing title (ACL, Sep 2026)",
+        "Still held: Nickal vs. Pyfer (no Joe Pyfer photo in Drive)",
+        "No new files in Gemini Images or Sketch Videos; Metricool waiting: only the user's Pereira vs Anderson Silva ball-battle Reel (Nov 29 3:30 PM)",
+        "Reels views (IGRE23, Nov 20-28) unchanged: 50, 127, 130, 84, 216, 83, 83, 110, 81, 158, 154, 64; no clear recovery",
+        "Day count Nov 29: 0 automated news posts"
+      ],
+      "sources": [
+        "https://www.si.com/fannation/mma/news/ufc-335-loses-main-card-fight-injury-2-weeks-last-ufc-event",
+        "https://wisevoter.com/world/2026/11/29/adesanya-new-camp-magomedov-ufc-saudi-arabia"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-nov-29-am",
       "title": "Nov 29 9 AM run: no qualifying new stories; nothing held or scheduled",
       "event": null,
