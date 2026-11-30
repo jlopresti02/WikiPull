@@ -2,6 +2,25 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-nov-30-6pm",
+      "title": "Nov 30 6 PM run: no qualifying new stories; nothing held or scheduled",
+      "event": null,
+      "first_reported": "2026-11-30",
+      "people": [],
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings/releases, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings",
+        "Skipped (routine, unranked prospect): Damian Pinas gets a new UFC 335 opponent after Susurkaev's exit (MMA Junkie via Yahoo)",
+        "Already in ledger/old: Maycee Barber out of UFC 335; Aspinall vacating (Sept); Christian Lee ONE title vacated; Ulberg stripping talk",
+        "Still held: Nickal vs. Pyfer (no Joe Pyfer photo in Drive); no new files in Gemini Images or Sketch Videos; Metricool: nothing waiting",
+        "Reels views (IGRE23, Nov 24-29): 84, 84, 217, 89, 134, 134, 104, 128; flat, no clear recovery",
+        "Day count Nov 30: 0 automated news posts"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/damian-pinas-gets-ufc-335-185343031.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-nov-30-pm",
       "title": "Nov 30 1 PM run: no qualifying new stories; nothing held or scheduled",
       "event": null,
