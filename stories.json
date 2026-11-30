@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-nov-30-pm",
+      "title": "Nov 30 1 PM run: no qualifying new stories; nothing held or scheduled",
+      "event": null,
+      "first_reported": "2026-11-30",
+      "people": [],
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings",
+        "Skipped (interview/quote, doesn't qualify): Aljamain Sterling says he needs new tricks to keep up (Yahoo)",
+        "Skipped (callout, no booking): UFC prospect volunteers for Cody Garbrandt's farewell fight (Yahoo)",
+        "Skipped (opinion piece): ex-UFC fighter on cutting the roster (Yahoo)",
+        "Already in ledger/old: UFC 335 withdrawals (Susurkaev, Veretennikov), UFC Dallas / early-2027 schedule",
+        "Still held: Nickal vs. Pyfer (no Joe Pyfer photo in Drive); no new files in Gemini Images or Sketch Videos; Metricool: nothing waiting",
+        "Reels views (IGRE23, Nov 26-30): 128, 104, 134, 134, 89, 217; flat, no clear recovery",
+        "Day count Nov 30: 0 automated news posts"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/old-dog-aljamain-sterling-admits-134124309.html",
+        "https://sports.yahoo.com/mma/articles/rising-ufc-prospect-throws-name-153035691.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-nov-30-am",
       "title": "Nov 30 9 AM run: no qualifying new stories; nothing held or scheduled",
       "event": null,
