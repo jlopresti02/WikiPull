@@ -2,6 +2,26 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-nov-29-10pm",
+      "title": "Nov 29 10 PM run: no qualifying new stories; nothing held or scheduled",
+      "event": null,
+      "first_reported": "2026-11-29",
+      "people": [],
+      "facts": [
+        "Sweep since 6 PM Nov 29 (UFC, PFL, ONE, bookings, injuries, signings/releases, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings",
+        "Skipped (coach quote, not news): Carlos Ulberg's coach says he isn't worried about the UFC stripping him (Heavy)",
+        "Already in ledger/old: Susurkaev out of UFC 335 (no replacement for Damian Pinas named yet); Adesanya vs. Magomedov / Garry vs. Amosov (Dec 5 Riyadh)",
+        "Still held: Nickal vs. Pyfer (no Joe Pyfer photo in Drive)",
+        "No new files in Gemini Images or Sketch Videos; Metricool: nothing waiting",
+        "Reels views (IGRE23, Nov 22-28, newest first): 50, 127, 130, 84, 216, 83, 83, 110, 81, 158; no new Reels, no clear recovery",
+        "Day count Nov 29: 0 automated news posts"
+      ],
+      "sources": [
+        "https://heavy.com/sports/ufc/coach-not-worried-stripping-carlos-ulberg/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-nov-29-6pm",
       "title": "Nov 29 6 PM run: no qualifying new stories; nothing held or scheduled",
       "event": null,
