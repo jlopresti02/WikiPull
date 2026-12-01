@@ -33,6 +33,28 @@
       "held_for_photo": true
     },
     {
+      "id": "misc-dec-1-pm",
+      "title": "Dec 1 1 PM run: no qualifying new stories; nothing held or scheduled; Sekihara still held for photo",
+      "event": null,
+      "first_reported": "2026-12-01",
+      "people": [],
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings/releases, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings",
+        "Skipped (no withdrawal, fight still on): Charles Oliveira shown with a cut/bandage ahead of UFC 335 vs. Diego Lopes (MMA Mania, Yahoo)",
+        "Skipped (talk): Ian Machado Garry calls Prates vs. Morales a 'fake' title fight (Bloody Elbow)",
+        "Already in ledger/old: Ewert replaces Susurkaev vs. Pinas (UFC 335); Adesanya vs. Magomedov (Dec 5); Mike Perry re-signing; Yair Rodriguez vs. Steve Garcia UFC Dallas (Nov)",
+        "Still held: Sho Sekihara death (no photo), Nickal vs. Pyfer (no Joe Pyfer photo); no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's Prochazka vs. Bisping ball-battle Reel at 3:30 PM (manual, doesn't count)",
+        "Reels views (IGRE23, Nov 24-Dec 1): 71, 135, 105, 142, 134, 90, 218, 84, 84; flat, no clear recovery",
+        "Day count Dec 1: 0 automated news posts"
+      ],
+      "sources": [
+        "https://www.mmamania.com/ufc-news/489217/charles-oliveira-cut-ufc-335-headliner-against-diego-lopes",
+        "https://bloodyelbow.com/2026/12/01/ian-machado-garry-comments-on-fake-title-fight-between-carlos-prates-and-michael-morales/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-1-am",
       "title": "Dec 1 9 AM run: Sekihara death held for photo; nothing scheduled",
       "event": null,
