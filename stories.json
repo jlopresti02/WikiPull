@@ -2,6 +2,36 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "cro-cop-comeback-vs-moeil-fnc-37",
+      "title": "Mirko Cro Cop, 52, comes out of retirement to fight Hatef Moeil at FNC 37",
+      "event": "FNC 37",
+      "first_reported": "2026-12-01",
+      "people": [
+        "Mirko Cro Cop",
+        "Hatef Moeil"
+      ],
+      "facts": [
+        "Fight Nation Championship officially announced Cro Cop vs. Hatef Moeil on Dec 1, heavyweight, FNC 37, Feb 6, 2027",
+        "Cro Cop last fought Feb 16, 2019 (dec. win over Roy Nelson, Bellator 216), revealed a stroke in March 2019 and retired; says follow-up MRIs show full recovery and it's not about money",
+        "Moeil: 40, 17-5, former FNC heavyweight champion, lost the title to Darko Stosic at FNC 33 (Sept 2026)",
+        "Cro Cop: 38-11-2 (1 NC), 2006 PRIDE Openweight GP and 2016 RIZIN Openweight GP winner",
+        "Qualifies as a fight announcement with a star (legend); regular Reel, v2"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/mirko-cro-cop-returns-52-174302865.html",
+        "https://sports.yahoo.com/mma/articles/mma-legend-booked-return-eight-152038430.html",
+        "https://www.bjpenn.com/mma-news/mirko-cro-cop/mirko-cro-cop-2027-comeback-fight/"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-01-1815-cro-cop-back-at-52",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
+    },
+    {
       "id": "sho-sekihara-dies-after-rizin-55",
       "title": "RIZIN fighter Sho Sekihara dies after injury at RIZIN 55",
       "event": "RIZIN 55",
@@ -31,6 +61,25 @@
         }
       ],
       "held_for_photo": true
+    },
+    {
+      "id": "misc-dec-1-6pm",
+      "title": "Dec 1 6 PM run: Cro Cop comeback booked; Sekihara still held for photo",
+      "event": null,
+      "first_reported": "2026-12-01",
+      "people": [],
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): one qualifying story, Cro Cop vs. Moeil at FNC 37",
+        "Skipped (non-star bout change): Mario Pinto vs. Serghei Spivac reportedly off UFC Riyadh Dec 5 (MMA Junkie via F4W), no reason given",
+        "Already in ledger/old: Merab vs. Kenzo Bijong RAF 16 (Nov 16), Kade Ruotolo vs. Ok Rae Yoon, UFC 335 changes",
+        "Still held: Sho Sekihara death (no photo), Nickal vs. Pyfer (no Joe Pyfer photo); no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: nothing before this run",
+        "Day count Dec 1: 1 automated news post (Cro Cop, 7 PM)"
+      ],
+      "sources": [
+        "https://www.newsbreak.com/f4wonline-360490534/5040365796439-ufc-saudi-arabia-fight-canceled"
+      ],
+      "posts": []
     },
     {
       "id": "misc-dec-1-pm",
