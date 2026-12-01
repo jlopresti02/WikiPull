@@ -15,7 +15,8 @@
         "Cro Cop last fought Feb 16, 2019 (dec. win over Roy Nelson, Bellator 216), revealed a stroke in March 2019 and retired; says follow-up MRIs show full recovery and it's not about money",
         "Moeil: 40, 17-5, former FNC heavyweight champion, lost the title to Darko Stosic at FNC 33 (Sept 2026)",
         "Cro Cop: 38-11-2 (1 NC), 2006 PRIDE Openweight GP and 2016 RIZIN Openweight GP winner",
-        "Qualifies as a fight announcement with a star (legend); regular Reel, v2"
+        "Qualifies as a fight announcement with a star (legend); regular Reel, v2",
+        "First Hatef Moeil cutout picked a headless bystander from a KSW weigh-in photo; source cropped to Moeil and re-rendered before scheduling"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/mirko-cro-cop-returns-52-174302865.html",
@@ -27,7 +28,9 @@
           "post": "2026-12-01-1815-cro-cop-back-at-52",
           "kind": "new",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "scheduled_for": "2026-12-01T19:00:00-05:00",
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-65862673751650784"
         }
       ]
     },
