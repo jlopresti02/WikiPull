@@ -1,17 +1,28 @@
-Searching Wikimedia Commons for: Sho Sekihara
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
-Searching Wikimedia Commons for: Sekihara Sho
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
+Searching Wikimedia Commons for: Mirko Cro Cop
+  saved images/mirko-cro-cop/01-mirko-cro-cop.png  [CC BY 3.0]
+  saved images/mirko-cro-cop/02-mirko-cro-cop-vs-pat-barry-ufc-115.jpg  [CC BY 3.0]
+Done: 2 image(s) saved.
+[0;93m2026-12-01 23:07:30.670537403 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Using background-removal model: birefnet-portrait
+  cutout images/mirko-cro-cop/cutouts/01-mirko-cro-cop.png
+  cutout images/mirko-cro-cop/cutouts/02-mirko-cro-cop-vs-pat-barry-ufc-115.png
+Done: 2 new cutout(s).
+Searching Wikimedia Commons for: Hatef Moeil
+  saved images/hatef-moeil/01-hatef-moeil.png  [CC BY-SA 4.0]
+Done: 1 image(s) saved.
+[0;93m2026-12-01 23:09:08.535800871 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Using background-removal model: birefnet-portrait
+  cutout images/hatef-moeil/cutouts/01-hatef-moeil.png
+Done: 1 new cutout(s).
 
-== 2026-12-01-0915-sekihara-dies.json
-$ fetch.py Sho Sekihara --count 5
-$ fetch.py Sekihara Sho --count 5
-Image: {'type': 'text'} -> none   headline: Sekihara Passes
-Rendered posts/2026-12-01-0915-sekihara-dies/post.png (none)
-Rendered posts/2026-12-01-0915-sekihara-dies/reel.mp4 (format serious)
+== 2026-12-01-1815-cro-cop-back-at-52.json
+$ fetch.py Mirko Cro Cop --count 5
+$ cutout.py /home/runner/work/WikiPull/WikiPull/images/mirko-cro-cop
+Image: {'type': 'fighter', 'name': 'Mirko Cro Cop'} -> fighter images/mirko-cro-cop/cutouts/01-mirko-cro-cop.png  headline: Back At 52
+v2 left: images/mirko-cro-cop/cutouts/01-mirko-cro-cop.png
+$ fetch.py Hatef Moeil --count 5
+$ cutout.py /home/runner/work/WikiPull/WikiPull/images/hatef-moeil
+v2 right: images/hatef-moeil/cutouts/01-hatef-moeil.png
+Music: music/sports/03-blood-sport-war.mp3 from 8.5s
+Rendered posts/2026-12-01-1815-cro-cop-back-at-52/post.png (fighter)
+Rendered posts/2026-12-01-1815-cro-cop-back-at-52/reel.mp4 (format v2)
