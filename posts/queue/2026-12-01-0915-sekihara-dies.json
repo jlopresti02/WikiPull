@@ -1,0 +1,27 @@
+{
+  "story_id": "sho-sekihara-dies-after-rizin-55",
+  "headline": "Sekihara Passes",
+  "format": "serious",
+  "visual": [
+    {"type": "fighter", "name": "Sho Sekihara"},
+    {"type": "fighter", "name": "Sekihara Sho"}
+  ],
+  "color": "#111111",
+  "caption": "RIZIN has announced the death of Japanese MMA fighter Sho Sekihara.\nSekihara was hospitalized after a TKO loss at RIZIN 55 in Tokyo on Nov. 8, where he was slammed on his head late in the fight. He reportedly had multiple surgeries and died on Nov. 29, per RIZIN's statement. His father said he hopes it leads to safer conditions for fighters in Japan.\n\nRest in peace, Sho Sekihara. 🙏",
+  "hashtags": ["MMANews", "MMA", "RIZIN", "RIZIN55", "ShoSekihara"],
+  "sources": ["RIZIN", "MMA Junkie", "Bloody Elbow"],
+  "serious": {
+    "tag": "MMA NEWS",
+    "kicker": "RIP",
+    "title": "RIZIN fighter Sho Sekihara has died",
+    "facts": [
+      "Hurt in a TKO loss at RIZIN 55 in Tokyo on Nov. 8",
+      "Slammed on his head late in the fight",
+      "Reportedly had multiple surgeries in hospital",
+      "Died Nov. 29, RIZIN announced"
+    ],
+    "closing": "Rest in peace, Sho Sekihara.",
+    "closing_sub": "Thoughts are with his family."
+  },
+  "reel": true
+}

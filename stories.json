@@ -2,6 +2,35 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "sho-sekihara-dies-after-rizin-55",
+      "title": "RIZIN fighter Sho Sekihara dies after injury at RIZIN 55",
+      "event": "RIZIN 55",
+      "first_reported": "2026-12-01",
+      "people": [
+        "Sho Sekihara"
+      ],
+      "facts": [
+        "RIZIN official statement: Sekihara, who fought at RIZIN 55 (LaLa arena TOKYO-BAY, Nov 8, 2026), died at 12:31 PM on Nov 29, 2026",
+        "Lost by TKO with about 4 seconds left after being slammed on his head; hospitalized, reportedly multiple surgeries (brain bleed per The Sun, via MMA Junkie)",
+        "Father hopes his death leads to improved fighter safety in Japanese MMA; family asks for privacy",
+        "Age reported inconsistently (33 in MMA Junkie headline, 35 in URL slugs); not used in post",
+        "Qualifies as major news (death in the sport); serious format; evening slot under reach recovery rules"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/sho-sekihara-dead-35-slam-130024951.html",
+        "https://bloodyelbow.com/2026/12/01/rizin-announce-the-passing-of-mma-fighter-sho-sekihara-after-he-was-hospitalized-following-recent-loss/",
+        "https://www.mmamania.com/international-mma-news-results/489258/japanese-mma-fighter-sho-sekihara-has-died-following-bad-rizin-55-slam-ko"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-01-0915-sekihara-dies",
+          "kind": "new",
+          "format": "reel",
+          "style": "serious"
+        }
+      ]
+    },
+    {
       "id": "misc-nov-30-10pm",
       "title": "Nov 30 10 PM run: no qualifying new stories; nothing held or scheduled",
       "event": null,
