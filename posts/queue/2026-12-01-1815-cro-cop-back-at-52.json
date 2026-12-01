@@ -1,0 +1,30 @@
+{
+  "story_id": "cro-cop-comeback-vs-moeil-fnc-37",
+  "headline": "Back At 52",
+  "visual": [
+    {"type": "fighter", "name": "Mirko Cro Cop"},
+    {"type": "fighter", "name": "Mirko Filipović"},
+    {"type": "fighter", "name": "Hatef Moeil"}
+  ],
+  "color": "#d2202f",
+  "caption": "MMA legend Mirko Cro Cop is coming out of retirement at 52 to fight Hatef Moeil.\nShould he fight, yes or no? 👇\n\nFight Nation Championship booked the heavyweight bout for FNC 37 on Feb. 6. Cro Cop last fought in 2019, beating Roy Nelson at Bellator before retiring after a stroke; he says follow-up scans show he has fully recovered.\n\n🔥 Hot take: PRIDE-era Cro Cop had the scariest left kick in MMA history.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "FNC", "FNC37", "MirkoCroCop", "CroCop"],
+  "sources": ["Athlon Sports", "MMA Knockout On SI", "BJPenn.com"],
+  "music_pool": "espn",
+  "question": "Should he fight?",
+  "hot_take": "PRIDE-era Cro Cop had the *scariest* left kick ever.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "FNC 37 · HEAVYWEIGHT",
+    "kicker": "OUT OF RETIREMENT",
+    "hook": "Cro Cop vs Moeil",
+    "left": [{"name": "Mirko Cro Cop"}, {"name": "Mirko Filipović"}],
+    "right": [{"name": "Hatef Moeil"}, {"name": "Roy Nelson"}],
+    "story": "Legend Mirko Cro Cop, 52, returns from a 2019 retirement to face ex-FNC champ Hatef Moeil.",
+    "chips": ["AGE 52", "FNC 37 · FEB 6", "LAST FIGHT 2019"],
+    "options": ["YES", "NO"],
+    "question": "Should he fight?"
+  }
+}
