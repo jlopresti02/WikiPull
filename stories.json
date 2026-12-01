@@ -14,7 +14,8 @@
         "Lost by TKO with about 4 seconds left after being slammed on his head; hospitalized, reportedly multiple surgeries (brain bleed per The Sun, via MMA Junkie)",
         "Father hopes his death leads to improved fighter safety in Japanese MMA; family asks for privacy",
         "Age reported inconsistently (33 in MMA Junkie headline, 35 in URL slugs); not used in post",
-        "Qualifies as major news (death in the sport); serious format; evening slot under reach recovery rules"
+        "Qualifies as major news (death in the sport); serious format; evening slot under reach recovery rules",
+        "Held for photo (Dec 1 9 AM): no Wikimedia or Drive photo of Sho Sekihara; rendered with no image, not scheduled. Post at the next evening slot if a Drive photo arrives"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/sho-sekihara-dead-35-slam-130024951.html",
@@ -28,7 +29,25 @@
           "format": "reel",
           "style": "serious"
         }
-      ]
+      ],
+      "held_for_photo": true
+    },
+    {
+      "id": "misc-dec-1-am",
+      "title": "Dec 1 9 AM run: Sekihara death held for photo; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-01",
+      "people": [],
+      "facts": [
+        "Sweep since 10 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): only new qualifying story was RIZIN's announcement of Sho Sekihara's death",
+        "Already in ledger/old: UFC 335 changes (Barber out, Susurkaev/Pinas, Ewert replacement), Adesanya vs. Magomedov (Dec 5), Anthony Smith charges dismissed",
+        "Still held: Nickal vs. Pyfer (no Joe Pyfer photo); no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's Prochazka vs. Bisping ball-battle Reel at 3:30 PM (manual, doesn't count)",
+        "Reels views (IGRE23, Nov 25-30): 84, 218, 90, 134, 142, 105, 135, 71; flat, no clear recovery",
+        "Day count Dec 1: 0 automated news posts"
+      ],
+      "sources": [],
+      "posts": []
     },
     {
       "id": "misc-nov-30-10pm",
