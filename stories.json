@@ -2,6 +2,54 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-2-pm",
+      "title": "Dec 2 1 PM run: Adesanya opponent swap (breaking); Sterling vs. Archuleta still held for evening",
+      "event": null,
+      "first_reported": "2026-12-02",
+      "people": [],
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): one qualifying story, Magomedov reportedly out / Kopylov reportedly in vs. Adesanya (breaking exception)",
+        "Old/already covered: Maycee Barber out of UFC 335 (Nov 5); O'Malley vs. Marlon Moraes RAF 16 (Nov 20); Nickal vs. Romero RAF 16",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's manual Strickland/Jones Reel at 3:30 PM (not counted)",
+        "Still held for evening: sterling-vs-archuleta-raf-16"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
+      "id": "adesanya-magomedov-out-kopylov-in-ufc-saudi-arabia",
+      "title": "Shara Magomedov reportedly out of UFC Saudi Arabia main event; Roman Kopylov reportedly replaces him vs. Israel Adesanya",
+      "people": [
+        "Israel Adesanya",
+        "Roman Kopylov",
+        "Sharabutdin Magomedov"
+      ],
+      "event": "UFC Saudi Arabia: Adesanya vs. Magomedov (Dec 5, Riyadh)",
+      "first_reported": "2026-12-02",
+      "facts": [
+        "Dec 2: Vestnik MMA first reported Adesanya vs. Magomedov was highly unlikely to happen, then (via Dvoechka MMA) that Magomedov withdrew for health reasons; Roman Kopylov reportedly steps in (SI / MMA Knockout, 17:32 UTC; AgentMMA 14:33 UTC; Sovsport, vRINGe, Ridus)",
+        "Not confirmed by the UFC at time of posting; caption worded as a report",
+        "Main event falling apart 3 days out with a star (Adesanya): BREAKING-NEWS EXCEPTION used on the 1 PM run (posted in the next open slot instead of holding for 7 PM)",
+        "Earlier ledger: adesanya-signs-bout-agreement-return (Izzy vs Shara official Nov 8); kopylov-tkos-gautier-ufc-332",
+        "Update to watch for: UFC official confirmation, or Garry vs. Amosov promoted to main event if no replacement"
+      ],
+      "sources": [
+        "https://www.si.com/fannation/mma/news/ufc-saudi-arabia-reportedly-hit-main-event-change-days-before-fight-card",
+        "https://agentmma.com/pt/news/93600-ufc-saudi-arabia-main-event-reportedly-in-jeopardy-kopylov-ready-to-step-in",
+        "https://sovsport.ru/mma/news/kopylov-srazitsya-s-adesanej-vmesto-shary-bulleta"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-02-1315-izzy-new-foe",
+          "kind": "update",
+          "format": "reel",
+          "style": "v2",
+          "breaking_exception": true
+        }
+      ]
+    },
+    {
       "id": "misc-dec-2-am",
       "title": "Dec 2 9 AM run: Sterling vs. Archuleta (RAF 16) held for evening; stale holds dropped",
       "event": null,
