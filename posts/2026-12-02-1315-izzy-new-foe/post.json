@@ -39,7 +39,7 @@
   "reel": true,
   "format": "v2",
   "v2": {
-    "tag": "UFC SAUDI ARABIA · MIDDLEWEIGHT",
+    "tag": "UFC · MIDDLEWEIGHT",
     "kicker": "REPORTED SWAP",
     "hook": "Izzy vs Kopylov",
     "left": [
@@ -81,7 +81,7 @@
     "image": "images/israel-adesanya/cutouts/01-israel-adesanya-at-ufc-230.png",
     "credit": "MMMAnytt / CC BY 3.0"
   },
-  "music": "music/news-intro/02-a-new-dawn-intro.mp3",
-  "music_credit": "\"A New Dawn (Intro)\" by Eden Prayer / CC BY-SA 3.0",
-  "music_start": 108.75
+  "music": "music/news-intro/03-channeling-power-into-a-new-dimension-intro.mp3",
+  "music_credit": "\"Channeling Power Into A New Dimension (Intro)\" by Dark Light / CC BY-SA 3.0",
+  "music_start": 168.5
 }

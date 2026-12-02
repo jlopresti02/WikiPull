@@ -3,6 +3,6 @@
 Image: {'type': 'fighter', 'name': 'Israel Adesanya', 'file': '01-israel-adesanya-at-ufc-230'} -> fighter images/israel-adesanya/cutouts/01-israel-adesanya-at-ufc-230.png  headline: New Foe
 v2 left: images/israel-adesanya/cutouts/01-israel-adesanya-at-ufc-230.png
 v2 right: images/roman-kopylov/cutouts/drive-roman-kopylov.png
-Music: music/news-intro/02-a-new-dawn-intro.mp3 from 108.75s
+Music: music/news-intro/03-channeling-power-into-a-new-dimension-intro.mp3 from 168.5s
 Rendered posts/2026-12-02-1315-izzy-new-foe/post.png (fighter)
 Rendered posts/2026-12-02-1315-izzy-new-foe/reel.mp4 (format v2)
