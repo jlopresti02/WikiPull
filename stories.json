@@ -2,6 +2,54 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-2-am",
+      "title": "Dec 2 9 AM run: Sterling vs. Archuleta (RAF 16) held for evening; stale holds dropped",
+      "event": null,
+      "first_reported": "2026-12-02",
+      "people": [],
+      "facts": [
+        "Sweep since 10 PM Dec 1 (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): one candidate, Sterling vs. Archuleta at RAF 16 (held for evening)",
+        "Skipped (talk, no booking / repeat): Pereira says a light heavyweight title shot is in his contract if he beats Pavlovich (Morning Report, Dec 2; title-shot talk already skipped Dec 1 10 PM); McGregor defends the oblique kick; Chimaev names Jon Jones as dream grappling match; Matt Brown/Ian Garry Amosov-booking talk",
+        "Already in ledger/old: Spivac vs. Pinto off UFC Saudi Arabia (UFC.com update Dec 1), Susurkaev out vs. Pinas (Nov 28), Cro Cop vs. Moeil",
+        "Skipped (non-star booking): Kai Kamaka III vs. Tom Pagliarulo, UFC March 6",
+        "Dropped stale holds: Sho Sekihara (no photo), Nickal vs. Pyfer (no Pyfer photo)",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's manual Strickland/Jones Reel at 3:30 PM (not counted toward cap)",
+        "Reels views (IGRE23, Nov 25-Dec 1): 84, 223, 90, 134, 143, 105, 135, 137, 54, 54; flat, no recovery",
+        "Day count Dec 2: 0 automated news posts"
+      ],
+      "sources": [
+        "https://www.ufc.com/news/updates-ufc-saudi-arabia",
+        "https://sports.yahoo.com/mma/articles/kai-kamaka-iii-vs-tom-135028100.html"
+      ],
+      "posts": []
+    },
+    {
+      "id": "sterling-vs-archuleta-raf-16",
+      "title": "Aljamain Sterling vs. Juan Archuleta added to RAF 16 (Dec 19)",
+      "people": [
+        "Aljamain Sterling",
+        "Juan Archuleta"
+      ],
+      "event": "RAF 16 (Dec 19, Long Island)",
+      "first_reported": "2026-12-02",
+      "facts": [
+        "Aljamain Sterling faces former Bellator and RIZIN champion Juan Archuleta in a wrestling match at RAF 16, Dec 19 (SB Nation via Yahoo, Dec 1 ~8 PM ET; also MiddleEasy, Morning Report Dec 2); reported as a homecoming/catchweight match",
+        "Sterling's 2026: tech fall over Benson Henderson at RAF 6 (Feb), stopped Youssef Zalal (UFC Vegas 116), lost a decision to Kevin Vallejos at UFC Qatar (Nov)",
+        "Archuleta: second RAF appearance, looking for his first RAF win; current Borroka Promotions featherweight champion",
+        "RAF 16 also has Chimaev vs. Rashad Evans (main event), Merab vs. Kenzo Biyong, Nickal vs. Yoel Romero",
+        "Dec 2 9 AM run: HELD FOR EVENING (star booking, follows the Chimaev-Evans RAF precedent). Regular v2 Reel if the 6 PM run judges it qualifies; Sterling has cutouts in images/aljamain-sterling; Archuleta is a new name (workflow fetches)"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/aljamain-sterling-faces-former-bellator-010000916.html",
+        "https://middleeasy.com/brazilian-jiu-jitsu/aljamain-sterling-juan-archuleta-raf16-december19/",
+        "https://sports.yahoo.com/mma/articles/morning-report-alex-pereira-expects-130000916.html"
+      ],
+      "sport": "wrestling",
+      "held_for_evening": true,
+      "posts": []
+    },
+    {
       "id": "misc-dec-1-10pm",
       "title": "Dec 1 10 PM run: no qualifying new stories; nothing scheduled; Sekihara still held for photo",
       "event": null,
@@ -71,7 +119,8 @@
         "Father hopes his death leads to improved fighter safety in Japanese MMA; family asks for privacy",
         "Age reported inconsistently (33 in MMA Junkie headline, 35 in URL slugs); not used in post",
         "Qualifies as major news (death in the sport); serious format; evening slot under reach recovery rules",
-        "Held for photo (Dec 1 9 AM): no Wikimedia or Drive photo of Sho Sekihara; rendered with no image, not scheduled. Post at the next evening slot if a Drive photo arrives"
+        "Held for photo (Dec 1 9 AM): no Wikimedia or Drive photo of Sho Sekihara; rendered with no image, not scheduled. Post at the next evening slot if a Drive photo arrives",
+        "Dec 2 9 AM run: dropped as stale (death Nov 29, now 3 days old); still no Drive or Wikimedia photo. Never posted"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/sho-sekihara-dead-35-slam-130024951.html",
@@ -85,8 +134,7 @@
           "format": "reel",
           "style": "serious"
         }
-      ],
-      "held_for_photo": true
+      ]
     },
     {
       "id": "misc-dec-1-6pm",
@@ -1710,7 +1758,8 @@
         "Oct 16 6 PM run: 'Rich Kid?' v2 rendered with a silhouette for Joe Pyfer (no Wikimedia photo under 'Joe Pyfer'/'Joseph Pyfer'); held for a Pyfer photo in Drive. Queue file: posts/queue/2026-10-16-1830-nickal-rich-kid.json (commit 504794b)",
         "Oct 19 9 AM run: dropped from held list as stale (>2 days, no photo added)",
         "UPDATE candidate Oct 21 9 AM run: Bloody Elbow (Oct 20) says Pyfer confirmed he turned down a replacement UFC 335 option to wait for Nickal in 2027 (headline; body not fetched). Rank 2 if posting resumes; needs a Pyfer photo (none in Drive)",
-        "UPDATE Nov 14 (official, UFC announced Saturday): Pyfer vs. Nickal headlines UFC Fight Night Cleveland, Feb 13, 2027 (theScore). Nov 15 10 PM run: qualifies but HELD for a Joe Pyfer photo (still none in Drive or Wikimedia); 4th Nov 15 slot went to Yair instead"
+        "UPDATE Nov 14 (official, UFC announced Saturday): Pyfer vs. Nickal headlines UFC Fight Night Cleveland, Feb 13, 2027 (theScore). Nov 15 10 PM run: qualifies but HELD for a Joe Pyfer photo (still none in Drive or Wikimedia); 4th Nov 15 slot went to Yair instead",
+        "Dec 2 9 AM run: hold dropped as stale (booking news from Nov 14); still no Joe Pyfer photo. Re-evaluate only on a genuinely new fact"
       ],
       "sources": [
         "https://sports.yahoo.com/articles/bmf-back-charles-oliveira-defends-014437731.html",
@@ -1731,8 +1780,7 @@
           "scheduled_for": "2026-10-04T00:40:00-04:00",
           "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=5298124859686405846"
         }
-      ],
-      "held_for_photo": true
+      ]
     },
     {
       "id": "yair-rodriguez-vs-steve-garcia-ufc-335",
