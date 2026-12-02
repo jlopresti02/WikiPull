@@ -12,7 +12,9 @@
         "Old/already covered: Maycee Barber out of UFC 335 (Nov 5); O'Malley vs. Marlon Moraes RAF 16 (Nov 20); Nickal vs. Romero RAF 16",
         "Drive: no new files in Gemini Images or Sketch Videos",
         "Metricool waiting: user's manual Strickland/Jones Reel at 3:30 PM (not counted)",
-        "Still held for evening: sterling-vs-archuleta-raf-16"
+        "Still held for evening: sterling-vs-archuleta-raf-16",
+        "Re-rendered once: tag \"UFC SAUDI ARABIA · MIDDLEWEIGHT\" overlapped the brand bar; shortened to \"UFC · MIDDLEWEIGHT\"",
+        "Day count Dec 2: 1 automated news post (Adesanya, 4 PM, breaking exception); 4-a-day evening cap otherwise untouched"
       ],
       "sources": [],
       "posts": []
@@ -45,7 +47,9 @@
           "kind": "update",
           "format": "reel",
           "style": "v2",
-          "breaking_exception": true
+          "breaking_exception": true,
+          "scheduled_for": "2026-12-02T16:00:00-05:00",
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=6106665985536836268"
         }
       ]
     },
