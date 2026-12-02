@@ -2,6 +2,32 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-2-6pm",
+      "title": "Dec 2 6 PM run: no qualifying new stories; Sterling vs. Archuleta hold dropped; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-02",
+      "people": [],
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings",
+        "Adesanya main event: still not confirmed by the UFC as of ~6 PM ET (1News, SI, MMA Sucka all say 'reportedly'); Kopylov still the reported replacement. Already posted 4 PM; no new fact",
+        "Skipped (talk, no booking): Paddy Pimblett offers to fight Adesanya at 185 (SPORTbible); Caio Borralho teases a quick return amid the main-event drama (SI); Adesanya says Bareman's retirement advice hurt; Garry on Amosov's record and Dana's Makhachev comments; Chimaev defends Paulo Costa; Moicano says his fire is gone; Jason Jackson slams UFC snub",
+        "Skipped (push, not a rule change): UFC backs Ki MMA's push to legalize knees to grounded opponents (Sherdog)",
+        "Already in ledger/old: Mike Perry re-signing (Nov 13), Jake Paul vs. Doumbe (Nov 2), Bilostenniy over Nemkov (PFL Dubai)",
+        "Dropped hold: sterling-vs-archuleta-raf-16",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: only the user's manual DC vs Fedor Reel (Dec 3, 3:30 PM; not counted)",
+        "Reels views (IGRE23, Nov 26-Dec 1): 223, 90, 134, 143, 105, 135, 137, 54, 54; flat, no recovery",
+        "Day count Dec 2: 1 automated news post (Adesanya, 4 PM, breaking exception)"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/list",
+        "https://www.1news.co.nz/2026/12/03/adesanyas-opponent-withdraws-just-days-out-from-ufc-saudi-arabia-main-event/",
+        "https://www.si.com/fannation/mma/news/ufc-star-teases-quick-turnaround-ufc-saudi-arabia-main-event-drama",
+        "https://www.sportbible.com/ufc/paddy-pimblett-return-call-out-champion-ufc-saudi-arabia-withdrawal-106096-20261202"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-2-pm",
       "title": "Dec 2 1 PM run: Adesanya opponent swap (breaking); Sterling vs. Archuleta still held for evening",
       "event": null,
@@ -90,7 +116,8 @@
         "Sterling's 2026: tech fall over Benson Henderson at RAF 6 (Feb), stopped Youssef Zalal (UFC Vegas 116), lost a decision to Kevin Vallejos at UFC Qatar (Nov)",
         "Archuleta: second RAF appearance, looking for his first RAF win; current Borroka Promotions featherweight champion",
         "RAF 16 also has Chimaev vs. Rashad Evans (main event), Merab vs. Kenzo Biyong, Nickal vs. Yoel Romero",
-        "Dec 2 9 AM run: HELD FOR EVENING (star booking, follows the Chimaev-Evans RAF precedent). Regular v2 Reel if the 6 PM run judges it qualifies; Sterling has cutouts in images/aljamain-sterling; Archuleta is a new name (workflow fetches)"
+        "Dec 2 9 AM run: HELD FOR EVENING (star booking, follows the Chimaev-Evans RAF precedent). Regular v2 Reel if the 6 PM run judges it qualifies; Sterling has cutouts in images/aljamain-sterling; Archuleta is a new name (workflow fetches)",
+        "Dec 2 6 PM run: DROPPED, not posted. RAF undercard wrestling booking with a non-star opponent; doesn't clear the major-news-only bar (Merab vs. Moraes and Tsarukyan vs. Pettis RAF bookings were also skipped), and adjacent/Trial Reels are off under reach recovery mode"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/aljamain-sterling-faces-former-bellator-010000916.html",
@@ -98,7 +125,6 @@
         "https://sports.yahoo.com/mma/articles/morning-report-alex-pereira-expects-130000916.html"
       ],
       "sport": "wrestling",
-      "held_for_evening": true,
       "posts": []
     },
     {
