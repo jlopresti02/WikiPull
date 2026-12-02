@@ -2,6 +2,29 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-1-10pm",
+      "title": "Dec 1 10 PM run: no qualifying new stories; nothing scheduled; Sekihara still held for photo",
+      "event": null,
+      "first_reported": "2026-12-01",
+      "people": [],
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings",
+        "Skipped (talk/training update, no booking): Conor McGregor gym/health update toward a final UFC fight (Bloody Elbow, Yahoo); Alex Pereira on a title shot if he moves after UFC 335 (Bloody Elbow); Ian Machado Garry vs. Dana White comments; Navajo Stirling on Ulberg",
+        "Skipped (non-star bout change): Veretennikov out vs. Ronald Humphrey, UFC 335 (EssentiallySports); newcomer booked on short notice for UFC Saudi Arabia (Yahoo)",
+        "Skipped (adjacent, talk): Andrei Arlovski slams BKFC over unpaid purse (Sherdog)",
+        "Still held: Sho Sekihara death (no photo); no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: nothing; Cro Cop Reel published 7 PM",
+        "Reels views (IGRE23, Nov 25-30): 84, 218, 90, 134, 142, 105, 135, 71; flat, no clear recovery",
+        "Day count Dec 1: 1 automated news post (Cro Cop, 7 PM)"
+      ],
+      "sources": [
+        "https://bloodyelbow.com/2026/12/01/conor-mcgregor-takes-one-step-closer-to-final-ufc-fight-as-he-provides-health-update/",
+        "https://www.essentiallysports.com/ufc-mma-news-ufc-335-takes-another-blow-as-welterweight-fight-reportedly-cancelled-due-to-injury/",
+        "https://www.sherdog.com/news/news/list"
+      ],
+      "posts": []
+    },
+    {
       "id": "cro-cop-comeback-vs-moeil-fnc-37",
       "title": "Mirko Cro Cop, 52, comes out of retirement to fight Hatef Moeil at FNC 37",
       "event": "FNC 37",
