@@ -1,0 +1,29 @@
+{
+  "story_id": "adesanya-magomedov-out-kopylov-in-ufc-saudi-arabia",
+  "headline": "It's Official",
+  "visual": [
+    {"type": "fighter", "name": "Israel Adesanya", "file": "01-israel-adesanya-at-ufc-230"},
+    {"type": "fighter", "name": "Roman Kopylov", "file": "drive-roman-kopylov"}
+  ],
+  "color": "#0f8a5f",
+  "caption": "UPDATE: Israel Adesanya vs. Roman Kopylov is now official for Saturday's UFC Saudi Arabia main event.\nIzzy or Kopylov? 👇\n\nThe UFC confirmed Kopylov steps in on two days' notice after Shara Magomedov withdrew from the Riyadh middleweight headliner. Adesanya says the late switch barely changes his preparation.\n\n🔥 Hot take: Two days' notice or not, this is Izzy's toughest test in years.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "UFC", "UFCSaudiArabia", "IsraelAdesanya", "RomanKopylov"],
+  "sources": ["UFC.com", "CBS Sports", "MMA Knockout On SI"],
+  "music_pool": "espn",
+  "question": "Izzy or Kopylov?",
+  "hot_take": "Two days' notice or not, this is Izzy's *toughest* test in years.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "UFC · MIDDLEWEIGHT",
+    "kicker": "NOW OFFICIAL",
+    "hook": "Izzy vs Kopylov",
+    "left": [{"name": "Israel Adesanya", "file": "01-israel-adesanya-at-ufc-230"}],
+    "right": [{"name": "Roman Kopylov", "file": "drive-roman-kopylov"}],
+    "story": "The UFC confirmed Roman Kopylov replaces Shara Magomedov against Adesanya in Saturday's Riyadh main event.",
+    "chips": ["SAT · DEC 5", "RIYADH MAIN EVENT", "2 DAYS' NOTICE"],
+    "options": ["IZZY", "KOPYLOV"],
+    "question": "Izzy or Kopylov?"
+  }
+}

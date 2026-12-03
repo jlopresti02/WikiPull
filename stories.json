@@ -2,6 +2,25 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-3-6pm",
+      "title": "Dec 3 6 PM run: Adesanya vs. Kopylov official update posted; no other qualifying stories",
+      "event": null,
+      "first_reported": "2026-12-03",
+      "people": [],
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): only qualifying item is the held Adesanya vs. Kopylov official confirmation (UFC.com)",
+        "Skipped (talk): Pereira says a title shot waits win or lose after UFC 335 (Yahoo); McGregor on UFC 329 flop; Chimaev open to wrestling Jon Jones",
+        "Already in ledger/old: Ewert replaces Susurkaev vs. Pinas (UFC 335, Dec 1); Jan-Feb 2027 schedule (Nov 16)",
+        "Nothing new from ONE or PFL in the window",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: only the user's manual Ngannou/Gane ball-battle Reel (Dec 4, 3:30 PM; not counted)"
+      ],
+      "sources": [
+        "https://www.ufc.com/news/roman-kopylov-to-face-israel-adesanya-ufc-saudi-arabia-main-event"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-3-pm",
       "title": "Dec 3 1 PM run: Adesanya vs. Kopylov now official, held for evening; nothing scheduled",
       "event": null,
@@ -134,7 +153,8 @@
         "Earlier ledger: adesanya-signs-bout-agreement-return (Izzy vs Shara official Nov 8); kopylov-tkos-gautier-ufc-332",
         "Update to watch for: UFC official confirmation, or Garry vs. Amosov promoted to main event if no replacement",
         "Dec 3: UFC OFFICIALLY CONFIRMED Adesanya vs. Roman Kopylov as the UFC Saudi Arabia main event (Riyadh, Sat Dec 5, middleweight) via social media (CBS Sports 9:44 AM ET; Cageside Press 14:27 UTC; Heavy/Yahoo). Magomedov out with health issues/illness per reports; Kopylov (16-5) on two days' notice, two-fight win streak; Adesanya (24-6) on a four-fight skid. Adesanya (SI, 17:43 UTC): the opponent switch barely matters, his camp prepared him and his last sparring partner Tom Nolan helped him adjust to a southpaw striker",
-        "HELD FOR EVENING (Dec 3 1 PM run): post as an UPDATE ('IT'S OFFICIAL'), v2, Adesanya left / Kopylov right, regular Reel, 7 PM+ slot. Qualifies because the bout is now made official by the UFC (the first post said the UFC had not confirmed)"
+        "HELD FOR EVENING (Dec 3 1 PM run): post as an UPDATE ('IT'S OFFICIAL'), v2, Adesanya left / Kopylov right, regular Reel, 7 PM+ slot. Qualifies because the bout is now made official by the UFC (the first post said the UFC had not confirmed)",
+        "Dec 3 6 PM run: posted the official-confirmation UPDATE (UFC.com article) as a v2 regular Reel; hold flag dropped"
       ],
       "sources": [
         "https://www.si.com/fannation/mma/news/ufc-saudi-arabia-reportedly-hit-main-event-change-days-before-fight-card",
@@ -142,7 +162,8 @@
         "https://sovsport.ru/mma/news/kopylov-srazitsya-s-adesanej-vmesto-shary-bulleta",
         "https://www.cbssports.com/ufc/news/ufc-fight-night-saudi-arabia-main-event-roman-kopylov-shara-magomedov-israel-adesanya/",
         "https://cagesidepress.com/2026/12/03/ufc-saudi-arab-new-headliner-roman-kopylov-israel-adesanya/",
-        "https://www.si.com/fannation/mma/news/ex-ufc-champion-israel-adesanya-reacts-late-opponent-switch-ufc-saudi-arabia"
+        "https://www.si.com/fannation/mma/news/ex-ufc-champion-israel-adesanya-reacts-late-opponent-switch-ufc-saudi-arabia",
+        "https://www.ufc.com/news/roman-kopylov-to-face-israel-adesanya-ufc-saudi-arabia-main-event"
       ],
       "posts": [
         {
@@ -153,9 +174,14 @@
           "breaking_exception": true,
           "scheduled_for": "2026-12-02T16:00:00-05:00",
           "planner_url": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=6106665985536836268"
+        },
+        {
+          "post": "2026-12-03-1815-izzy-kopylov-official",
+          "kind": "update",
+          "format": "reel",
+          "style": "v2"
         }
-      ],
-      "held_for_evening": true
+      ]
     },
     {
       "id": "misc-dec-2-am",
