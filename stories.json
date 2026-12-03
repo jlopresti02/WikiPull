@@ -2,6 +2,33 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-3-am",
+      "title": "Dec 3 9 AM run: no qualifying new stories; nothing held or scheduled",
+      "event": null,
+      "first_reported": "2026-12-03",
+      "people": [],
+      "facts": [
+        "Sweep since 10 PM Dec 2 (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings",
+        "Adesanya main event: still no UFC confirmation as of ~9 AM ET Dec 3 (1News, Team Rat via TelecomAsia, Tapology listing, Red Corner MMA all report Kopylov stepping in). Already posted Dec 2 4 PM; post an update only once the UFC officially confirms or the bout changes again",
+        "Skipped (security, event unaffected): Houthi missile hit Tawuniya Towers ~6 miles from ANB Arena early Dec 3 (SB Nation via Yahoo, 13:00 UTC); TKO has not cancelled or moved UFC Saudi Arabia, no UFC statement. Revisit only if the event is affected",
+        "Skipped (broadcast detail, not a shake-up): part of UFC 335 (Dec 12; Oliveira vs. Lopes BMF, Pereira vs. Pavlovich) to air on CBS 8-10 PM ET (SB Nation, Dec 2)",
+        "Skipped (talk): Garry calls Morales vs. Prates interim belt 'fake' (SI, Dec 1); Pereira on Pavlovich's technique; Yair Rodriguez says Lopes fight is a matter of time; Chimaev vs. Jon Jones grappling callout (Dec 1)",
+        "Skipped (ONE, no star/title; Trial Reels off): ONE Samurai 6 (Dec 2) - Siasarani dec. Wajima, Shiratori TKO Tezuka in debut",
+        "Already in ledger/old: Spivac vs. Pinto off; Susurkaev and Veretennikov out of UFC 335; Jake Paul vs. Doumbe; Bilostenniy over Nemkov",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: only the user's manual DC vs Fedor Reel (Dec 3, 3:30 PM; not counted)",
+        "Reels views (IGRE23, Nov 26-Dec 2): 223, 91, 134, 143, 105, 136, 137, 103, 58, 147, 168; Adesanya Reel (168) best since Nov 26 but no clear recovery",
+        "Day count Dec 3: 0 automated news posts"
+      ],
+      "sources": [
+        "https://www.1news.co.nz/2026/12/03/adesanyas-opponent-withdraws-just-days-out-from-ufc-saudi-arabia-main-event/",
+        "https://sports.yahoo.com/mma/articles/no-warning-houthi-missile-hits-130000692.html",
+        "https://sports.yahoo.com/mma/articles/ufc-335-headed-cbs-catch-152756834.html",
+        "https://www.onefc.com/news/one-samurai-6-results-and-video-highlights-from-every-fight/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-2-10pm",
       "title": "Dec 2 10 PM run: no qualifying new stories; nothing scheduled",
       "event": null,
