@@ -13,7 +13,10 @@
         "Already in ledger/old: Ewert replaces Susurkaev vs. Pinas (UFC 335, Dec 1); Jan-Feb 2027 schedule (Nov 16)",
         "Nothing new from ONE or PFL in the window",
         "Drive: no new files in Gemini Images or Sketch Videos",
-        "Metricool waiting: only the user's manual Ngannou/Gane ball-battle Reel (Dec 4, 3:30 PM; not counted)"
+        "Metricool waiting: only the user's manual Ngannou/Gane ball-battle Reel (Dec 4, 3:30 PM; not counted)",
+        "Scheduled: 'It's Official' (Adesanya vs. Kopylov update), v2 regular Reel, 7:00 PM",
+        "Reels views (IGRE23, Nov 28-Dec 2): 134, 143, 105, 136, 137, 103, 58, 147, 168; flat, no clear recovery",
+        "Day count Dec 3: 1 automated news post (7 PM)"
       ],
       "sources": [
         "https://www.ufc.com/news/roman-kopylov-to-face-israel-adesanya-ufc-saudi-arabia-main-event"
@@ -179,7 +182,9 @@
           "post": "2026-12-03-1815-izzy-kopylov-official",
           "kind": "update",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "scheduled_for": "2026-12-03T19:00:00-05:00",
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-8866157604436491155"
         }
       ]
     },
