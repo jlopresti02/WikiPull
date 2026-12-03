@@ -2,6 +2,30 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-2-10pm",
+      "title": "Dec 2 10 PM run: no qualifying new stories; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-02",
+      "people": [],
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): no new official bookings, title changes, star withdrawals or major signings",
+        "Adesanya main event: still not confirmed by the UFC (MMA Crossfire 'awaiting UFC confirmation'; SI article unchanged); Kopylov still the reported replacement. Already posted 4 PM; no new fact",
+        "Skipped (security news, event unaffected): Saudi air defenses intercepted Houthi cruise missiles aimed at Riyadh this week (Saudi Press Agency via defconlevel; MMA Mania tied it to Saturday's UFC card). No change to UFC Saudi Arabia reported; Dana White said in October the event goes ahead. Not a qualifying category; revisit only if the event is affected",
+        "Already in ledger/old: Spivac vs. Pinto off UFC Saudi Arabia; Pimblett volunteering vs. Adesanya (talk); Makhachev out of UFC 336 (Oct 24)",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: only the user's manual DC vs Fedor Reel (Dec 3, 3:30 PM; not counted)",
+        "Reels views (IGRE23, Nov 27-Dec 1): 90, 134, 143, 105, 135, 137, 54, 54; flat, no recovery (Adesanya 4 PM Reel not in data yet)",
+        "Day count Dec 2: 1 automated news post (Adesanya, 4 PM, breaking exception)"
+      ],
+      "sources": [
+        "https://www.mmacrossfire.com/2026/12/02/ufc-saudi-arabia-roman-kopylov-steps-in-for-shara-magomedov-against-israel-adesanya/",
+        "https://www.si.com/fannation/mma/news/ufc-saudi-arabia-reportedly-hit-main-event-change-days-before-fight-card",
+        "https://www.mmamania.com/ufc-news/489390/saudi-arabia-intercepts-cruise-missiles-headed-riyadh-where-ufc-holding-saturdays-event",
+        "https://www.defconlevel.com/alert/2026-12-03-saudi-press-agency-saudi-led-coalition-air-defenses-intercept-cruise-missile-launched-toward-riyadh"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-2-6pm",
       "title": "Dec 2 6 PM run: no qualifying new stories; Sterling vs. Archuleta hold dropped; nothing scheduled",
       "event": null,
