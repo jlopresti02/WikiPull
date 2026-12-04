@@ -14,7 +14,10 @@
         "UFC Saudi Arabia (Dec 5): no new changes beyond Kopylov in for Magomedov and Spivac vs. Pinto off (UFC.com Dec 3)",
         "Nothing new from ONE or PFL in the window",
         "Drive: no new files in Gemini Images or Sketch Videos",
-        "Metricool waiting: user's manual Volkanovski/Holloway ball-battle Reel (Dec 5, 3:30 PM; not counted)"
+        "Metricool waiting: user's manual Volkanovski/Holloway ball-battle Reel (Dec 5, 3:30 PM; not counted)",
+        "Scheduled: 'Champs Collide' (Cyborg vs. Peña), v2 regular Reel, 7:00 PM",
+        "Reels views (IGRE23, Dec 1-4): 104, 65, 164, 177, 157, 134, 141; flat, no clear recovery",
+        "Day count Dec 4: 1 automated news post (7 PM)"
       ],
       "sources": [
         "https://www.lowkickmma.com/ufc-337-leak-hints-at-sean-strickland-title-defense-and-jorge-masvidal-vs-mike-perry-return/",
@@ -68,7 +71,9 @@
           "kind": "new",
           "format": "reel",
           "style": "v2",
-          "image": "v2: Cris Cyborg (Wikimedia 03, UFC belt) vs Julianna Peña (Drive, champ)"
+          "image": "v2: Cris Cyborg (Wikimedia 03, UFC belt) vs Julianna Peña (Drive, champ)",
+          "scheduled_for": "2026-12-04T19:00:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-6640186321509924464"
         }
       ]
     },
