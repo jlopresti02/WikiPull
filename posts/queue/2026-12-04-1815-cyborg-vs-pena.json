@@ -1,0 +1,34 @@
+{
+  "story_id": "cyborg-vs-pena-raf-18",
+  "headline": "Champs Collide",
+  "visual": [
+    {"type": "fighter", "name": "Cris Cyborg", "file": "03-cristiane-cyborg-santos-40618979464"},
+    {"type": "fighter", "name": "Julianna Peña", "file": "drive-julianna-pe-a-champ"}
+  ],
+  "color": "#d2202f",
+  "caption": "Cris Cyborg vs. Julianna Peña is booked, and two former UFC champions are taking it to the wrestling mat.\nCyborg or Peña? 👇\n\nCyborg makes her RAF freestyle wrestling debut against Peña at RAF 18 on Feb. 13 in Fresno, on the Merab vs. Demetrious Johnson card. Peña lost her RAF debut by pin in November.\n\n🔥 Hot take: Cyborg's strength makes this a short night for Peña.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "RAF", "RAF18", "CrisCyborg", "JuliannaPena"],
+  "sources": ["MMA Weekly", "MMA Fighting"],
+  "music_pool": "espn",
+  "question": "Cyborg or Peña?",
+  "hot_take": "Cyborg's strength makes this a *short* night for Peña.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "RAF 18 · WRESTLING",
+    "kicker": "EX-CHAMPS CLASH",
+    "hook": "Cyborg vs Peña",
+    "left": [
+      {"name": "Cris Cyborg", "file": "03-cristiane-cyborg-santos-40618979464"}
+    ],
+    "right": [
+      {"name": "Julianna Peña", "file": "drive-julianna-pe-a-champ"},
+      {"name": "Julianna Pena"}
+    ],
+    "story": "Cris Cyborg makes her RAF wrestling debut against fellow ex-UFC champion Julianna Peña on Feb. 13 in Fresno.",
+    "chips": ["FEB 13 · FRESNO", "RAF 18", "CYBORG'S RAF DEBUT"],
+    "options": ["CYBORG", "PEÑA"],
+    "question": "Cyborg or Peña?"
+  }
+}

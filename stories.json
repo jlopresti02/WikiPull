@@ -2,6 +2,27 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-4-6pm",
+      "title": "Dec 4 6 PM run: Cyborg vs. Peña (RAF 18) posted from evening hold; nothing else qualifying",
+      "event": null,
+      "first_reported": "2026-12-04",
+      "people": [],
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): no new qualifying story",
+        "Skipped (repeat, still not official): UFC 337 (Feb 20, Orlando) war-room board leak from Dana White's Resilient Show interview showing Strickland vs. Imavov 2 for the middleweight title and Masvidal vs. Mike Perry (LowKick MMA, SI, BJPenn, MMA Sucka, Dec 4). Strickland-Imavov UFC 337 report posted Oct 28; Perry return/Masvidal target posted Nov 14; nothing from UFC yet",
+        "Skipped (adjacent, Trial Reels off): Zuffa Boxing 14 Charles Martin bite on Vladyslav Sirenko; Fury vs. Joshua walkout dispute (Dec 11)",
+        "UFC Saudi Arabia (Dec 5): no new changes beyond Kopylov in for Magomedov and Spivac vs. Pinto off (UFC.com Dec 3)",
+        "Nothing new from ONE or PFL in the window",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's manual Volkanovski/Holloway ball-battle Reel (Dec 5, 3:30 PM; not counted)"
+      ],
+      "sources": [
+        "https://www.lowkickmma.com/ufc-337-leak-hints-at-sean-strickland-title-defense-and-jorge-masvidal-vs-mike-perry-return/",
+        "https://www.si.com/fannation/mma/news/ufc-leaks-next-fights-sean-strickland-jorge-masvidal"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-4-pm",
       "title": "Dec 4 1 PM run: Cyborg vs. Peña (RAF 18) held for evening; nothing scheduled",
       "event": null,
@@ -30,18 +51,26 @@
       "event": "RAF 18 (Feb 13, 2027, Save Mart Center, Fresno)",
       "first_reported": "2026-12-04",
       "sport": "wrestling",
-      "held_for_evening": true,
       "facts": [
         "Cris Cyborg makes her RAF freestyle wrestling debut against Julianna Peña at RAF 18, Feb 13, Save Mart Center, Fresno, on the Merab Dvalishvili vs. Demetrious Johnson card (MMA Weekly via Yahoo, Dec 4 02:03 UTC; listed under Fight Announcements in MMA Fighting's Morning Report, Dec 4)",
         "Peña's second RAF match: lost her debut by first-period pinfall to Diana Avsaragova at RAF Abu Dhabi (Nov); last MMA fight was losing the UFC bantamweight title to Kayla Harrison at UFC 316 (June 2025)",
         "Missed by the Dec 3 10 PM and Dec 4 9 AM sweeps; found on the Dec 4 1 PM run",
-        "Dec 4 1 PM run: HELD FOR EVENING. Two former UFC champions in a crossover booking (Merab vs. DJ RAF precedent, regular v2 Reel). 6 PM run decides whether it clears the major-news-only bar. Photos: images/cris-cyborg (Wikimedia cutouts, 04 cropped is the cleanest), images/julianna-pe-a (Drive: drive-julianna-pe-a-champ / -headshot)"
+        "Dec 4 1 PM run: HELD FOR EVENING. Two former UFC champions in a crossover booking (Merab vs. DJ RAF precedent, regular v2 Reel). 6 PM run decides whether it clears the major-news-only bar. Photos: images/cris-cyborg (Wikimedia cutouts, 04 cropped is the cleanest), images/julianna-pe-a (Drive: drive-julianna-pe-a-champ / -headshot)",
+        "Dec 4 6 PM run: posted as a regular v2 Reel (two former UFC champions, star crossover booking; Merab vs. DJ precedent)"
       ],
       "sources": [
         "https://sports.yahoo.com/wrestling/articles/cris-cyborg-makes-raf-debut-020309758.html",
         "https://sports.yahoo.com/mma/articles/morning-report-khabib-nurmagomedov-wasn-130000087.html"
       ],
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-04-1815-cyborg-vs-pena",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2",
+          "image": "v2: Cris Cyborg (Wikimedia 03, UFC belt) vs Julianna Peña (Drive, champ)"
+        }
+      ]
     },
     {
       "id": "misc-dec-4-am",
