@@ -2,6 +2,25 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-3-10pm",
+      "title": "Dec 3 10 PM run: Merab vs. Demetrious Johnson (RAF 18) posted; nothing else qualifying",
+      "event": null,
+      "first_reported": "2026-12-03",
+      "people": [],
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): one qualifying story, RAF's Dec 3 afternoon announcement of Merab Dvalishvili vs. Demetrious Johnson (RAF 18, Feb 13, Fresno), missed by the 1 PM and 6 PM sweeps",
+        "Skipped (talk/business): Stipe Miocic picks Pereira at UFC 335; UFC auctions a BMF belt-presenting experience for Oliveira vs. Lopes; Adesanya/Kopylov reaction pieces (already posted official update at 7 PM)",
+        "Nothing new from ONE or PFL in the window",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's manual Ngannou/Gane ball-battle Reel (Dec 4, 3:30 PM; not counted)",
+        "Scheduled: 'Legends Clash' (Merab vs. DJ), v2 regular Reel, 10:30 PM",
+        "Reels views (IGRE23, Nov 29-Dec 2): 136, 137, 103, 58, 147, 168; flat, no clear recovery",
+        "Day count Dec 3: 2 automated news posts (7 PM, 10:30 PM)"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
       "id": "merab-vs-demetrious-johnson-raf-18",
       "title": "Merab Dvalishvili vs. Demetrious Johnson set for RAF 18 main event (Feb 13, Fresno)",
       "people": [
@@ -29,7 +48,9 @@
           "kind": "new",
           "format": "reel",
           "style": "v2",
-          "image": "v2: Merab Dvalishvili (Drive, double-flag) vs Demetrious Johnson (Wikimedia 2024)"
+          "image": "v2: Merab Dvalishvili (Drive, double-flag) vs Demetrious Johnson (Wikimedia 2024)",
+          "scheduled_for": "2026-12-03T22:30:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-4208637597806213716"
         }
       ]
     },
