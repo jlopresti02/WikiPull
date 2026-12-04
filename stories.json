@@ -2,6 +2,38 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "merab-vs-demetrious-johnson-raf-18",
+      "title": "Merab Dvalishvili vs. Demetrious Johnson set for RAF 18 main event (Feb 13, Fresno)",
+      "people": [
+        "Merab Dvalishvili",
+        "Demetrious Johnson"
+      ],
+      "event": "RAF 18 (Feb 13, 2027, Save Mart Center, Fresno)",
+      "first_reported": "2026-12-03",
+      "sport": "wrestling",
+      "facts": [
+        "RAF announced Dec 3 (afternoon ET) Merab Dvalishvili vs. Demetrious Johnson, a lightweight crossover freestyle wrestling match, as the RAF 18 main event, Feb 13, Save Mart Center, Fresno (MMA Mania, Bloody Elbow, Low Kick MMA 2:58 PM ET, MMA Sucka)",
+        "DJ (40) last competed in May 2023 (dec. Adriano Moraes, ONE Fight Night 10), retired from MMA Sept 2024; RAF debut, first competition in over three years",
+        "Merab is 3-1 in RAF (beat Edgar, Cejudo, Moraes; lost to Cejudo); faces Kenzo Biyong at RAF 16 on Dec 19 first; lost his last two UFC fights to Petr Yan",
+        "Missed by the Dec 3 1 PM/6 PM sweeps; posted by the 10 PM run. Qualifies as a star-vs-star booking (Chimaev vs. Rashad Evans RAF precedent, regular Reel)"
+      ],
+      "sources": [
+        "https://www.mmamania.com/latest-news/489482/merab-dvalishvili-meets-former-ufc-flyweight-champion-demetrious-johnson-at-raf-18",
+        "https://bloodyelbow.com/2026/12/03/demetrious-johnson-books-return-to-competition-against-merab-dvalishvili/",
+        "https://www.lowkickmma.com/demetrious-johnson-vs-merab-dvalishvili-set-for-raf-18-in-february/",
+        "https://mmasucka.com/news/merab-dvalishvili-set-to-face-demetrious-johnson-in-ufc-legends-raf-debut/"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-03-2215-merab-vs-mighty-mouse",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2",
+          "image": "v2: Merab Dvalishvili (Drive, double-flag) vs Demetrious Johnson (Wikimedia 2024)"
+        }
+      ]
+    },
+    {
       "id": "misc-dec-3-6pm",
       "title": "Dec 3 6 PM run: Adesanya vs. Kopylov official update posted; no other qualifying stories",
       "event": null,

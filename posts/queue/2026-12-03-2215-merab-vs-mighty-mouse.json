@@ -1,0 +1,68 @@
+{
+  "story_id": "merab-vs-demetrious-johnson-raf-18",
+  "headline": "Legends Clash",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Merab Dvalishvili",
+      "file": "drive-merab-dvalishvili-double-flag"
+    },
+    {
+      "type": "fighter",
+      "name": "Demetrious Johnson (fighter)",
+      "file": "01-demetrious-johnson-2024"
+    }
+  ],
+  "color": "#d2202f",
+  "caption": "Merab Dvalishvili vs. Demetrious Johnson is booked, and Mighty Mouse is back to compete for the first time in over three years.\nMerab or Mighty Mouse? 👇\n\nRAF made the two former UFC champions the main event of RAF 18, a lightweight crossover freestyle wrestling match on Feb. 13 in Fresno. It's DJ's RAF debut; Merab is 3-1 in RAF.\n\n🔥 Hot take: Merab's cardio breaks Mighty Mouse before the final period.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "RAF",
+    "RAF18",
+    "MerabDvalishvili",
+    "DemetriousJohnson"
+  ],
+  "sources": [
+    "MMA Mania",
+    "Bloody Elbow",
+    "Low Kick MMA",
+    "MMA Sucka"
+  ],
+  "music_pool": "espn",
+  "question": "Merab or Mighty Mouse?",
+  "hot_take": "Merab's cardio *breaks* Mighty Mouse before the final period.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "RAF 18 · WRESTLING",
+    "kicker": "DJ IS BACK",
+    "hook": "Merab vs DJ",
+    "left": [
+      {
+        "name": "Merab Dvalishvili",
+        "file": "drive-merab-dvalishvili-double-flag"
+      }
+    ],
+    "right": [
+      {
+        "name": "Demetrious Johnson (fighter)",
+        "file": "01-demetrious-johnson-2024"
+      },
+      {
+        "name": "Demetrious Johnson"
+      }
+    ],
+    "story": "RAF booked Merab Dvalishvili vs. Demetrious Johnson for its Feb. 13 main event in Fresno, DJ's first match in over three years.",
+    "chips": [
+      "FEB 13 · FRESNO",
+      "RAF 18 MAIN EVENT",
+      "DJ'S RAF DEBUT"
+    ],
+    "options": [
+      "MERAB",
+      "MIGHTY MOUSE"
+    ],
+    "question": "Merab or Mighty Mouse?"
+  }
+}
