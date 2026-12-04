@@ -2,6 +2,48 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-4-pm",
+      "title": "Dec 4 1 PM run: Cyborg vs. Peña (RAF 18) held for evening; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-04",
+      "people": [],
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): one candidate, Cris Cyborg vs. Julianna Peña at RAF 18 (held for evening)",
+        "Skipped (talk): Khabib says he wasn't in his prime when he retired (Morning Report); McGregor still dealing with UFC 329 loss; Navajo Stirling won't leave gym for Ulberg title fight; Johnny Walker criticizes Hokit; Kopylov teammate predicts KO; Jake Paul urges Trump to reject Dana-backed boxing bill; Joe Rogan stepping away from politics",
+        "Already in ledger/old: Adesanya vs. Kopylov (official, posted Dec 3), UFC Saudi Arabia weigh-ins/faceoffs (not a new fact), Merab vs. DJ, Oliveira dental procedure (skipped 9 AM), Bilostenniy over Nemkov, Duke Roufus death (Oct 2025)",
+        "Nothing new from ONE or PFL in the window",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's manual Ngannou/Gane ball-battle Reel (Dec 4, 3:30 PM; not counted)",
+        "Reels views (IGRE23, Nov 30-Dec 3): 138, 104, 65, 164, 177, 157, 134, 141 (Merab vs. DJ); flat, no clear recovery",
+        "Day count Dec 4: 0 automated news posts so far"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
+      "id": "cyborg-vs-pena-raf-18",
+      "title": "Cris Cyborg vs. Julianna Peña set for RAF 18 (Feb 13, Fresno)",
+      "people": [
+        "Cris Cyborg",
+        "Julianna Peña"
+      ],
+      "event": "RAF 18 (Feb 13, 2027, Save Mart Center, Fresno)",
+      "first_reported": "2026-12-04",
+      "sport": "wrestling",
+      "held_for_evening": true,
+      "facts": [
+        "Cris Cyborg makes her RAF freestyle wrestling debut against Julianna Peña at RAF 18, Feb 13, Save Mart Center, Fresno, on the Merab Dvalishvili vs. Demetrious Johnson card (MMA Weekly via Yahoo, Dec 4 02:03 UTC; listed under Fight Announcements in MMA Fighting's Morning Report, Dec 4)",
+        "Peña's second RAF match: lost her debut by first-period pinfall to Diana Avsaragova at RAF Abu Dhabi (Nov); last MMA fight was losing the UFC bantamweight title to Kayla Harrison at UFC 316 (June 2025)",
+        "Missed by the Dec 3 10 PM and Dec 4 9 AM sweeps; found on the Dec 4 1 PM run",
+        "Dec 4 1 PM run: HELD FOR EVENING. Two former UFC champions in a crossover booking (Merab vs. DJ RAF precedent, regular v2 Reel). 6 PM run decides whether it clears the major-news-only bar. Photos: images/cris-cyborg (Wikimedia cutouts, 04 cropped is the cleanest), images/julianna-pe-a (Drive: drive-julianna-pe-a-champ / -headshot)"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/wrestling/articles/cris-cyborg-makes-raf-debut-020309758.html",
+        "https://sports.yahoo.com/mma/articles/morning-report-khabib-nurmagomedov-wasn-130000087.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-4-am",
       "title": "Dec 4 9 AM run: no qualifying new stories; nothing held or scheduled",
       "event": null,
