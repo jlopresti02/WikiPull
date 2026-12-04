@@ -1,8 +1,8 @@
 
-== 2026-12-03-2215-merab-vs-mighty-mouse.json
-Image: {'type': 'fighter', 'name': 'Merab Dvalishvili', 'file': 'drive-merab-dvalishvili-double-flag'} -> fighter images/merab-dvalishvili/cutouts/drive-merab-dvalishvili-double-flag.png  headline: Legends Clash
-v2 left: images/merab-dvalishvili/cutouts/drive-merab-dvalishvili-double-flag.png
-v2 right: images/demetrious-johnson-fighter/cutouts/01-demetrious-johnson-2024.png
-Music: music/action-sport/02-jet-peks-vs-nick-tremo-feat-son-of-the-sun-beat-to.mp3 from 156.25s
-Rendered posts/2026-12-03-2215-merab-vs-mighty-mouse/post.png (fighter)
-Rendered posts/2026-12-03-2215-merab-vs-mighty-mouse/reel.mp4 (format v2)
+== 2026-12-04-1815-cyborg-vs-pena.json
+Image: {'type': 'fighter', 'name': 'Cris Cyborg', 'file': '03-cristiane-cyborg-santos-40618979464'} -> fighter images/cris-cyborg/cutouts/03-cristiane-cyborg-santos-40618979464.png  headline: Champs Collide
+v2 left: images/cris-cyborg/cutouts/03-cristiane-cyborg-santos-40618979464.png
+v2 right: images/julianna-pe-a/cutouts/drive-julianna-pe-a-champ.png
+Music: music/action-sport/03-acrobat.mp3 from 158.75s
+Rendered posts/2026-12-04-1815-cyborg-vs-pena/post.png (fighter)
+Rendered posts/2026-12-04-1815-cyborg-vs-pena/reel.mp4 (format v2)
