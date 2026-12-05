@@ -2,6 +2,27 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-5-pm",
+      "title": "Dec 5 1 PM run: no qualifying new stories; Dern vs. Gomes still held for evening; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-05",
+      "people": [],
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing new qualifying",
+        "UFC Saudi Arabia (Riyadh) in progress: prelims under way, main card 1 PM ET; no results reported yet at sweep time and no late cancellations. Adesanya vs. Kopylov result and results carousel (6b) are for the 6 PM run",
+        "Dern vs. Gomes (UFC 338) stays held_for_evening: no UFC/ESPN/MMA Fighting confirmation found yet",
+        "Nothing new from ONE or PFL (PFL Lyon Dec 19 card already set); no qualifying adjacent-sports story (Trial Reels off)",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's manual Volkanovski/Holloway ball-battle Reel (Dec 5, 3:30 PM; not counted)",
+        "Reels views (IGRE23, Dec 2-5): 75, 53, 147, 139, 197, 178, 164, 65; flat, no clear recovery",
+        "Day count Dec 5: 0 automated news posts so far"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/live/ufc-saudi-arabia-live-results-adesanya-vs-kopylov-updates-round-by-round-scoring-for-todays-fights-124500485.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-5-am",
       "title": "Dec 5 9 AM run: Dern vs. Gomes (UFC 338) held for evening; nothing scheduled",
       "event": null,
