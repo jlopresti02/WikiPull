@@ -2,6 +2,51 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-5-am",
+      "title": "Dec 5 9 AM run: Dern vs. Gomes (UFC 338) held for evening; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-05",
+      "people": [],
+      "facts": [
+        "Sweep since 10 PM Dec 4 (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): one candidate, Dern vs. Gomes title fight for UFC 338 (held for evening)",
+        "UFC Saudi Arabia (Riyadh) today: prelims 10 AM ET, main card 1 PM ET (CBS Sports); no late changes reported as of 9 AM. Results are for the 1 PM/6 PM runs; results carousel (6b) after the card ends",
+        "Skipped (not major): King Green vs. Jared Gordon rematch added to UFC 335 at 165 lb (Heavy via Yahoo, Dec 5 05:26 UTC); Humphrey likely off UFC 335 after Veretennikov withdrawal",
+        "Nothing new from ONE or PFL in the window (PFL Lyon Dec 19 card already set); no qualifying adjacent-sports story (Trial Reels off); Fury vs. Joshua (Dec 11) nothing new",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: user's manual Volkanovski/Holloway ball-battle Reel (Dec 5, 3:30 PM; not counted)",
+        "Reels views (IGRE23, Dec 2-5): 75, 53, 147, 139, 197, 178, 164, 65; flat, no clear recovery",
+        "Day count Dec 5: 0 automated news posts so far"
+      ],
+      "sources": [
+        "https://www.cbssports.com/ufc/news/where-watch-ufc-fight-night-saudi-arabia-start-time-live-stream/",
+        "https://sports.yahoo.com/mma/articles/ufc-335-gets-short-notice-052631739.html"
+      ],
+      "posts": []
+    },
+    {
+      "id": "dern-vs-gomes-ufc-338-anaheim",
+      "title": "Mackenzie Dern vs. Denise Gomes strawweight title fight reported for UFC 338 (Mar 13, Anaheim)",
+      "people": [
+        "Mackenzie Dern",
+        "Denise Gomes"
+      ],
+      "event": "UFC 338 (Mar 13, 2027, Anaheim)",
+      "first_reported": "2026-12-05",
+      "facts": [
+        "AgentMMA (Dec 4, 20:42 UTC): UFC 338 set for March 13 in Anaheim with two title fights; strawweight champion Mackenzie Dern vs. Denise Gomes is one, the second not yet named. No UFC press release cited",
+        "Bloody Elbow (Dec 5): Gomes's coach confirmed the title fight, after Dana White's war-room board leak and Gomes's earlier comments",
+        "Matchup first reported Nov 10-11 (Bloody Elbow; BJPenn via Laerte Viana) as 'in the works for March'; never posted by @wwitmma. New facts now: event number, date, city, coach confirmation",
+        "Dec 5 9 AM run: HELD FOR EVENING as a possible fight-announcement post (champion vs. contender, reported booking). 6 PM run decides against the UFC Saudi Arabia results; post only if it still clears the major-news bar, ideally with a UFC or ESPN/MMA Fighting confirmation. Photos: no images/ folders yet for Dern or Gomes (new names, workflow fetches from Wikimedia; Gomes may have none -> hold for photo)"
+      ],
+      "sources": [
+        "https://agentmma.com/news/93731-ufc-338-set-for-march-13-in-anaheim-with-two-title-fights",
+        "https://bloodyelbow.com/2026/12/05/ufc-title-fight-confirmed-by-coach-following-dana-whites-leaks-and-denise-gomes-prior-comments/",
+        "https://bloodyelbow.com/2026/11/10/mackenzie-derns-next-ufc-title-defense-in-the-works-as-13-3-contender-picked-over-tatiana-suarez/"
+      ],
+      "held_for_evening": true,
+      "posts": []
+    },
+    {
       "id": "misc-dec-4-10pm",
       "title": "Dec 4 10 PM run: no qualifying new stories; nothing scheduled",
       "event": null,
