@@ -2,6 +2,65 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "ufc-saudi-arabia-dec-5-results",
+      "title": "UFC Saudi Arabia (Dec 5, Riyadh) results carousel",
+      "people": [
+        "Roman Kopylov",
+        "Israel Adesanya",
+        "Ian Machado Garry",
+        "Yaroslav Amosov"
+      ],
+      "event": "UFC Saudi Arabia: Adesanya vs. Kopylov (Dec 5, 2026, Riyadh)",
+      "first_reported": "2026-12-05",
+      "facts": [
+        "Kopylov def. Adesanya UD (49-46, 48-47, 48-47); Garry def. Amosov KO R4 3:48; Riley def. G. Santos UD; Chokheli def. Dulatov SD; Mairon Santos def. Abdullaev KO (head kick) R2 0:44; Tuchalov def. Cutelaba SD",
+        "Prelims: Satybaldiev TKO R2 4:03 Gnizditskiy; Hussein UD Sosa; Brener TKO Rebecki (round listed inconsistently, shown as 'TKO'); Duclos UD Rodrigues; Filho sub (triangle) R1 3:23 B. Silva; Andrusca SD Osmanli; Park SD Tulio; Daniyalbekov UD Bryczek",
+        "Bonuses not announced at run time; no bonuses slide"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+        "https://www.thescore.com/mma/news/3676478/kopylov-beats-adesanya-in-ufc-saudi-arabia-main-event",
+        "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-05-1815-ufc-saudi-arabia-results",
+          "kind": "new",
+          "format": "carousel"
+        }
+      ]
+    },
+    {
+      "id": "garry-ko-amosov-ufc-saudi-arabia",
+      "title": "Ian Machado Garry KOs Yaroslav Amosov in round 4 at UFC Saudi Arabia, tells Dana 'pay up'",
+      "people": [
+        "Ian Machado Garry",
+        "Yaroslav Amosov",
+        "Islam Makhachev",
+        "Michael Morales"
+      ],
+      "event": "UFC Saudi Arabia (Dec 5, 2026, Riyadh)",
+      "first_reported": "2026-12-05",
+      "facts": [
+        "Garry def. Amosov by KO (punches), R4 3:48: body kick, swarm, guillotine slam, punches. Garry 18-2, Amosov 30-2 (Yahoo/Uncrowned)",
+        "Post-fight: 'Where's that killer instinct? Here it is. Pay up.' (answering Dana White's UFC 330 criticism); wants to fight anyone, anywhere, any time and more in 2027; jabbed at inactive welterweights (tied by Yahoo to Makhachev and Morales), named no opponent",
+        "Yahoo: first stoppage since 2023, 11th win in 13 UFC fights, passes McGregor for most UFC wins by an Irish fighter",
+        "Garry had no photo before (no images/ folder); workflow tries Wikimedia this run. Right side: Islam Makhachev (drive photo)"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html",
+        "https://sports.yahoo.com/mma/articles/stand-kopylov-beats-adesanya-two-225214456.html"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-05-1817-garry-pay-up",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
+    },
+    {
       "id": "misc-dec-5-pm",
       "title": "Dec 5 1 PM run: no qualifying new stories; Dern vs. Gomes still held for evening; nothing scheduled",
       "event": null,
@@ -57,7 +116,8 @@
         "AgentMMA (Dec 4, 20:42 UTC): UFC 338 set for March 13 in Anaheim with two title fights; strawweight champion Mackenzie Dern vs. Denise Gomes is one, the second not yet named. No UFC press release cited",
         "Bloody Elbow (Dec 5): Gomes's coach confirmed the title fight, after Dana White's war-room board leak and Gomes's earlier comments",
         "Matchup first reported Nov 10-11 (Bloody Elbow; BJPenn via Laerte Viana) as 'in the works for March'; never posted by @wwitmma. New facts now: event number, date, city, coach confirmation",
-        "Dec 5 9 AM run: HELD FOR EVENING as a possible fight-announcement post (champion vs. contender, reported booking). 6 PM run decides against the UFC Saudi Arabia results; post only if it still clears the major-news bar, ideally with a UFC or ESPN/MMA Fighting confirmation. Photos: no images/ folders yet for Dern or Gomes (new names, workflow fetches from Wikimedia; Gomes may have none -> hold for photo)"
+        "Dec 5 9 AM run: HELD FOR EVENING as a possible fight-announcement post (champion vs. contender, reported booking). 6 PM run decides against the UFC Saudi Arabia results; post only if it still clears the major-news bar, ideally with a UFC or ESPN/MMA Fighting confirmation. Photos: no images/ folders yet for Dern or Gomes (new names, workflow fetches from Wikimedia; Gomes may have none -> hold for photo)",
+        "Dec 5 6 PM run: not posted; still no UFC/ESPN/MMA Fighting confirmation, and the evening went to the UFC Saudi Arabia results. Stays held_for_evening for one more day; post when the UFC announces it, drop if still unconfirmed by Dec 7"
       ],
       "sources": [
         "https://agentmma.com/news/93731-ufc-338-set-for-march-13-in-anaheim-with-two-title-fights",
@@ -393,7 +453,9 @@
         "Update to watch for: UFC official confirmation, or Garry vs. Amosov promoted to main event if no replacement",
         "Dec 3: UFC OFFICIALLY CONFIRMED Adesanya vs. Roman Kopylov as the UFC Saudi Arabia main event (Riyadh, Sat Dec 5, middleweight) via social media (CBS Sports 9:44 AM ET; Cageside Press 14:27 UTC; Heavy/Yahoo). Magomedov out with health issues/illness per reports; Kopylov (16-5) on two days' notice, two-fight win streak; Adesanya (24-6) on a four-fight skid. Adesanya (SI, 17:43 UTC): the opponent switch barely matters, his camp prepared him and his last sparring partner Tom Nolan helped him adjust to a southpaw striker",
         "HELD FOR EVENING (Dec 3 1 PM run): post as an UPDATE ('IT'S OFFICIAL'), v2, Adesanya left / Kopylov right, regular Reel, 7 PM+ slot. Qualifies because the bout is now made official by the UFC (the first post said the UFC had not confirmed)",
-        "Dec 3 6 PM run: posted the official-confirmation UPDATE (UFC.com article) as a v2 regular Reel; hold flag dropped"
+        "Dec 3 6 PM run: posted the official-confirmation UPDATE (UFC.com article) as a v2 regular Reel; hold flag dropped",
+        "RESULT Dec 5: Roman Kopylov def. Israel Adesanya by unanimous decision (49-46, 48-47, 48-47) in the UFC Saudi Arabia main event, Riyadh. Adesanya's fifth straight loss, no win since April 2023; outlanded Kopylov but was wobbled several times (saved by the bell late in R4). Kopylov: three straight wins, wants to climb to the belt. Adesanya left his gloves on (theScore; Yahoo/Uncrowned 22:52 UTC)",
+        "Dec 5 6 PM run: posted the result as an UPDATE ('Five Straight'), v2 regular Reel, Adesanya left / Kopylov right"
       ],
       "sources": [
         "https://www.si.com/fannation/mma/news/ufc-saudi-arabia-reportedly-hit-main-event-change-days-before-fight-card",
@@ -402,7 +464,9 @@
         "https://www.cbssports.com/ufc/news/ufc-fight-night-saudi-arabia-main-event-roman-kopylov-shara-magomedov-israel-adesanya/",
         "https://cagesidepress.com/2026/12/03/ufc-saudi-arab-new-headliner-roman-kopylov-israel-adesanya/",
         "https://www.si.com/fannation/mma/news/ex-ufc-champion-israel-adesanya-reacts-late-opponent-switch-ufc-saudi-arabia",
-        "https://www.ufc.com/news/roman-kopylov-to-face-israel-adesanya-ufc-saudi-arabia-main-event"
+        "https://www.ufc.com/news/roman-kopylov-to-face-israel-adesanya-ufc-saudi-arabia-main-event",
+        "https://www.thescore.com/mma/news/3676478/kopylov-beats-adesanya-in-ufc-saudi-arabia-main-event",
+        "https://sports.yahoo.com/mma/articles/stand-kopylov-beats-adesanya-two-225214456.html"
       ],
       "posts": [
         {
@@ -421,6 +485,12 @@
           "style": "v2",
           "scheduled_for": "2026-12-03T19:00:00-05:00",
           "planner_url": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-8866157604436491155"
+        },
+        {
+          "post": "2026-12-05-1816-izzy-five-straight",
+          "kind": "update",
+          "format": "reel",
+          "style": "v2"
         }
       ]
     },

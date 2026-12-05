@@ -1,0 +1,29 @@
+{
+  "story_id": "garry-ko-amosov-ufc-saudi-arabia",
+  "headline": "Pay Up",
+  "visual": [
+    {"type": "fighter", "name": "Ian Machado Garry"},
+    {"type": "fighter", "name": "Ian Garry"}
+  ],
+  "color": "#f5c518",
+  "caption": "Ian Machado Garry knocked out Yaroslav Amosov, then told Dana White: \"Here it is. Pay up.\"\nMakhachev rematch or Morales? 👇\n\nGarry finished the former Bellator champ in round 4 of the UFC Saudi Arabia co-main in Riyadh, answering the killer-instinct criticism after his UFC 330 title loss. He says he'll fight anyone, anywhere.\n\n🔥 Hot take: Garry vs. Morales is the welterweight fight to make next.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "UFC", "UFCSaudiArabia", "IanGarry", "YaroslavAmosov"],
+  "sources": ["Yahoo Sports", "theScore"],
+  "music_pool": "espn",
+  "question": "Makhachev or Morales?",
+  "hot_take": "Garry vs. Morales is the fight to *make* next.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "UFC · WELTERWEIGHT",
+    "kicker": "STATEMENT KO",
+    "hook": "Garry KOs Amosov",
+    "left": [{"name": "Ian Machado Garry"}, {"name": "Ian Garry"}],
+    "right": [{"name": "Islam Makhachev", "file": "drive-islam-makhachev"}],
+    "story": "Garry stopped ex-Bellator champ Yaroslav Amosov in round 4, then told his critics to pay up.",
+    "chips": ["KO · R4 3:48", "GARRY 18-2", "AMOSOV NOW 30-2"],
+    "options": ["MAKHACHEV", "MORALES"],
+    "question": "Makhachev or Morales?"
+  }
+}
