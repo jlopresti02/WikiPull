@@ -1,0 +1,158 @@
+{
+  "carousel": true,
+  "story_id": "ufc-saudi-arabia-dec-5-results",
+  "headline": "UFC Saudi Arabia Results",
+  "color": "#d2202f",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "UFC Riyadh Results",
+      "fighter": [
+        "Roman Kopylov"
+      ],
+      "file": "drive-roman-kopylov",
+      "kicker": "Short-notice win",
+      "subtitle": "Kopylov def. Adesanya"
+    },
+    {
+      "type": "hook",
+      "title": "Five Straight",
+      "fighter": [
+        "Israel Adesanya"
+      ],
+      "file": "01-israel-adesanya-at-ufc-230",
+      "kicker": "Izzy's skid grows",
+      "subtitle": "Kopylov def. Adesanya"
+    },
+    {
+      "type": "result",
+      "label": "Main event · Middleweight",
+      "winner": [
+        "Roman Kopylov"
+      ],
+      "loser": [
+        "Israel Adesanya"
+      ],
+      "method": "Unanimous decision",
+      "detail": "49-46, 48-47, 48-47"
+    },
+    {
+      "type": "result",
+      "label": "Co-main · Welterweight",
+      "winner": [
+        "Ian Machado Garry",
+        "Ian Garry"
+      ],
+      "loser": [
+        "Yaroslav Amosov"
+      ],
+      "method": "KO (punches)",
+      "detail": "R4 3:48"
+    },
+    {
+      "type": "list",
+      "title": "Main Card",
+      "rows": [
+        [
+          "Luke Riley",
+          "Gabriel Santos",
+          "Dec"
+        ],
+        [
+          "Levan Chokheli",
+          "Islam Dulatov",
+          "Split dec"
+        ],
+        [
+          "Mairon Santos",
+          "Akbar Abdullaev",
+          "KO R2"
+        ],
+        [
+          "Magomed Tuchalov",
+          "Ion Cutelaba",
+          "Split dec"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Prelims",
+      "rows": [
+        [
+          "Uran Satybaldiev",
+          "Ivan Gnizditskiy",
+          "TKO R2"
+        ],
+        [
+          "Abdul Hussein",
+          "Hecher Sosa",
+          "Dec"
+        ],
+        [
+          "Elves Brener",
+          "Mateusz Rebecki",
+          "TKO"
+        ],
+        [
+          "Matthieu Duclos",
+          "Modestino Rodrigues",
+          "Dec"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "title": "More Prelims",
+      "rows": [
+        [
+          "Jafel Filho",
+          "Bruno Silva",
+          "Sub R1"
+        ],
+        [
+          "Pavel Andrusca",
+          "Mahammadali Osmanli",
+          "Split dec"
+        ],
+        [
+          "JunYong Park",
+          "Marco Tulio",
+          "Split dec"
+        ],
+        [
+          "Anvarbek Daniyalbekov",
+          "Robert Bryczek",
+          "Dec"
+        ]
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Should Izzy retire?",
+      "lines": [
+        "Comment your pick",
+        "Follow @wwitmma for results"
+      ]
+    }
+  ],
+  "caption": "Roman Kopylov beat Israel Adesanya by unanimous decision on short notice to headline UFC Saudi Arabia in Riyadh.\nRetire or keep going? 👇\n\nIt's a fifth straight loss for the former middleweight champ. Ian Machado Garry knocked out Yaroslav Amosov in round 4, and Mairon Santos landed a head-kick KO.\n\nSwipe for the full UFC results.",
+  "question": "Retire or keep going?",
+  "hashtags": [
+    "UFCSaudiArabia",
+    "UFC",
+    "MMANews",
+    "IsraelAdesanya",
+    "UFCResults"
+  ],
+  "sources": [
+    "theScore",
+    "Yahoo Sports",
+    "Sherdog"
+  ],
+  "slide_count": 8,
+  "photo_credits": [
+    "WWIT MMA News",
+    "MMMAnytt / CC BY 3.0"
+  ]
+}

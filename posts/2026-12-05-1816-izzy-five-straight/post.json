@@ -1,0 +1,82 @@
+{
+  "story_id": "adesanya-magomedov-out-kopylov-in-ufc-saudi-arabia",
+  "headline": "Five Straight",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Israel Adesanya",
+      "file": "01-israel-adesanya-at-ufc-230"
+    },
+    {
+      "type": "fighter",
+      "name": "Roman Kopylov",
+      "file": "drive-roman-kopylov"
+    }
+  ],
+  "color": "#d2202f",
+  "caption": "Israel Adesanya just lost his fifth fight in a row, this time to short-notice stand-in Roman Kopylov.\nRetire or keep going? 👇\n\nKopylov took a unanimous decision in the UFC Saudi Arabia main event in Riyadh, wobbling the former middleweight champ several times. Izzy hasn't won since April 2023.\n\n🔥 Hot take: Izzy's legacy is safe, and it's time to walk away.\nChange my mind.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "UFCSaudiArabia",
+    "IsraelAdesanya",
+    "RomanKopylov"
+  ],
+  "sources": [
+    "theScore",
+    "Yahoo Sports"
+  ],
+  "music_pool": "espn",
+  "question": "Retire or keep going?",
+  "hot_take": "Izzy's legacy is safe. It's time to *walk away*.",
+  "hot_tagline": "Change my mind.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "UFC · MIDDLEWEIGHT",
+    "kicker": "FIVE STRAIGHT LOSSES",
+    "hook": "Kopylov beats Izzy",
+    "left": [
+      {
+        "name": "Israel Adesanya",
+        "file": "01-israel-adesanya-at-ufc-230"
+      }
+    ],
+    "right": [
+      {
+        "name": "Roman Kopylov",
+        "file": "drive-roman-kopylov"
+      }
+    ],
+    "story": "Short-notice stand-in Roman Kopylov beat Adesanya by unanimous decision in the Riyadh main event.",
+    "chips": [
+      "49-46, 48-47, 48-47",
+      "LAST WIN: APRIL 2023",
+      "KOPYLOV: 3 STRAIGHT"
+    ],
+    "options": [
+      "RETIRE",
+      "KEEP GOING"
+    ],
+    "question": "Retire or keep going?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/israel-adesanya/cutouts/01-israel-adesanya-at-ufc-230.png",
+      "credit": "MMMAnytt / CC BY 3.0"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/roman-kopylov/cutouts/drive-roman-kopylov.png",
+      "credit": "WWIT MMA News"
+    }
+  },
+  "subject": {
+    "kind": "fighter",
+    "image": "images/israel-adesanya/cutouts/01-israel-adesanya-at-ufc-230.png",
+    "credit": "MMMAnytt / CC BY 3.0"
+  },
+  "music": "music/sports/01-sport-is-cool.mp3",
+  "music_credit": "\"Sport Is cool\" by Marco Margna / CC BY-SA 3.0",
+  "music_start": 160.5
+}
