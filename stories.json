@@ -2,6 +2,25 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-5-6pm",
+      "title": "Dec 5 6 PM run: UFC Saudi Arabia results carousel + 'Five Straight' (Adesanya) scheduled; Garry 'Pay Up' held for photo",
+      "event": null,
+      "first_reported": "2026-12-05",
+      "people": [],
+      "facts": [
+        "Sweep since 1 PM: UFC Saudi Arabia results (Kopylov UD Adesanya; Garry KO R4 Amosov). Nothing new from ONE or PFL; no qualifying adjacent story (Trial Reels off)",
+        "Dern vs. Gomes (UFC 338) still unconfirmed by UFC: kept held_for_evening one more day",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting before this run: nothing",
+        "Scheduled: results carousel 7:30 PM (not counted); 'Five Straight' v2 Reel 8:00 PM (Dec 5 count: 1 of 4)",
+        "Held: 'Pay Up' (Garry) for missing Garry photo; no-silhouette rule",
+        "Reels views (IGRE23, Dec 2-5): 65, 164, 178, 197, 139, 147, 53, 75; flat, no clear recovery",
+        "Bonuses not announced at run time"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
       "id": "ufc-saudi-arabia-dec-5-results",
       "title": "UFC Saudi Arabia (Dec 5, Riyadh) results carousel",
       "people": [
@@ -26,7 +45,10 @@
         {
           "post": "2026-12-05-1815-ufc-saudi-arabia-results",
           "kind": "new",
-          "format": "carousel"
+          "format": "carousel",
+          "scheduled_for": "2026-12-05T19:30:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=59042197556053481",
+          "image": "Kopylov (cover), Adesanya (hook); Garry result slide text-only"
         }
       ]
     },
@@ -45,20 +67,15 @@
         "Garry def. Amosov by KO (punches), R4 3:48: body kick, swarm, guillotine slam, punches. Garry 18-2, Amosov 30-2 (Yahoo/Uncrowned)",
         "Post-fight: 'Where's that killer instinct? Here it is. Pay up.' (answering Dana White's UFC 330 criticism); wants to fight anyone, anywhere, any time and more in 2027; jabbed at inactive welterweights (tied by Yahoo to Makhachev and Morales), named no opponent",
         "Yahoo: first stoppage since 2023, 11th win in 13 UFC fights, passes McGregor for most UFC wins by an Irish fighter",
-        "Garry had no photo before (no images/ folder); workflow tries Wikimedia this run. Right side: Islam Makhachev (drive photo)"
+        "Garry had no photo before (no images/ folder); workflow tries Wikimedia this run. Right side: Islam Makhachev (drive photo)",
+        "Dec 5 6 PM run: 'Pay Up' rendered (commit 8094691) but Wikimedia had no photo for 'Ian Machado Garry'/'Ian Garry': left side came out as a silhouette, so HELD FOR PHOTO, not scheduled. Queue file: posts/queue/2026-12-05-1817-garry-pay-up.json (commit 884ea89). User notified to add a Garry photo to Gemini Images. Re-queue with \"file\": \"drive-<slug>\" once a photo arrives; stale after ~Dec 7"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html",
         "https://sports.yahoo.com/mma/articles/stand-kopylov-beats-adesanya-two-225214456.html"
       ],
-      "posts": [
-        {
-          "post": "2026-12-05-1817-garry-pay-up",
-          "kind": "new",
-          "format": "reel",
-          "style": "v2"
-        }
-      ]
+      "posts": [],
+      "held_for_photo": true
     },
     {
       "id": "misc-dec-5-pm",
@@ -490,7 +507,9 @@
           "post": "2026-12-05-1816-izzy-five-straight",
           "kind": "update",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "scheduled_for": "2026-12-05T20:00:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-6081069193693282258"
         }
       ]
     },
