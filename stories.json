@@ -2,6 +2,25 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-5-10pm",
+      "title": "Dec 5 10 PM run: no qualifying new stories; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-05",
+      "people": [],
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing qualifying",
+        "UFC Saudi Arabia bonuses announced (Kopylov, Garry + 2 more, $100K each; Sherdog/Cageside Press): not a new fact worth a post; results carousel already scheduled 7:30 PM without bonuses slide",
+        "Skipped (talk/opinion): fans and columnists urging Adesanya to retire after fifth straight loss (Forbes, EssentiallySports, SB Nation); Adesanya's coach says let him write his own story (Sportskeeda). No retirement announcement from Adesanya",
+        "Already in ledger/old: Pinto vs. Spivac scrapped, Susurkaev and Veretennikov out of UFC 335",
+        "Garry 'Pay Up' still held for photo; Dern vs. Gomes still held_for_evening (unconfirmed)",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: nothing. Dec 5 count stays 1 of 4",
+        "Reels views (IGRE23, Dec 2-5): 65, 164, 178, 197, 139, 147, 53, 75; flat, no clear recovery (tonight's 8 PM Reel not in data yet)"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
       "id": "misc-dec-5-6pm",
       "title": "Dec 5 6 PM run: UFC Saudi Arabia results carousel + 'Five Straight' (Adesanya) scheduled; Garry 'Pay Up' held for photo",
       "event": null,
@@ -68,11 +87,13 @@
         "Post-fight: 'Where's that killer instinct? Here it is. Pay up.' (answering Dana White's UFC 330 criticism); wants to fight anyone, anywhere, any time and more in 2027; jabbed at inactive welterweights (tied by Yahoo to Makhachev and Morales), named no opponent",
         "Yahoo: first stoppage since 2023, 11th win in 13 UFC fights, passes McGregor for most UFC wins by an Irish fighter",
         "Garry had no photo before (no images/ folder); workflow tries Wikimedia this run. Right side: Islam Makhachev (drive photo)",
-        "Dec 5 6 PM run: 'Pay Up' rendered (commit 8094691) but Wikimedia had no photo for 'Ian Machado Garry'/'Ian Garry': left side came out as a silhouette, so HELD FOR PHOTO, not scheduled. Queue file: posts/queue/2026-12-05-1817-garry-pay-up.json (commit 884ea89). User notified to add a Garry photo to Gemini Images. Re-queue with \"file\": \"drive-<slug>\" once a photo arrives; stale after ~Dec 7"
+        "Dec 5 6 PM run: 'Pay Up' rendered (commit 8094691) but Wikimedia had no photo for 'Ian Machado Garry'/'Ian Garry': left side came out as a silhouette, so HELD FOR PHOTO, not scheduled. Queue file: posts/queue/2026-12-05-1817-garry-pay-up.json (commit 884ea89). User notified to add a Garry photo to Gemini Images. Re-queue with \"file\": \"drive-<slug>\" once a photo arrives; stale after ~Dec 7",
+        "Dec 5 10 PM run: still no Garry photo in Gemini Images (Drive checked); stays held_for_photo. New: Garry earned a $100,000 post-fight bonus (Sherdog, Cageside Press)"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html",
-        "https://sports.yahoo.com/mma/articles/stand-kopylov-beats-adesanya-two-225214456.html"
+        "https://sports.yahoo.com/mma/articles/stand-kopylov-beats-adesanya-two-225214456.html",
+        "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-bonuses-Ian-Garry-3-more-earn-36100000-203867"
       ],
       "posts": [],
       "held_for_photo": true
@@ -134,7 +155,8 @@
         "Bloody Elbow (Dec 5): Gomes's coach confirmed the title fight, after Dana White's war-room board leak and Gomes's earlier comments",
         "Matchup first reported Nov 10-11 (Bloody Elbow; BJPenn via Laerte Viana) as 'in the works for March'; never posted by @wwitmma. New facts now: event number, date, city, coach confirmation",
         "Dec 5 9 AM run: HELD FOR EVENING as a possible fight-announcement post (champion vs. contender, reported booking). 6 PM run decides against the UFC Saudi Arabia results; post only if it still clears the major-news bar, ideally with a UFC or ESPN/MMA Fighting confirmation. Photos: no images/ folders yet for Dern or Gomes (new names, workflow fetches from Wikimedia; Gomes may have none -> hold for photo)",
-        "Dec 5 6 PM run: not posted; still no UFC/ESPN/MMA Fighting confirmation, and the evening went to the UFC Saudi Arabia results. Stays held_for_evening for one more day; post when the UFC announces it, drop if still unconfirmed by Dec 7"
+        "Dec 5 6 PM run: not posted; still no UFC/ESPN/MMA Fighting confirmation, and the evening went to the UFC Saudi Arabia results. Stays held_for_evening for one more day; post when the UFC announces it, drop if still unconfirmed by Dec 7",
+        "Dec 5 10 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7"
       ],
       "sources": [
         "https://agentmma.com/news/93731-ufc-338-set-for-march-13-in-anaheim-with-two-title-fights",
