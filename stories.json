@@ -12,7 +12,9 @@
         "Posted from hold: Adesanya broken-foot UPDATE (v2 regular Reel)",
         "Dern vs. Gomes still unconfirmed by UFC/ESPN/MMA Fighting; Garry 'Pay Up' still held for photo",
         "Drive: no new files in Gemini Images or Sketch Videos since Dec 1",
-        "Metricool waiting before this run: nothing. Dec 6 count: 1 of 4"
+        "Metricool waiting before this run: nothing. Dec 6 count: 1 of 4",
+        "Scheduled: 'Broken Foot' v2 Reel 8:00 PM (Dec 6 count: 1 of 4)",
+        "Reels views (IGRE23, Dec 3-6): 205, 65, 172, 99, 150, 140, 200; flat, no clear recovery"
       ],
       "sources": [],
       "posts": []
@@ -602,7 +604,10 @@
           "post": "2026-12-06-1815-izzy-broken-foot",
           "kind": "update",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "scheduled_for": "2026-12-06T20:00:00-05:00",
+          "commit": "d530d69",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-5077950617598080843"
         }
       ]
     },
