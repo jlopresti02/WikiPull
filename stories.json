@@ -2,6 +2,22 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-6-6pm",
+      "title": "Dec 6 6 PM run: Adesanya 'Broken Foot' update posted from evening hold; nothing else qualifying",
+      "event": null,
+      "first_reported": "2026-12-06",
+      "people": [],
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing new qualifying on a quiet Sunday",
+        "Posted from hold: Adesanya broken-foot UPDATE (v2 regular Reel)",
+        "Dern vs. Gomes still unconfirmed by UFC/ESPN/MMA Fighting; Garry 'Pay Up' still held for photo",
+        "Drive: no new files in Gemini Images or Sketch Videos since Dec 1",
+        "Metricool waiting before this run: nothing. Dec 6 count: 1 of 4"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
       "id": "misc-dec-6-pm",
       "title": "Dec 6 1 PM run: no qualifying new stories; Adesanya broken-foot update still held for evening; nothing scheduled",
       "event": null,
@@ -127,7 +143,8 @@
         "Dec 5 6 PM run: 'Pay Up' rendered (commit 8094691) but Wikimedia had no photo for 'Ian Machado Garry'/'Ian Garry': left side came out as a silhouette, so HELD FOR PHOTO, not scheduled. Queue file: posts/queue/2026-12-05-1817-garry-pay-up.json (commit 884ea89). User notified to add a Garry photo to Gemini Images. Re-queue with \"file\": \"drive-<slug>\" once a photo arrives; stale after ~Dec 7",
         "Dec 5 10 PM run: still no Garry photo in Gemini Images (Drive checked); stays held_for_photo. New: Garry earned a $100,000 post-fight bonus (Sherdog, Cageside Press)",
         "Dec 6 9 AM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7). New (MMA Sucka, Dec 6): Garry says he'll be at UFC 335 (Prates vs. Morales, interim welterweight title, Dec 12) in case a replacement is needed",
-        "Dec 6 1 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)"
+        "Dec 6 1 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)",
+        "Dec 6 6 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html",
@@ -198,7 +215,8 @@
         "Dec 5 6 PM run: not posted; still no UFC/ESPN/MMA Fighting confirmation, and the evening went to the UFC Saudi Arabia results. Stays held_for_evening for one more day; post when the UFC announces it, drop if still unconfirmed by Dec 7",
         "Dec 5 10 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
         "Dec 6 9 AM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
-        "Dec 6 1 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7"
+        "Dec 6 1 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
+        "Dec 6 6 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7"
       ],
       "sources": [
         "https://agentmma.com/news/93731-ufc-338-set-for-march-13-in-anaheim-with-two-title-fights",
@@ -537,7 +555,8 @@
         "Dec 3 6 PM run: posted the official-confirmation UPDATE (UFC.com article) as a v2 regular Reel; hold flag dropped",
         "RESULT Dec 5: Roman Kopylov def. Israel Adesanya by unanimous decision (49-46, 48-47, 48-47) in the UFC Saudi Arabia main event, Riyadh. Adesanya's fifth straight loss, no win since April 2023; outlanded Kopylov but was wobbled several times (saved by the bell late in R4). Kopylov: three straight wins, wants to climb to the belt. Adesanya left his gloves on (theScore; Yahoo/Uncrowned 22:52 UTC)",
         "Dec 5 6 PM run: posted the result as an UPDATE ('Five Straight'), v2 regular Reel, Adesanya left / Kopylov right",
-        "Dec 6 9 AM run: NEW FACT. Adesanya said on Instagram Stories he broke or cracked his foot in round 1 or 2 vs. Kopylov and kept fighting; credited his corner for not letting him give up; said he's okay. No retirement announcement (Heavy via Yahoo Sports Dec 6; CagePress). HELD FOR EVENING as an UPDATE post ('Broken Foot'), v2, Adesanya left / Kopylov right"
+        "Dec 6 9 AM run: NEW FACT. Adesanya said on Instagram Stories he broke or cracked his foot in round 1 or 2 vs. Kopylov and kept fighting; credited his corner for not letting him give up; said he's okay. No retirement announcement (Heavy via Yahoo Sports Dec 6; CagePress). HELD FOR EVENING as an UPDATE post ('Broken Foot'), v2, Adesanya left / Kopylov right",
+        "Dec 6 6 PM run: posted the broken-foot UPDATE ('Broken Foot'), v2 regular Reel, Adesanya left / Kopylov right; hold flag dropped"
       ],
       "sources": [
         "https://www.si.com/fannation/mma/news/ufc-saudi-arabia-reportedly-hit-main-event-change-days-before-fight-card",
@@ -550,7 +569,8 @@
         "https://www.thescore.com/mma/news/3676478/kopylov-beats-adesanya-in-ufc-saudi-arabia-main-event",
         "https://sports.yahoo.com/mma/articles/stand-kopylov-beats-adesanya-two-225214456.html",
         "https://sports.yahoo.com/mma/articles/israel-adesanya-issues-statement-following-132324855.html",
-        "https://www.cagepress.com/israel-adesanya-issues-first-statement-after-suffering-5th-loss-in-a-row-against-roman-kopylov/"
+        "https://www.cagepress.com/israel-adesanya-issues-first-statement-after-suffering-5th-loss-in-a-row-against-roman-kopylov/",
+        "https://sports.yahoo.com/mma/article/israel-adesanya-issues-first-statement-after-suffering-5th-straight-loss-at-ufc-saudi-arabia-071626235.html"
       ],
       "posts": [
         {
@@ -577,9 +597,14 @@
           "style": "v2",
           "scheduled_for": "2026-12-05T20:00:00-05:00",
           "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-6081069193693282258"
+        },
+        {
+          "post": "2026-12-06-1815-izzy-broken-foot",
+          "kind": "update",
+          "format": "reel",
+          "style": "v2"
         }
-      ],
-      "held_for_evening": true
+      ]
     },
     {
       "id": "misc-dec-2-am",

@@ -1,0 +1,30 @@
+{
+  "story_id": "adesanya-magomedov-out-kopylov-in-ufc-saudi-arabia",
+  "headline": "Broken Foot",
+  "visual": [
+    {"type": "fighter", "name": "Israel Adesanya", "file": "01-israel-adesanya-at-ufc-230"},
+    {"type": "fighter", "name": "Roman Kopylov", "file": "drive-roman-kopylov"}
+  ],
+  "color": "#0f8a5f",
+  "caption": "UPDATE: Israel Adesanya says he fought most of his loss to Roman Kopylov on a broken foot.\nTough or reckless? 👇\n\nOn Instagram, the former UFC middleweight champ said he thinks he broke or cracked the foot in round 1 or 2 at UFC Saudi Arabia and credited his corner for keeping him in it. He says he's okay.\n\n🔥 Hot take: Izzy's heart was never the problem.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "UFC", "UFCSaudiArabia", "IsraelAdesanya", "RomanKopylov"],
+  "sources": ["Yahoo Sports", "Heavy"],
+  "music_pool": "espn",
+  "question": "Tough or reckless?",
+  "hot_take": "Izzy's *heart* was never the problem.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "UFC · MIDDLEWEIGHT",
+    "kicker": "FOUGHT ON A BROKEN FOOT",
+    "hook": "Izzy's injury reveal",
+    "left": [{"name": "Israel Adesanya", "file": "01-israel-adesanya-at-ufc-230"}],
+    "right": [{"name": "Roman Kopylov", "file": "drive-roman-kopylov"}],
+    "story": "Adesanya says he broke or cracked his foot early against Kopylov and kept fighting to the final bell.",
+    "chips": ["HURT IN ROUND 1 OR 2", "LOST BY DECISION", "SAYS HE'S OKAY"],
+    "options": ["TOUGH", "RECKLESS"],
+    "question": "Tough or reckless?"
+  }
+}
