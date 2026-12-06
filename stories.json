@@ -2,6 +2,24 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-6-pm",
+      "title": "Dec 6 1 PM run: no qualifying new stories; Adesanya broken-foot update still held for evening; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-06",
+      "people": [],
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing new qualifying on a quiet Sunday",
+        "Already in ledger/old: Strickland vs. Imavov UFC 337 board leak (Dec 4-5); UFC 335 withdrawals (Susurkaev, Veretennikov, Barber; Pyfer vs. Nickal moved); Garry offering to back up Prates vs. Morales",
+        "Adesanya broken-foot UPDATE stays held_for_evening for the 6 PM run; Dern vs. Gomes still unconfirmed by UFC/ESPN/MMA Fighting (drop if unconfirmed by Dec 7)",
+        "Nothing new from ONE or PFL (PFL Lyon Dec 19 card already set); no qualifying adjacent-sports story (Trial Reels off)",
+        "Drive: no new files in Gemini Images or Sketch Videos; still no Garry, Dern or Gomes photo",
+        "Metricool waiting: nothing. Dec 6 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-6): 200, 140, 150, 99, 172, 65, 205; flat, no clear recovery"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
       "id": "misc-dec-6-am",
       "title": "Dec 6 9 AM run: Adesanya broken-foot update held for evening; nothing scheduled",
       "event": null,
@@ -108,7 +126,8 @@
         "Garry had no photo before (no images/ folder); workflow tries Wikimedia this run. Right side: Islam Makhachev (drive photo)",
         "Dec 5 6 PM run: 'Pay Up' rendered (commit 8094691) but Wikimedia had no photo for 'Ian Machado Garry'/'Ian Garry': left side came out as a silhouette, so HELD FOR PHOTO, not scheduled. Queue file: posts/queue/2026-12-05-1817-garry-pay-up.json (commit 884ea89). User notified to add a Garry photo to Gemini Images. Re-queue with \"file\": \"drive-<slug>\" once a photo arrives; stale after ~Dec 7",
         "Dec 5 10 PM run: still no Garry photo in Gemini Images (Drive checked); stays held_for_photo. New: Garry earned a $100,000 post-fight bonus (Sherdog, Cageside Press)",
-        "Dec 6 9 AM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7). New (MMA Sucka, Dec 6): Garry says he'll be at UFC 335 (Prates vs. Morales, interim welterweight title, Dec 12) in case a replacement is needed"
+        "Dec 6 9 AM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7). New (MMA Sucka, Dec 6): Garry says he'll be at UFC 335 (Prates vs. Morales, interim welterweight title, Dec 12) in case a replacement is needed",
+        "Dec 6 1 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html",
@@ -178,7 +197,8 @@
         "Dec 5 9 AM run: HELD FOR EVENING as a possible fight-announcement post (champion vs. contender, reported booking). 6 PM run decides against the UFC Saudi Arabia results; post only if it still clears the major-news bar, ideally with a UFC or ESPN/MMA Fighting confirmation. Photos: no images/ folders yet for Dern or Gomes (new names, workflow fetches from Wikimedia; Gomes may have none -> hold for photo)",
         "Dec 5 6 PM run: not posted; still no UFC/ESPN/MMA Fighting confirmation, and the evening went to the UFC Saudi Arabia results. Stays held_for_evening for one more day; post when the UFC announces it, drop if still unconfirmed by Dec 7",
         "Dec 5 10 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
-        "Dec 6 9 AM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7"
+        "Dec 6 9 AM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
+        "Dec 6 1 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7"
       ],
       "sources": [
         "https://agentmma.com/news/93731-ufc-338-set-for-march-13-in-anaheim-with-two-title-fights",
