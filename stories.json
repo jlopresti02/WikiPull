@@ -2,6 +2,29 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-7-pm",
+      "title": "Dec 7 1 PM run: no qualifying new stories; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-07",
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing new qualifying on a quiet Monday",
+        "Skipped (talk/previews): Garry asks UFC to sign Jason Jackson; O'Malley claim about Garry; Teixeira compares Pereira to Tyson; Diego Lopes 'make the BMF great again'; Barry Hearn warns Dana White (talkSPORT); Topuria's brother predicts Pimblett fight; UFC 335 (Dec 12) previews",
+        "Already in ledger/old: Kade Ruotolo vs. Ok Rae Yoon (ONE Fight Night 50); UFC 335 withdrawals; UFC $300K Fight of the Year bonus (skipped 9 AM); Adesanya removed from Sherdog rankings",
+        "Dern vs. Gomes (UFC 338) still unconfirmed by UFC/ESPN/MMA Fighting: stays held_for_evening today only, drop at 10 PM if still unconfirmed. Garry 'Pay Up' still held for photo, stale after today",
+        "Nothing new from ONE or PFL; no qualifying adjacent story (Trial Reels off)",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: nothing. Dec 7 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-6): 200, 140, 151, 99, 186, 93, 226, 51; flat, no clear recovery (Adesanya 'Broken Foot' Dec 6 8 PM: 51)",
+        "Source access note: MMA Fighting and MMA Junkie pages couldn't be fetched this run (permission not granted); sweep used Sherdog, Yahoo, Bloody Elbow, MMAmania via search"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/list",
+        "https://www.newsnow.co.uk/h/Sport/MMA/Dana+White"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-7-am",
       "title": "Dec 7 9 AM run: no qualifying new stories; nothing scheduled",
       "event": null,
