@@ -2,6 +2,26 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-6-10pm",
+      "title": "Dec 6 10 PM run: no qualifying new stories; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-06",
+      "people": [],
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing new qualifying on a quiet Sunday night",
+        "Already in ledger/old: Garry offering to back up Prates vs. Morales (Sherdog Dec 6; UFC 336, Jan 30, Toronto); Oliveira dental procedure ahead of UFC 335; McGregor UFC 329 comments (talk)",
+        "Dern vs. Gomes (UFC 338) still unconfirmed by UFC/ESPN/MMA Fighting; drop if still unconfirmed Dec 7. Garry 'Pay Up' still held for photo (stale after Dec 7)",
+        "Nothing new from ONE or PFL (PFL Lyon Dec 19 card already set); no qualifying adjacent story (Trial Reels off)",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: nothing. Dec 6 count stays 1 of 4",
+        "Reels views (IGRE23, Dec 3-6): 200, 140, 150, 99, 172, 65, 205; flat, no clear recovery (tonight's 8 PM 'Broken Foot' Reel not in data yet)"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/Ian-Garry-offers-to-step-in-for-interim-UFC-title-fight-in-Toronto-203876"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-6-6pm",
       "title": "Dec 6 6 PM run: Adesanya 'Broken Foot' update posted from evening hold; nothing else qualifying",
       "event": null,
@@ -146,7 +166,8 @@
         "Dec 5 10 PM run: still no Garry photo in Gemini Images (Drive checked); stays held_for_photo. New: Garry earned a $100,000 post-fight bonus (Sherdog, Cageside Press)",
         "Dec 6 9 AM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7). New (MMA Sucka, Dec 6): Garry says he'll be at UFC 335 (Prates vs. Morales, interim welterweight title, Dec 12) in case a replacement is needed",
         "Dec 6 1 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)",
-        "Dec 6 6 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)"
+        "Dec 6 6 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)",
+        "Dec 6 10 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html",
@@ -218,7 +239,8 @@
         "Dec 5 10 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
         "Dec 6 9 AM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
         "Dec 6 1 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
-        "Dec 6 6 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7"
+        "Dec 6 6 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
+        "Dec 6 10 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7"
       ],
       "sources": [
         "https://agentmma.com/news/93731-ufc-338-set-for-march-13-in-anaheim-with-two-title-fights",
