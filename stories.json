@@ -2,6 +2,27 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-7-am",
+      "title": "Dec 7 9 AM run: no qualifying new stories; nothing scheduled",
+      "event": null,
+      "first_reported": "2026-12-07",
+      "people": [],
+      "facts": [
+        "Sweep since 10 PM Dec 6 (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing new qualifying on a quiet Sunday night/Monday morning",
+        "Skipped (not major/business): UFC adds $300K bonus for 2026 Fight of the Year (SB Nation via Yahoo, Dec 7); Adesanya removed from Sherdog's middleweight rankings (Sherdog, Dec 7)",
+        "Already in ledger/old: UFC 335 (Dec 12) withdrawals and additions; Garry passing McGregor's Irish wins record (in Garry entry); Fury vs. Joshua Dec 11 nothing new",
+        "Dern vs. Gomes (UFC 338) still unconfirmed by UFC/ESPN/MMA Fighting (only AgentMMA/Bloody Elbow/BJPenn reports): stays held_for_evening today only; drop at 10 PM if still unconfirmed. Garry 'Pay Up' still held for photo, stale after today",
+        "Nothing new from ONE or PFL (PFL Lyon Dec 19 card already set); no qualifying adjacent story (Trial Reels off)",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: nothing. Dec 7 count: 0 of 4",
+        "Reels views (IGRE23, Dec 4-7): 140, 151, 99, 186, 93, 226, 51 (Dec 6 8 PM 'Broken Foot', still early); flat, no clear recovery"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/ufc-announces-300k-bonus-2026-120156779.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-6-10pm",
       "title": "Dec 6 10 PM run: no qualifying new stories; nothing scheduled",
       "event": null,
