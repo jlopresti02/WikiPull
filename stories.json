@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-7-6pm",
+      "title": "Dec 7 6 PM run: no qualifying new stories; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-07",
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing new qualifying",
+        "Skipped (routine, no stars): UFC Sydney (Feb 6) adds Johnston vs. LaGrange, Bukauskas vs. Crute rematch, Nunes vs. Milosevic (Yahoo, Dec 7); UFC 335 adds King Green vs. Jared Gordon at 165 lb on short notice (Yahoo, Dec 7)",
+        "Already in ledger/old: UFC Fight of the Year bonus ($150K each, $300K total); UFC 335 withdrawals; Susurkaev out vs. Pinas",
+        "Dern vs. Gomes (UFC 338) still unconfirmed by UFC/ESPN/MMA Fighting: stays held_for_evening, drop at 10 PM if still unconfirmed. Garry 'Pay Up' still held for photo (no new Drive files), stale after today",
+        "Nothing new from ONE or PFL; no qualifying adjacent story (Trial Reels off)",
+        "Drive: no new files in Gemini Images since Dec 4",
+        "Metricool waiting: one user post (Makhachev vs. Volkanovski ball sim, Dec 8 3:30 PM). Dec 7 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-7): 51, 226, 93, 186, 99, 151, 140, 200; flat, no clear recovery"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/ufc-announces-three-fights-next-151226172.html",
+        "https://sports.yahoo.com/mma/articles/ufc-335-adds-two-fights-200616704.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-7-pm",
       "title": "Dec 7 1 PM run: no qualifying new stories; nothing scheduled",
       "people": [],
@@ -211,7 +233,8 @@
         "Dec 6 9 AM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7). New (MMA Sucka, Dec 6): Garry says he'll be at UFC 335 (Prates vs. Morales, interim welterweight title, Dec 12) in case a replacement is needed",
         "Dec 6 1 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)",
         "Dec 6 6 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)",
-        "Dec 6 10 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)"
+        "Dec 6 10 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after ~Dec 7)",
+        "Dec 7 6 PM run: still no Garry photo in Gemini Images; stays held_for_photo (stale after today)"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-results-ian-machado-garry-brutalizes-yaroslav-amosov-with-statement-ko-211312168.html",
@@ -284,7 +307,8 @@
         "Dec 6 9 AM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
         "Dec 6 1 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
         "Dec 6 6 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
-        "Dec 6 10 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7"
+        "Dec 6 10 PM run: still no UFC/ESPN/MMA Fighting confirmation; stays held_for_evening, drop if unconfirmed by Dec 7",
+        "Dec 7 6 PM run: still no UFC/ESPN/MMA Fighting confirmation; drop at 10 PM if unconfirmed"
       ],
       "sources": [
         "https://agentmma.com/news/93731-ufc-338-set-for-march-13-in-anaheim-with-two-title-fights",
