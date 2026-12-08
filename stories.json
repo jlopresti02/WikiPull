@@ -2,6 +2,27 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-8-6pm",
+      "title": "Dec 8 6 PM run: 'Christmas Clash' (Chimaev vs. MVP) posted from evening hold; nothing else qualifying",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-08",
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): nothing new qualifying",
+        "Skipped (talk): Dana White says he apologized to Barack Obama over Josh Hokit's White House remarks (Yahoo/Uncrowned, Dec 8); Ian Garry wants Rakhmonov rematch in Kazakhstan (Sherdog, callout, no booking); Strickland on UFC pay",
+        "Skipped (minor): Stephen Thompson to work UFC 335 broadcast desk (single assignment)",
+        "Already in ledger/old: UFC 335 withdrawals, Oliveira dental work; Fury vs. Joshua Dec 11 nothing new",
+        "Nothing new from ONE or PFL; Trial Reels off",
+        "Drive: no new files in Gemini Images or Sketch Videos since Dec 3",
+        "Metricool waiting: one user post (Makhachev vs. Poirier ball sim, Dec 9 3:30 PM, not counted). Dec 8 count before this run: 0 of 4"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/article/dana-white-says-barack-obama-gave-me-a-little-presidential-slapping-around-after-josh-hokits-white-house-remarks-184730654.html",
+        "https://www.sherdog.com/news/news/Ian-Garry-is-ready-to-face-Shavkat-Rakhmonov-in-enemy-hostile-territory-203908"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-8-pm",
       "title": "Dec 8 1 PM run: no qualifying new stories; Chimaev vs. MVP (ALF) stays held for evening; nothing scheduled",
       "people": [],
@@ -54,14 +75,22 @@
       "facts": [
         "Sherdog (Dec 7, syndicated on Yahoo 20:23 UTC): Chimaev and Michael 'Venom' Page announced as headliners of an ALF event on Dec 25 in Tbilisi, Georgia; reported as a grappling contest, ALF has not clarified the ruleset",
         "Comes six days after Chimaev's RAF 16 wrestling match vs. Rashad Evans (Dec 19, Long Island; already posted Nov 18)",
-        "Dec 8 9 AM run: HELD FOR EVENING as a star booking (follows Chimaev-Weidman / Chimaev-Evans precedent). Photos: Chimaev Drive cutouts (drive-khamzat-chimaev*); Michael Page Wikimedia cutout (images/michael-page, used Oct 10)"
+        "Dec 8 9 AM run: HELD FOR EVENING as a star booking (follows Chimaev-Weidman / Chimaev-Evans precedent). Photos: Chimaev Drive cutouts (drive-khamzat-chimaev*); Michael Page Wikimedia cutout (images/michael-page, used Oct 10)",
+        "Dec 8 6 PM run: still reported as grappling (MMA Mania, Dec 8); posted from evening hold as v2 Reel"
       ],
       "sources": [
         "https://www.sherdog.com/news/news/Khamzat-Chimaev-lines-up-Rashad-Evans-Michael-Page-in-sixday-span-203898",
-        "https://sports.yahoo.com/mma/articles/khamzat-chimaev-lines-rashad-evans-202331702.html"
+        "https://sports.yahoo.com/mma/articles/khamzat-chimaev-lines-rashad-evans-202331702.html",
+        "https://www.mmamania.com/ufc-news/490602/khamzat-chimaev-grapple-michael-page-christmas-day-alf-league-stupid"
       ],
-      "held_for_evening": true,
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-08-1815-chimaev-vs-mvp",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "misc-dec-7-10pm",
