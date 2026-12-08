@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-8-pm",
+      "title": "Dec 8 1 PM run: no qualifying new stories; Chimaev vs. MVP (ALF) stays held for evening; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-08",
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings, star names, boxing/adjacent): nothing new qualifying",
+        "Skipped (talk): Sean Strickland slams UFC pay, says 'the fall of Izzy is by design' (Sherdog, Dec 8); Pereira on a Jon Jones return (talk, older)",
+        "Already in ledger/old: UFC 335 (Dec 12) withdrawals (Veretennikov out vs. Humphrey, Barber out); UFC 336 poster (Van vs. Kape); Fury vs. Joshua Dec 11 nothing new",
+        "Nothing new from ONE or PFL; no qualifying adjacent story (Trial Reels off)",
+        "Chimaev vs. Michael Page (ALF, Dec 25) stays held_for_evening for the 6 PM run",
+        "Drive: no new files in Gemini Images or Sketch Videos since Dec 3",
+        "Metricool waiting: one user post (Makhachev vs. Volkanovski ball sim, Dec 8 3:30 PM, not counted). Dec 8 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-7): 200, 140, 151, 99, 190, 93, 228, 63; flat, no clear recovery",
+        "Source access note: Sherdog news list fetch permission not answered; sweep used web search"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/The-fall-of-Izzy-is-by-design-Sean-Strickland-slams-UFC-pay-203906"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-8-am",
       "title": "Dec 8 9 AM run: Chimaev vs. MVP (ALF, Dec 25) held for evening; nothing scheduled",
       "people": [],
