@@ -2,6 +2,46 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-8-am",
+      "title": "Dec 8 9 AM run: Chimaev vs. MVP (ALF, Dec 25) held for evening; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-08",
+      "facts": [
+        "Sweep since 10 PM Dec 7 (UFC, PFL, ONE, bookings, injuries, signings, boxing/adjacent): one qualifying story, Chimaev vs. Michael Page grappling headliner at ALF Tbilisi Dec 25 (held for evening)",
+        "Skipped (talk/no booking): Vettori posts 'Vettori Adesanya 3' callout (NY Fights via Yahoo, Dec 8); Amosov reacts to Garry loss; Poirier in Road House 2 teaser",
+        "Skipped (adjacent, Trial Reels off): Chiesa vs. Gilbert Burns grappling match at UFC BJJ in January (Sherdog); Robert Duran Jr. KOs Victor Ortiz at BKB 62",
+        "Already in ledger/old: UFC 335 (Dec 12) King Green vs. Gordon addition and withdrawals; Oliveira still on after dental procedure; UFC 336 poster (Van vs. Kape, Prates vs. Morales already posted); Fury vs. Joshua Dec 11 nothing new",
+        "Nothing new from ONE or PFL (PFL Lyon Dec 19 card already set)",
+        "Drive: no new files in Gemini Images or Sketch Videos since Dec 3",
+        "Metricool waiting: one user post (Makhachev vs. Volkanovski ball sim, Dec 8 3:30 PM, not counted). Dec 8 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-7): 200, 140, 151, 99, 190, 93, 228, 63; flat, no clear recovery"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
+      "id": "chimaev-vs-michael-page-alf-tbilisi",
+      "title": "Khamzat Chimaev vs. Michael 'Venom' Page headlines ALF event on Christmas Day in Tbilisi (reported as grappling)",
+      "people": [
+        "Khamzat Chimaev",
+        "Michael Page"
+      ],
+      "event": "ALF event (Dec 25, 2026, Tbilisi, Georgia)",
+      "first_reported": "2026-12-07",
+      "facts": [
+        "Sherdog (Dec 7, syndicated on Yahoo 20:23 UTC): Chimaev and Michael 'Venom' Page announced as headliners of an ALF event on Dec 25 in Tbilisi, Georgia; reported as a grappling contest, ALF has not clarified the ruleset",
+        "Comes six days after Chimaev's RAF 16 wrestling match vs. Rashad Evans (Dec 19, Long Island; already posted Nov 18)",
+        "Dec 8 9 AM run: HELD FOR EVENING as a star booking (follows Chimaev-Weidman / Chimaev-Evans precedent). Photos: Chimaev Drive cutouts (drive-khamzat-chimaev*); Michael Page Wikimedia cutout (images/michael-page, used Oct 10)"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/Khamzat-Chimaev-lines-up-Rashad-Evans-Michael-Page-in-sixday-span-203898",
+        "https://sports.yahoo.com/mma/articles/khamzat-chimaev-lines-rashad-evans-202331702.html"
+      ],
+      "held_for_evening": true,
+      "posts": []
+    },
+    {
       "id": "misc-dec-7-10pm",
       "title": "Dec 7 10 PM run: no qualifying new stories; nothing scheduled",
       "people": [],
