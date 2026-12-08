@@ -1,8 +1,8 @@
 
-== 2026-12-06-1815-izzy-broken-foot.json
-Image: {'type': 'fighter', 'name': 'Israel Adesanya', 'file': '01-israel-adesanya-at-ufc-230'} -> fighter images/israel-adesanya/cutouts/01-israel-adesanya-at-ufc-230.png  headline: Broken Foot
-v2 left: images/israel-adesanya/cutouts/01-israel-adesanya-at-ufc-230.png
-v2 right: images/roman-kopylov/cutouts/drive-roman-kopylov.png
-Music: music/sports/03-blood-sport-war.mp3 from 8.5s
-Rendered posts/2026-12-06-1815-izzy-broken-foot/post.png (fighter)
-Rendered posts/2026-12-06-1815-izzy-broken-foot/reel.mp4 (format v2)
+== 2026-12-08-1815-chimaev-vs-mvp.json
+Image: {'type': 'fighter', 'name': 'Khamzat Chimaev', 'file': 'drive-khamzat-chimaev-2'} -> fighter images/khamzat-chimaev/cutouts/drive-khamzat-chimaev-2.png  headline: Christmas Clash
+v2 left: images/khamzat-chimaev/cutouts/drive-khamzat-chimaev-2.png
+v2 right: images/michael-page/cutouts/01-michael-page.png
+Music: music/news-intro/01-intro-a-new-song.mp3 from 22.25s
+Rendered posts/2026-12-08-1815-chimaev-vs-mvp/post.png (fighter)
+Rendered posts/2026-12-08-1815-chimaev-vs-mvp/reel.mp4 (format v2)
