@@ -14,7 +14,8 @@
         "Already in ledger/old: UFC 335 withdrawals, Oliveira dental work; Fury vs. Joshua Dec 11 nothing new",
         "Nothing new from ONE or PFL; Trial Reels off",
         "Drive: no new files in Gemini Images or Sketch Videos since Dec 3",
-        "Metricool waiting: one user post (Makhachev vs. Poirier ball sim, Dec 9 3:30 PM, not counted). Dec 8 count before this run: 0 of 4"
+        "Metricool waiting: one user post (Makhachev vs. Poirier ball sim, Dec 9 3:30 PM, not counted). Dec 8 count before this run: 0 of 4",
+        "Reels views (IGRE23, Dec 1-7): 105, 65, 164, 180, 200, 140, 151, 99, 190, 93, 228, 63; flat, no clear recovery"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/article/dana-white-says-barack-obama-gave-me-a-little-presidential-slapping-around-after-josh-hokits-white-house-remarks-184730654.html",
@@ -88,7 +89,9 @@
           "post": "2026-12-08-1815-chimaev-vs-mvp",
           "kind": "new",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "scheduled_for": "2026-12-08T19:00:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=1115745387126670504"
         }
       ]
     },
