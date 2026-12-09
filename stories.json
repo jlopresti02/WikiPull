@@ -2,6 +2,50 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-9-pm",
+      "title": "Dec 9 1 PM run: Garbrandt vs. Vera (UFC Cleveland, official) held for evening; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-09",
+      "facts": [
+        "Sweep since 9 AM (UFC, PFL, ONE, bookings, injuries, signings, star names, boxing/adjacent): one qualifying update, Garbrandt's farewell fight made official vs. Carlos Vera (held for evening)",
+        "Skipped (talk): Alex Pereira drops hint about his next fight (DAZN, Dec 9); Ethyn Ewing names fighters who turned him down before Kyler Phillips (MMA Fighting; bout already on UFC 335)",
+        "Already in ledger/old: Oliveira cut above eye/dental work before UFC 335 (fight still on); Fury vs. Joshua 'breach of contract' row (Express, boxing, Trial Reels off); UFC 335 card",
+        "Nothing new from ONE or PFL; no qualifying adjacent story (Trial Reels off)",
+        "Drive: no new files in Gemini Images or Sketch Videos since Dec 3",
+        "Metricool waiting: one user post (Makhachev vs. Poirier ball sim, Dec 9 3:30 PM, not counted). Dec 9 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-9): 201, 204, 65, 230, 98, 193, 101, 152, 141, 201; unchanged since 9 AM, steady ~150-200"
+      ],
+      "sources": [
+        "https://cagesidepress.com/2026/12/09/garbrandt-retirement-fight-ufc-cleveland/"
+      ],
+      "posts": []
+    },
+    {
+      "id": "garbrandt-vs-vera-ufc-cleveland-official",
+      "title": "UPDATE: Cody Garbrandt's farewell fight is official, vs. Carlos Vera in the UFC Cleveland co-main (Feb 13, 2027)",
+      "people": [
+        "Cody Garbrandt",
+        "Carlos Vera"
+      ],
+      "event": "UFC Fight Night Cleveland (Feb 13, 2027, Rocket Arena)",
+      "first_reported": "2026-12-09",
+      "held_for_evening": true,
+      "facts": [
+        "Update to garbrandt-ufc-cleveland-farewell-fight (posted Nov 27 as 'Last Dance', no opponent then): opponent now named and bout official via UFC press release Wednesday Dec 9",
+        "Garbrandt (15-8) vs. Carlos Vera (12-4) is the co-main event of UFC Cleveland, Feb 13, 2027, at Rocket Arena; Garbrandt has said this will be his last fight",
+        "Main event Joe Pyfer vs. Bo Nickal; also Alex Perez vs. Mitch Raposo, Sean King III vs. Ollie Schmid, Oleksiejczuk vs. Loder, Trembley vs. Zecchini, Leka vs. Petersen",
+        "Garbrandt is 1-3 in his last four, coming off a loss to Adrian Yanez; Vera, 39, from Ecuador, is 1-1 in the UFC and hasn't fought since March 2025",
+        "Photo note for 6 PM run: no Carlos Vera photo in images/ or Drive, and 'Carlos Vera' risks a wrong Wikimedia match (common name); left = Garbrandt (cutout exists), right needs another relevant person with a photo (TJ Dillashaw was used Nov 27) or hold",
+        "Qualifies as a fight announcement with a former champion (major-news-only rules); held for evening per reach-recovery rules"
+      ],
+      "sources": [
+        "https://cagesidepress.com/2026/12/09/garbrandt-retirement-fight-ufc-cleveland/",
+        "Heavy.com: 'Cody Garbrandt Gets Retirement Fight at UFC Cleveland' (Dec 9)"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-9-am",
       "title": "Dec 9 9 AM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
