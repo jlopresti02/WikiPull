@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-9-am",
+      "title": "Dec 9 9 AM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-09",
+      "facts": [
+        "Sweep since 10 PM Dec 8 (UFC, PFL, ONE, bookings, injuries, signings, star names, boxing/adjacent): nothing new qualifying under major-news-only rules",
+        "Skipped (boxing/business, Trial Reels off): Eddie Hearn alleges contract breach over UFC's role in Fury vs. Joshua; Dana White swipe at Hearn (Sherdog, Dec 9); Jake Paul's Christmas Eve card adds 10 fights",
+        "Skipped (talk/preview): Ian Garry dismisses UFC tension talk; Oliveira on Pereira opening at UFC 335; UFC 335 previews",
+        "Already in ledger/old: UFC 335 (Dec 12) card moves (King Green vs. Gordon to main card, Hill vs. Dyer added, Susurkaev out/Pinas vs. Ewert), Oliveira dental work; Pereira title-shot talk; Fury vs. Joshua Dec 11 on",
+        "Nothing new from ONE or PFL (PFL MENA/Africa finals previews only)",
+        "Drive: no new files in Gemini Images or Sketch Videos since Dec 3",
+        "Metricool waiting: one user post (Makhachev vs. Poirier ball sim, Dec 9 3:30 PM, not counted). Dec 9 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-9): 201, 152, 141, 101, 193, 98, 230, 65, 204 (Chimaev vs. MVP), 201; steady ~200, no further recovery"
+      ],
+      "sources": [
+        "https://www.sherdog.com/",
+        "https://www.fight.tv/post/ufc-335-fight-week-oliveira-lopes-latest-start-times"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-8-10pm",
       "title": "Dec 8 10 PM run: no qualifying new stories; nothing scheduled",
       "people": [],
