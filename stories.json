@@ -2,6 +2,25 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-8-10pm",
+      "title": "Dec 8 10 PM run: no qualifying new stories; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-08",
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, star names, boxing/adjacent): nothing new qualifying on a quiet Tuesday night",
+        "Skipped (talk): Alex Pereira says a UFC 335 win over Pavlovich is '100% certain' to earn a heavyweight title shot (BoxingNews via Yardbarker, Dec 8); Joe Rogan calling UFC 335 (broadcast team)",
+        "Already in ledger/old: UFC 335 (Dec 12) withdrawals, Oliveira dental work; McGregor rehab update (Dec 2); Fury vs. Joshua Dec 11 nothing new; PFL Lyon Dec 19 card set; ONE Fight Night 50 card",
+        "Drive: no new files in Gemini Images or Sketch Videos since Dec 3",
+        "Metricool waiting: one user post (Makhachev vs. Poirier ball sim, Dec 9 3:30 PM, not counted). Dec 8 count: 1 of 4 (Chimaev vs. MVP 7 PM)",
+        "Reels views (IGRE23, Dec 3-7): 200, 140, 151, 99, 190, 93, 228, 63; flat, no clear recovery (tonight's 7 PM Chimaev Reel not in data yet)"
+      ],
+      "sources": [
+        "https://yardbarker.com/mma/articles/pereira_100_certain_ufc_335_win_earns_title_shot/s1_17349_44683988"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-8-6pm",
       "title": "Dec 8 6 PM run: 'Christmas Clash' (Chimaev vs. MVP) posted from evening hold; nothing else qualifying",
       "people": [],
