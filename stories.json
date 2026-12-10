@@ -28,7 +28,10 @@
           "post": "2026-12-10-1815-fight-fixing-charges",
           "kind": "new",
           "format": "reel",
-          "style": "serious"
+          "style": "serious",
+          "image": "fighter photo (Darrick Minner, Wikimedia, cropped to remove an uninvolved person)",
+          "scheduled_for": "2026-12-10T19:00:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-1213571435617173402"
         }
       ]
     },
@@ -43,7 +46,10 @@
         "Skipped (talk): Oliveira injury-claims talk; Pereira/Strickland sparring footage; du Plessis on Adesanya; Dana White vs. Eddie Hearn joint interview spat (business/boxing); Masvidal on Mike Perry rumors",
         "Skipped (boxing, Trial Reels off): Fury vs. Joshua weigh-in faceoff; Mayweather exhibition scheduled",
         "Drive: no new files in Gemini Images or Sketch Videos",
-        "Metricool waiting: nothing. Dec 10 count before this run: 0 of 4"
+        "Metricool waiting: nothing. Dec 10 count before this run: 0 of 4",
+        "Scheduled: 'Fixing Charges' serious Reel 7:00 PM (Darrick Minner photo). Dec 10 count: 1 of 4",
+        "Garbrandt vs. Vera stays held_for_photo (no Carlos Vera photo); stale after ~Dec 11",
+        "Reels views (IGRE23, Dec 3-10): 65, 210, 226, 67, 230, 98, 193, 101, 152, 141, 201; steady ~150-200"
       ],
       "sources": [
         "https://www.yardbarker.com/mma"
