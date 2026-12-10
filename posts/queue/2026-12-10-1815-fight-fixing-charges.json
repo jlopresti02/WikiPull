@@ -5,19 +5,8 @@
   "visual": [
     {
       "type": "fighter",
-      "name": "James Krause"
-    },
-    {
-      "type": "fighter",
-      "name": "James Krause (fighter)"
-    },
-    {
-      "type": "fighter",
-      "name": "Darrick Minner"
-    },
-    {
-      "type": "fighter",
-      "name": "Jeff Molina"
+      "name": "Darrick Minner",
+      "file": "02-darrick-minner-solo"
     }
   ],
   "color": "#111111",
@@ -46,10 +35,5 @@
     "closing": "All are presumed innocent unless proven guilty.",
     "closing_sub": "The others are expected to surrender next week."
   },
-  "reel": true,
-  "subject": {
-    "kind": "fighter",
-    "image": "images/darrick-minner/cutouts/01-darrick-minner-at-mcf-18.png",
-    "credit": "MidwestCF / CC BY-SA 4.0"
-  }
+  "reel": true
 }
