@@ -2,6 +2,27 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-10-am",
+      "title": "Dec 10 9 AM run: no qualifying new stories; Garbrandt vs. Vera still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-10",
+      "facts": [
+        "Sweep since 10 PM Dec 9 (UFC, PFL, ONE, bookings, injuries, signings, star names, boxing/adjacent): nothing new qualifying under major-news-only rules",
+        "Skipped (not a star/major): Macy Chiasson (TUF 28 winner, 10-7) announces retirement on Instagram (Heavy/Yahoo, Dec 9); Sean King III vs. Oliver Schmid at UFC Cleveland (already in Garbrandt card facts, routine)",
+        "Skipped (talk/old): Jon Jones picks Topuria over Makhachev; Oliveira plays down UFC 335 cut talk (already skipped); Fury vs. Joshua final presser, prank, coin toss for ring walk (boxing, Trial Reels off)",
+        "Nothing new from ONE (Fight Night 50 Ruotolo vs. Ok already known) or PFL (Lyon Dec 19 set)",
+        "Garbrandt vs. Vera stays held_for_photo: no new files in Gemini Images or Sketch Videos since Dec 3; stale after ~Dec 11",
+        "Metricool waiting: nothing. Dec 10 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-10): 65, 210, 226, 67, 230, 98, 193, 101, 152, 141, 201; steady ~150-200"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/macy-chiasson-announces-retirement-ufc-190705252.html",
+        "https://www.ksat.com/sports/2026/12/09/fury-and-joshua-trade-barbs-after-prank-interrupts-press-conference-ring-walk-settled-by-coin-toss/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-9-10pm",
       "title": "Dec 9 10 PM run: no qualifying new stories; Garbrandt vs. Vera still held for photo; nothing scheduled",
       "people": [],
