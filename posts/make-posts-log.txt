@@ -1,8 +1,26 @@
+Searching Wikimedia Commons for: James Krause
+  No file names matched; falling back to looser results.
+  No file names matched; falling back to looser results.
+  No openly licensed images found.
+Done: 0 image(s) saved.
+Searching Wikimedia Commons for: James Krause (fighter)
+  No file names matched; falling back to looser results.
+  No file names matched; falling back to looser results.
+  No openly licensed images found.
+Done: 0 image(s) saved.
+Searching Wikimedia Commons for: Darrick Minner
+  saved images/darrick-minner/01-darrick-minner-at-mcf-18.jpg  [CC BY-SA 4.0]
+Done: 1 image(s) saved.
+[0;93m2026-12-10 23:06:49.376831661 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Using background-removal model: birefnet-portrait
+  cutout images/darrick-minner/cutouts/01-darrick-minner-at-mcf-18.png
+Done: 1 new cutout(s).
 
-== 2026-12-08-1815-chimaev-vs-mvp.json
-Image: {'type': 'fighter', 'name': 'Khamzat Chimaev', 'file': 'drive-khamzat-chimaev-2'} -> fighter images/khamzat-chimaev/cutouts/drive-khamzat-chimaev-2.png  headline: Christmas Clash
-v2 left: images/khamzat-chimaev/cutouts/drive-khamzat-chimaev-2.png
-v2 right: images/michael-page/cutouts/01-michael-page.png
-Music: music/news-intro/01-intro-a-new-song.mp3 from 22.25s
-Rendered posts/2026-12-08-1815-chimaev-vs-mvp/post.png (fighter)
-Rendered posts/2026-12-08-1815-chimaev-vs-mvp/reel.mp4 (format v2)
+== 2026-12-10-1815-fight-fixing-charges.json
+$ fetch.py James Krause --count 5
+$ fetch.py James Krause (fighter) --count 5
+$ fetch.py Darrick Minner --count 5
+$ cutout.py /home/runner/work/WikiPull/WikiPull/images/darrick-minner
+Image: {'type': 'fighter', 'name': 'Darrick Minner'} -> fighter images/darrick-minner/cutouts/01-darrick-minner-at-mcf-18.png  headline: Fixing Charges
+Rendered posts/2026-12-10-1815-fight-fixing-charges/post.png (fighter)
+Rendered posts/2026-12-10-1815-fight-fixing-charges/reel.mp4 (format serious)
