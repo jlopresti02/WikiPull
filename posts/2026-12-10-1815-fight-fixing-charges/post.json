@@ -35,5 +35,10 @@
     "closing": "All are presumed innocent unless proven guilty.",
     "closing_sub": "The others are expected to surrender next week."
   },
-  "reel": true
+  "reel": true,
+  "subject": {
+    "kind": "fighter",
+    "image": "images/darrick-minner/cutouts/02-darrick-minner-solo.png",
+    "credit": "MidwestCF / CC BY-SA 4.0"
+  }
 }
