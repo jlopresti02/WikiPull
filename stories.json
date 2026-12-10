@@ -2,6 +2,26 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-9-10pm",
+      "title": "Dec 9 10 PM run: no qualifying new stories; Garbrandt vs. Vera still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-09",
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, star names, boxing/adjacent): nothing new qualifying under major-news-only rules",
+        "Skipped (talk/minor): Adesanya drops in UFC rankings, stays top 15; Chimaev on Makhachev vs. Khabib; Pereira predicts Adesanya comeback; Ian Garry on Dana White; DWCS winner (former UFC security employee) booked for debut (routine booking)",
+        "Already in ledger/old: Merab vs. Kenzo Biyong (RAF 16, Dec 19); ONE Fight Night 50 (Ruotolo vs. Ok); UFC 335 withdrawals (Veretennikov, Barber); PFL Lyon Dec 19 card",
+        "Garbrandt vs. Vera stays held_for_photo: no new files in Gemini Images (none since Dec 3), so still no Carlos Vera photo; stale after ~Dec 11",
+        "Drive: no new files in Gemini Images or Sketch Videos since Dec 3",
+        "Metricool waiting: nothing. Dec 9 count: 0 of 4",
+        "Reels views (IGRE23, Dec 3-9): 201, 204, 65, 230, 98, 193, 101, 152, 141, 201; unchanged, steady ~150-200"
+      ],
+      "sources": [
+        "https://www.yardbarker.com/mma"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-9-6pm",
       "title": "Dec 9 6 PM run: Garbrandt vs. Vera held for a Carlos Vera photo; nothing scheduled",
       "people": [],
