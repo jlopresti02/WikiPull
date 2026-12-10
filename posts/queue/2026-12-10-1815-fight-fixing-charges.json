@@ -1,0 +1,29 @@
+{
+  "story_id": "ex-ufc-fighters-charged-fight-fixing",
+  "headline": "Fixing Charges",
+  "format": "serious",
+  "visual": [
+    {"type": "fighter", "name": "James Krause"},
+    {"type": "fighter", "name": "James Krause (fighter)"},
+    {"type": "fighter", "name": "Darrick Minner"},
+    {"type": "fighter", "name": "Jeff Molina"}
+  ],
+  "color": "#111111",
+  "caption": "Former UFC fighters, including coach James Krause, have been charged in a federal fight-fixing case.\nProsecutors in Brooklyn charged Krause, Darrick Minner, Jeff Molina and Isaac Dulgarian with wire fraud conspiracy, sports bribery and money laundering conspiracy, per ESPN. The case reportedly centers on Minner's 2022 UFC loss. Bettor Shay Weingarten was arrested Thursday.\n\nAll are presumed innocent unless proven guilty.",
+  "hashtags": ["MMANews", "UFC", "MMA", "JamesKrause", "DarrickMinner"],
+  "sources": ["ESPN", "Yahoo Sports"],
+  "serious": {
+    "tag": "MMA NEWS",
+    "kicker": "REPORTED",
+    "title": "Ex-UFC fighters charged in fight-fixing case",
+    "facts": [
+      "Federal indictment filed in Brooklyn, per ESPN",
+      "Krause, Minner, Molina and Dulgarian named",
+      "Case centers on Minner's 2022 UFC loss",
+      "Bettor Shay Weingarten arrested Thursday"
+    ],
+    "closing": "All are presumed innocent unless proven guilty.",
+    "closing_sub": "The others are expected to surrender next week."
+  },
+  "reel": true
+}

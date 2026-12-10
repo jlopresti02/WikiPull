@@ -2,6 +2,55 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "ex-ufc-fighters-charged-fight-fixing",
+      "title": "Former UFC fighters James Krause, Darrick Minner, Jeff Molina and Isaac Dulgarian indicted in federal fight-fixing case",
+      "people": [
+        "James Krause",
+        "Darrick Minner",
+        "Jeff Molina",
+        "Isaac Dulgarian",
+        "Shalom Weingarten"
+      ],
+      "event": null,
+      "first_reported": "2026-12-10",
+      "facts": [
+        "Indictment from the U.S. Attorney's Office, Eastern District of New York (per ESPN): wire fraud conspiracy, sports bribery, money laundering conspiracy; two bookmakers also named",
+        "Professional bettor Shalom 'Shay' Weingarten arrested Thursday Dec 10; Krause, Minner, Molina and Dulgarian expected to surrender next week",
+        "Case centers on Minner's 2022 first-round loss to Shayilan Nuerdanbieke in Las Vegas (apparent knee injury) after large reported wagers; Molina was earlier suspended by NSAC for betting on it",
+        "Related to earlier ledger story hernandez-federal-questioning-ufc-324-betting (Oct 1)"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/multiple-ufc-veterans-indicted-charges-185257847.html",
+        "https://sports.yahoo.com/mma/breaking-news/article/former-ufc-fighters-charged-in-alleged-fight-rigging-scheme-193857198.html"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-10-1815-fight-fixing-charges",
+          "kind": "new",
+          "format": "reel",
+          "style": "serious"
+        }
+      ]
+    },
+    {
+      "id": "misc-dec-10-6pm",
+      "title": "Dec 10 6 PM run: ex-UFC fighters charged in fight-fixing case (serious Reel); Garbrandt vs. Vera still held for photo",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-10",
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, star names, boxing/adjacent): one qualifying story, the federal fight-fixing indictment (Krause, Minner, Molina, Dulgarian)",
+        "Skipped (talk): Oliveira injury-claims talk; Pereira/Strickland sparring footage; du Plessis on Adesanya; Dana White vs. Eddie Hearn joint interview spat (business/boxing); Masvidal on Mike Perry rumors",
+        "Skipped (boxing, Trial Reels off): Fury vs. Joshua weigh-in faceoff; Mayweather exhibition scheduled",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Metricool waiting: nothing. Dec 10 count before this run: 0 of 4"
+      ],
+      "sources": [
+        "https://www.yardbarker.com/mma"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-10-pm",
       "title": "Dec 10 1 PM run: no qualifying new stories; Garbrandt vs. Vera still held for photo; nothing scheduled",
       "people": [],
