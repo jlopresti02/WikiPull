@@ -2,6 +2,27 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-11-6pm",
+      "title": "Dec 11 6 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-11",
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, star names, adjacent): nothing new qualifying under major-news-only rules",
+        "UFC 335 weigh-ins final: no fights lost; Pereira and Pavlovich on weight (Pavlovich slightly heavier, career-low per Bloody Elbow); only miss Junior Tafa (already skipped)",
+        "Skipped (talk/callout): Holloway won't wait for McGregor, eyes lightweight/BMF titles; Masvidal open to Mike Perry fight; Dana says UFC 335 make-or-break for Pereira (Sherdog)",
+        "Skipped (boxing, Trial Reels off): Ryan Garcia vs. Teofimo Lopez set Feb 6 Las Vegas; Jake Paul vs. Doumbe PPV price; Fury vs. Joshua fight week",
+        "Nothing new from ONE (Fight Night 50 known) or PFL (MENA/Africa finals tonight, no stars); no new Drive files in Gemini Images or Sketch Videos; Metricool queue empty; Dec 11 count 0 of 4",
+        "Reels views (IGRE23, Dec 4-11): 155, 79, 210, 227, 67, 230, 98, 194, 101, 152, 141; steady ~150"
+      ],
+      "sources": [
+        "https://bloodyelbow.com/2026/12/11/alex-pereira-slightly-outweighed-by-sergei-pavlovich-as-russian-contender-hits-career-low-weight-for-ufc-335/",
+        "https://sports.yahoo.com/mma/live/ufc-335-weigh-in-results-charles-oliveira-vs-diego-lopes-set-1-fighter-massively-misses-weight-183835909.html",
+        "https://www.sherdog.com/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-11-pm",
       "title": "Dec 11 1 PM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
