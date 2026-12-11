@@ -2,6 +2,29 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-10-10pm",
+      "title": "Dec 10 10 PM run: no qualifying new stories; Garbrandt vs. Vera still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-10",
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, star names, boxing/adjacent): nothing new qualifying under major-news-only rules; UFC 335 (Dec 12) fight-week Q&A and faceoffs only",
+        "Skipped (talk): Pereira 'tired' but still wants a 3rd belt / 'time is my enemy'; du Plessis says a 205 move would be one-way; Josh Hokit fires back at Ethyn Ewing; Julianna Pena offers UFC 335 fighters $1,000 to walk out to Creed; Oliveira brushes off style critics",
+        "Skipped (boxing/business, Trial Reels off): Trump signs the Muhammad Ali American Boxing Revival Act backed by Dana White (MMA Fighting, Dec 10)",
+        "Skipped (not a star, serious, old case): third arrest in the 2025 killing of ex-UFC fighter Suman Mokhtarian in Sydney (Yahoo News Australia)",
+        "Already in ledger: fight-fixing indictment (posted 7 PM); nothing new from ONE or PFL",
+        "Drive: no new files in Gemini Images or Sketch Videos",
+        "Garbrandt vs. Vera stays held_for_photo (no Carlos Vera photo); drop as stale after Dec 11",
+        "Metricool waiting: nothing. Dec 10 count: 1 of 4",
+        "Reels views (IGRE23, Dec 3-10): 65, 210, 226, 67, 230, 98, 193, 101, 152, 141, 201; steady ~150-200"
+      ],
+      "sources": [
+        "https://www.newsnow.com/us/Sports/MMA/UFC",
+        "https://au.news.yahoo.com/third-arrest-ufc-fighter-shot-010735186.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "ex-ufc-fighters-charged-fight-fixing",
       "title": "Former UFC fighters James Krause, Darrick Minner, Jeff Molina and Isaac Dulgarian indicted in federal fight-fixing case",
       "people": [
