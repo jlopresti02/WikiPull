@@ -2,6 +2,26 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-11-10pm",
+      "title": "Dec 11 10 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-11",
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, star names, adjacent): nothing new qualifying under major-news-only rules",
+        "UFC 335 (Dec 12, Las Vegas): ceremonial weigh-ins and final faceoffs only; no bouts lost since weigh-ins (Tafa miss already skipped)",
+        "Skipped (boxing/business, Trial Reels off): Dana White storms out of joint interview with Eddie Hearn before Fury vs. Joshua; Dana-promoted 14-0 heavyweight loses (Bloody Elbow, page not readable)",
+        "Old news resurfacing, not new: Mike Perry 8-fight UFC deal (Nov 18, in ledger); McGregor new UFC deal (June)",
+        "Nothing new from ONE or PFL; no new Drive files in Gemini Images or Sketch Videos; Metricool queue empty; Dec 11 count 0 of 4",
+        "Reels views (IGRE23, Dec 4-11): 155, 79, 210, 227, 67, 230, 98, 194, 101, 152, 141; steady ~150"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/boxing/article/furious-dana-white-storms-out-of-explosive-first-face-to-face-with-eddie-hearn-ahead-of-fury-joshua-212720153.html",
+        "https://sports.yahoo.com/mma/articles/video-ufc-335-full-card-014627298.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-11-6pm",
       "title": "Dec 11 6 PM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
