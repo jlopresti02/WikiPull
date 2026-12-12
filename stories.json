@@ -2,6 +2,25 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-12-6pm",
+      "title": "Dec 12 6 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-12",
+      "facts": [
+        "Sweep since 1 PM (UFC, PFL, ONE, bookings, injuries, signings, star names): nothing new qualifying under major-news-only rules",
+        "UFC 335 (tonight, Las Vegas: Oliveira vs. Lopes BMF, Pereira vs. Pavlovich): no fight-day changes or results yet when swept; results carousel due from the Dec 13 9 AM run",
+        "Nothing new from ONE or PFL (Lyon Dec 19 card known); adjacent sports skipped (Trial Reels off)",
+        "No new Drive files in Gemini Images or Sketch Videos; Metricool queue empty; Dec 12 count 0 of 4",
+        "Reels views (IGRE23, Dec 5-12): 163, 79, 210, 227, 67, 230, 98, 194; unchanged, steady ~150-160"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+        "https://cagesidepress.com/2026/11/23/full-card-revealed-for-pfl-lyon-on-dec-19/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-12-pm",
       "title": "Dec 12 1 PM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
