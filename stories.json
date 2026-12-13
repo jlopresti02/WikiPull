@@ -2,6 +2,24 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-12-10pm",
+      "title": "Dec 12 10 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": "UFC 335",
+      "first_reported": "2026-12-12",
+      "facts": [
+        "Sweep since 6 PM (UFC, PFL, ONE, bookings, injuries, signings, star names): nothing new qualifying under major-news-only rules",
+        "UFC 335 prelims done when swept (Tafa TKO R1 Pasley, Haddon sub R2 Gutierrez, Montague tech sub R2 Cavalcanti, Hill and Yannis decisions); no star results; main card (Oliveira vs. Lopes, Pereira vs. Pavlovich, Moreno vs. Johnson) not finished; results carousel due from the Dec 13 9 AM run",
+        "Nothing new from ONE (Fight Night 50 known) or PFL (Lyon Dec 19 known); adjacent sports skipped (Trial Reels off)",
+        "No new Drive files in Gemini Images or Sketch Videos; Metricool queue empty; Dec 12 count 0 of 4",
+        "Reels views (IGRE23, Dec 5-12): 163, 79, 210, 227, 67, 230, 98, 194; unchanged, steady ~150-160"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-12-6pm",
       "title": "Dec 12 6 PM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
