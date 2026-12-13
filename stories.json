@@ -2,6 +2,96 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "ufc-335-results",
+      "title": "UFC 335 (Dec 12, Las Vegas) results carousel",
+      "people": [
+        "Diego Lopes",
+        "Charles Oliveira",
+        "Alex Pereira",
+        "Sergei Pavlovich",
+        "Brandon Moreno"
+      ],
+      "event": "UFC 335: Oliveira vs. Lopes (Dec 12, 2026, Las Vegas)",
+      "first_reported": "2026-12-13",
+      "facts": [
+        "Lopes def. Oliveira KO (punch) R1 0:58, wins BMF title; Pereira def. Pavlovich KO (left hook) R2 2:28; Moreno def. C. Johnson UD (29-28 x3); Gordon def. K. Green UD (29-27 x3); Pinas def. Ewert TKO R1 2:31",
+        "Prelims: Ewing UD Phillips; Hooper vs. Padilla NC (accidental low blows); Haddon sub (RNC) R2 1:36 Gutierrez; Tafa TKO R1 3:54 Pasley; Montague sub (kimura) R2 2:20 Cavalcanti; Yannis SD Wellmaker; Hill UD Dyer; Conceicao UD Rojas",
+        "Bonuses: FOTN Yannis vs. Wellmaker; POTN Lopes and Pereira; $25K finish bonuses Pinas, Haddon, Montague"
+      ],
+      "sources": [
+        "https://thescore.com/mma/news/3672594/ufc-335-oliveira-vs-lopes-live-results-analysis",
+        "https://www.cbssports.com/ufc/news/ufc-335-fight-card-charles-oliveira-diego-lopes-results-winners/",
+        "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335",
+        "https://sports.yahoo.com/mma/articles/ufc-335-bonuses-pereira-lopes-053222968.html"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-13-0915-ufc-335-results",
+          "kind": "new",
+          "format": "carousel"
+        }
+      ]
+    },
+    {
+      "id": "lopes-kos-oliveira-bmf-ufc-335",
+      "title": "Diego Lopes knocks out Charles Oliveira in 58 seconds, wins BMF title",
+      "people": [
+        "Diego Lopes",
+        "Charles Oliveira"
+      ],
+      "event": "UFC 335 (Dec 12, Las Vegas)",
+      "first_reported": "2026-12-13",
+      "held_for_evening": true,
+      "facts": [
+        "Lopes KO'd Oliveira with a left hand at 0:58 of R1 in his lightweight debut to take the BMF title",
+        "Lopes earned a $100K Performance of the Night bonus",
+        "No next opponent named yet; ESPN expects him to stay at lightweight"
+      ],
+      "sources": [
+        "https://thescore.com/mma/news/3672594/ufc-335-oliveira-vs-lopes-live-results-analysis",
+        "https://espn.com/mma/story/_/id/50767993/ufc-335-takeaways-alex-pereira-diego-lopes"
+      ],
+      "posts": []
+    },
+    {
+      "id": "pereira-kos-pavlovich-ufc-335",
+      "title": "Alex Pereira knocks out Sergei Pavlovich, wants Ciryl Gane rematch for heavyweight title",
+      "people": [
+        "Alex Pereira",
+        "Sergei Pavlovich",
+        "Ciryl Gane"
+      ],
+      "event": "UFC 335 (Dec 12, Las Vegas)",
+      "first_reported": "2026-12-13",
+      "held_for_evening": true,
+      "facts": [
+        "Pereira KO'd Pavlovich with a left hook at 2:28 of R2 (his 12th career KO)",
+        "Pereira said a Gane rematch is what he wanted since losing to Gane at the White House card; said he gets the title shot after this fight",
+        "Gane is heavyweight champ (beat Josh Hokit at UFC 334); rematch not officially booked",
+        "Pereira earned a $100K Performance of the Night bonus"
+      ],
+      "sources": [
+        "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335",
+        "https://bleacherreport.com/articles/25544458-alex-pereira-beats-sergei-pavlovich-judges-scorecards-prize-money-stats-ufc-335-highlights"
+      ],
+      "posts": []
+    },
+    {
+      "id": "misc-dec-13-am",
+      "title": "Dec 13 9 AM run: UFC 335 results carousel; Lopes and Pereira held for evening",
+      "people": [],
+      "event": "UFC 335",
+      "first_reported": "2026-12-13",
+      "facts": [
+        "Moreno UD win over Charles Johnson not held (decision vs. unranked-hook opponent; weaker than the two KOs)",
+        "Nothing new from ONE or PFL; adjacent sports skipped (Trial Reels off)",
+        "No new Drive files since Dec 5; Metricool queue empty; Dec 13 count 0 of 4 (carousel doesn't count)",
+        "Reels views (IGRE23, Dec 6-13): 29, 163, 81, 212, 228, 68, 231; steady ~150"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
       "id": "misc-dec-12-10pm",
       "title": "Dec 12 10 PM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
