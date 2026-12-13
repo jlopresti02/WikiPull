@@ -1,5 +1,10 @@
 
-== 2026-12-10-1815-fight-fixing-charges.json
-Image: {'type': 'fighter', 'name': 'Darrick Minner', 'file': '02-darrick-minner-solo'} -> fighter images/darrick-minner/cutouts/02-darrick-minner-solo.png  headline: Fixing Charges
-Rendered posts/2026-12-10-1815-fight-fixing-charges/post.png (fighter)
-Rendered posts/2026-12-10-1815-fight-fixing-charges/reel.mp4 (format serious)
+== 2026-12-13-0915-ufc-335-results.json
+Rendered posts/2026-12-13-0915-ufc-335-results/slide-01.jpg (cover)
+Rendered posts/2026-12-13-0915-ufc-335-results/slide-02.jpg (hook)
+Rendered posts/2026-12-13-0915-ufc-335-results/slide-03.jpg (result)
+Rendered posts/2026-12-13-0915-ufc-335-results/slide-04.jpg (result)
+Rendered posts/2026-12-13-0915-ufc-335-results/slide-05.jpg (list)
+Rendered posts/2026-12-13-0915-ufc-335-results/slide-06.jpg (list)
+Rendered posts/2026-12-13-0915-ufc-335-results/slide-07.jpg (bonuses)
+Rendered posts/2026-12-13-0915-ufc-335-results/slide-08.jpg (cta)
