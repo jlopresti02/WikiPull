@@ -1,0 +1,63 @@
+{
+  "story_id": "masvidal-vs-perry-ufc-337-official",
+  "headline": "He's Back",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Jorge Masvidal",
+      "file": "drive-jorge-masvidal-looks-at-camera"
+    },
+    {
+      "type": "fighter",
+      "name": "Mike Perry"
+    }
+  ],
+  "color": "#1f3fbf",
+  "caption": "UPDATE: Jorge Masvidal is coming out of retirement to fight Mike Perry.\nMasvidal or Perry? 👇\n\nThe UFC made the welterweight bout official for the UFC 337 co-main in Orlando in February. Masvidal, 42, hasn't fought since 2023; Perry is back in the UFC for the first time since 2021.\n\n🔥 Hot take: Perry's pressure is too much for a 42-year-old Masvidal.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "UFC337",
+    "JorgeMasvidal",
+    "MikePerry"
+  ],
+  "sources": [
+    "Yahoo Sports",
+    "Fightful",
+    "Bleacher Report"
+  ],
+  "question": "Masvidal or Perry?",
+  "hot_take": "Perry's pressure is *too much* for a 42-year-old Masvidal.",
+  "v2": {
+    "tag": "UFC 337 · WELTERWEIGHT",
+    "kicker": "OUT OF RETIREMENT",
+    "hook": "Masvidal vs Perry",
+    "left": [
+      {
+        "name": "Jorge Masvidal",
+        "file": "drive-jorge-masvidal-looks-at-camera"
+      }
+    ],
+    "right": [
+      {
+        "name": "Mike Perry"
+      }
+    ],
+    "story": "Masvidal un-retires to face Mike Perry in the UFC 337 co-main event in Orlando.",
+    "chips": [
+      "UFC 337 CO-MAIN",
+      "FIRST FIGHT SINCE 2023",
+      "ORLANDO · FEB"
+    ],
+    "options": [
+      "MASVIDAL",
+      "PERRY"
+    ],
+    "question": "Masvidal or Perry?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "hot_tagline": "Disagree? Tell me why you're wrong."
+}

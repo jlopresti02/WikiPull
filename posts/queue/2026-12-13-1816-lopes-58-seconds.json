@@ -1,0 +1,64 @@
+{
+  "story_id": "lopes-kos-oliveira-bmf-ufc-335",
+  "headline": "58 Seconds",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Diego Lopes",
+      "file": "drive-diego-lopes"
+    },
+    {
+      "type": "fighter",
+      "name": "Charles Oliveira",
+      "file": "drive-charles-oliveira-bmf"
+    }
+  ],
+  "color": "#f5c518",
+  "caption": "Diego Lopes needed 58 seconds to take Charles Oliveira's BMF title.\nTitle shot or BMF? 👇\n\nIn his UFC lightweight debut at UFC 335 in Las Vegas, Lopes dropped Oliveira with a left hand in round 1 and earned a Performance of the Night bonus. No next opponent has been named.\n\n🔥 Hot take: Lopes is already a top-5 lightweight.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "UFC335",
+    "DiegoLopes",
+    "CharlesOliveira"
+  ],
+  "sources": [
+    "theScore",
+    "ESPN"
+  ],
+  "question": "Title shot or BMF?",
+  "hot_take": "Lopes is *already* a top-5 lightweight.",
+  "v2": {
+    "tag": "UFC · BMF TITLE",
+    "kicker": "NEW BMF CHAMP",
+    "hook": "Lopes vs Oliveira",
+    "left": [
+      {
+        "name": "Diego Lopes",
+        "file": "drive-diego-lopes"
+      }
+    ],
+    "right": [
+      {
+        "name": "Charles Oliveira",
+        "file": "drive-charles-oliveira-bmf"
+      }
+    ],
+    "story": "Lopes knocked out Oliveira in 58 seconds in his lightweight debut to win the BMF belt.",
+    "chips": [
+      "KO R1 0:58",
+      "LIGHTWEIGHT DEBUT",
+      "UFC 335"
+    ],
+    "options": [
+      "TITLE SHOT",
+      "BMF DEFENSE"
+    ],
+    "question": "Title shot or BMF?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "hot_tagline": "Disagree? Tell me why you're wrong."
+}

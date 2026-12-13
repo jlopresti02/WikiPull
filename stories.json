@@ -2,6 +2,24 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-13-6pm",
+      "title": "Dec 13 6 PM run: 4 held stories posted (Pereira, Lopes, Strickland vs. Imavov 2, Masvidal vs. Perry)",
+      "people": [],
+      "event": "UFC 335 / UFC 337",
+      "first_reported": "2026-12-13",
+      "facts": [
+        "Skipped: UFC numbered-event main cards move an hour earlier in 2027 (Yahoo, Dec 13) - scheduling change, below major-news bar",
+        "Skipped: Dana White reacts to Krause/Molina arrests (Cageside Press, Dec 13) - fight-fixing case already posted Dec 10, no new fact beyond expected surrender",
+        "No Pereira-Gane booking, no Lopes callout/booking; nothing qualifying from ONE/PFL; adjacent sports skipped (Trial Reels off)",
+        "No new Drive files; Metricool queue empty at run start; Dec 13 count 4 of 4"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/ufc-changes-start-time-numbered-162026905.html",
+        "https://cagesidepress.com/2026/12/13/dana-white-unloads-on-james-krause-and-jeffery-molina-arrests-warns-of-federal-prison/"
+      ],
+      "posts": []
+    },
+    {
       "id": "ufc-335-results",
       "title": "UFC 335 (Dec 12, Las Vegas) results carousel",
       "people": [
@@ -44,7 +62,6 @@
       ],
       "event": "UFC 337 (February 2027, Orlando)",
       "first_reported": "2026-12-13",
-      "held_for_evening": true,
       "update_of": "mike-perry-re-signs-ufc",
       "facts": [
         "Announced by the UFC during the UFC 335 broadcast (Dec 12, ~11 PM ET): Masvidal vs. Perry, welterweight, co-main of UFC 337 in Orlando in February (Uncrowned/Yahoo, SB Nation/Damon Martin, Fightful, Bleacher Report)",
@@ -59,7 +76,14 @@
         "https://www.fightful.com/mma/middleweight-title-fight-jorge-masvidal-return-set-for-ufc-337/",
         "https://bleacherreport.com/articles/25544633-jorge-masvidal-come-out-retirement-fight-mike-perry-ufc-337"
       ],
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-13-1818-masvidal-unretires",
+          "kind": "update",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "strickland-vs-imavov-2-ufc-337-official",
@@ -70,7 +94,6 @@
       ],
       "event": "UFC 337 (February 2027, Orlando)",
       "first_reported": "2026-12-13",
-      "held_for_evening": true,
       "update_of": "strickland-vs-imavov-rematch-feb-florida",
       "facts": [
         "Announced by the UFC during the UFC 335 broadcast (Dec 12): Strickland defends the middleweight title vs. Imavov in a rematch, UFC 337 main event in Orlando, February (Fightful, Uncrowned/Yahoo)",
@@ -82,7 +105,14 @@
         "https://www.fightful.com/mma/middleweight-title-fight-jorge-masvidal-return-set-for-ufc-337/",
         "https://sports.yahoo.com/mma/article/ufc-337-sean-stricklands-return-jorge-masvidal-vs-mike-perry-official-for-february-041708442.html"
       ],
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-13-1817-strickland-imavov-official",
+          "kind": "update",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "misc-dec-13-pm",
@@ -114,7 +144,6 @@
       ],
       "event": "UFC 335 (Dec 12, Las Vegas)",
       "first_reported": "2026-12-13",
-      "held_for_evening": true,
       "facts": [
         "Lopes KO'd Oliveira with a left hand at 0:58 of R1 in his lightweight debut to take the BMF title",
         "Lopes earned a $100K Performance of the Night bonus",
@@ -124,7 +153,14 @@
         "https://thescore.com/mma/news/3672594/ufc-335-oliveira-vs-lopes-live-results-analysis",
         "https://espn.com/mma/story/_/id/50767993/ufc-335-takeaways-alex-pereira-diego-lopes"
       ],
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-13-1816-lopes-58-seconds",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "pereira-kos-pavlovich-ufc-335",
@@ -136,7 +172,6 @@
       ],
       "event": "UFC 335 (Dec 12, Las Vegas)",
       "first_reported": "2026-12-13",
-      "held_for_evening": true,
       "facts": [
         "Pereira KO'd Pavlovich with a left hook at 2:28 of R2 (his 12th career KO)",
         "Pereira said a Gane rematch is what he wanted since losing to Gane at the White House card; said he gets the title shot after this fight",
@@ -147,7 +182,14 @@
         "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335",
         "https://bleacherreport.com/articles/25544458-alex-pereira-beats-sergei-pavlovich-judges-scorecards-prize-money-stats-ufc-335-highlights"
       ],
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-13-1815-pereira-wants-gane",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "misc-dec-13-am",

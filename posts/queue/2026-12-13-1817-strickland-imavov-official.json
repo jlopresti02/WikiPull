@@ -1,0 +1,62 @@
+{
+  "story_id": "strickland-vs-imavov-2-ufc-337-official",
+  "headline": "It's Official",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Sean Strickland",
+      "file": "drive-sean-strickland"
+    },
+    {
+      "type": "fighter",
+      "name": "Nassourdine Imavov"
+    }
+  ],
+  "color": "#0f8a5f",
+  "caption": "UPDATE: Sean Strickland vs. Nassourdine Imavov 2 is official for the title.\nStrickland or Imavov? 👇\n\nThe UFC announced the middleweight title rematch as the UFC 337 main event in Orlando this February. It will be Strickland's first title defense since he beat Khamzat Chimaev, and Imavov's first UFC title shot.\n\n🔥 Hot take: Strickland's jab wins this one again.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "UFC337",
+    "SeanStrickland",
+    "NassourdineImavov"
+  ],
+  "sources": [
+    "Fightful",
+    "Yahoo Sports"
+  ],
+  "question": "Strickland or Imavov?",
+  "hot_take": "Strickland's jab *wins* this one again.",
+  "v2": {
+    "tag": "UFC 337 · MIDDLEWEIGHT",
+    "kicker": "TITLE FIGHT OFFICIAL",
+    "hook": "Strickland vs Imavov",
+    "left": [
+      {
+        "name": "Sean Strickland",
+        "file": "drive-sean-strickland"
+      }
+    ],
+    "right": [
+      {
+        "name": "Nassourdine Imavov"
+      }
+    ],
+    "story": "The UFC made Strickland vs. Imavov 2 official as the UFC 337 main event for the middleweight title.",
+    "chips": [
+      "UFC 337 MAIN EVENT",
+      "ORLANDO",
+      "FEBRUARY"
+    ],
+    "options": [
+      "STRICKLAND",
+      "IMAVOV"
+    ],
+    "question": "Strickland or Imavov?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "hot_tagline": "Disagree? Tell me why you're wrong."
+}

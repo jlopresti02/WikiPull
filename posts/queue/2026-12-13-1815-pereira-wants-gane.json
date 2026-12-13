@@ -1,0 +1,62 @@
+{
+  "story_id": "pereira-kos-pavlovich-ufc-335",
+  "headline": "Gane Next?",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Alex Pereira",
+      "file": "drive-alex-pereira-3"
+    },
+    {
+      "type": "fighter",
+      "name": "Ciryl Gane"
+    }
+  ],
+  "color": "#d2202f",
+  "caption": "Alex Pereira flattened Sergei Pavlovich and now wants Ciryl Gane back.\nPereira or Gane? 👇\n\nPereira landed a left hook to stop Pavlovich in round 2 at UFC 335 in Las Vegas and says the heavyweight title shot is his. Gane holds the UFC heavyweight title and beat Pereira at the White House card.\n\n🔥 Hot take: The Gane rematch goes very differently this time.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "UFC335",
+    "AlexPereira",
+    "CirylGane"
+  ],
+  "sources": [
+    "ESPN",
+    "Bleacher Report"
+  ],
+  "question": "Pereira or Gane?",
+  "hot_take": "The Gane rematch goes *very differently* this time.",
+  "v2": {
+    "tag": "UFC · HEAVYWEIGHT",
+    "kicker": "TITLE SHOT NEXT?",
+    "hook": "Pereira vs Gane",
+    "left": [
+      {
+        "name": "Alex Pereira",
+        "file": "drive-alex-pereira-3"
+      }
+    ],
+    "right": [
+      {
+        "name": "Ciryl Gane"
+      }
+    ],
+    "story": "Pereira KO'd Pavlovich at UFC 335 and wants a rematch with champion Ciryl Gane.",
+    "chips": [
+      "KO R2 2:28",
+      "UFC 335",
+      "GANE HOLDS THE BELT"
+    ],
+    "options": [
+      "PEREIRA",
+      "GANE"
+    ],
+    "question": "Pereira or Gane?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "hot_tagline": "Disagree? Tell me why you're wrong."
+}
