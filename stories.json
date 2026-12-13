@@ -36,6 +36,76 @@
       ]
     },
     {
+      "id": "masvidal-vs-perry-ufc-337-official",
+      "title": "UPDATE: Jorge Masvidal comes out of retirement to fight Mike Perry, official for the UFC 337 co-main (February, Orlando)",
+      "people": [
+        "Jorge Masvidal",
+        "Mike Perry"
+      ],
+      "event": "UFC 337 (February 2027, Orlando)",
+      "first_reported": "2026-12-13",
+      "held_for_evening": true,
+      "update_of": "mike-perry-re-signs-ufc",
+      "facts": [
+        "Announced by the UFC during the UFC 335 broadcast (Dec 12, ~11 PM ET): Masvidal vs. Perry, welterweight, co-main of UFC 337 in Orlando in February (Uncrowned/Yahoo, SB Nation/Damon Martin, Fightful, Bleacher Report)",
+        "Masvidal (35-17), 42, retired in April 2023 after four straight UFC losses; this is his return",
+        "Perry (15-9) back in the UFC for the first time since 2021; 6-0 in BKFC (Rockhold, Alvarez); beat Nate Diaz in May, lost to Brandon Jenkins by injury in August",
+        "Genuine update: Nov 14 post had Masvidal only as a reported target; now an official booking plus Masvidal un-retiring",
+        "Dec 13 1 PM run: held for evening. Post as v2 Reel UPDATE, left Jorge Masvidal (drive photo), right Mike Perry; both have cutouts"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/article/ufc-337-sean-stricklands-return-jorge-masvidal-vs-mike-perry-official-for-february-041708442.html",
+        "https://sports.yahoo.com/mma/articles/mike-perry-vs-jorge-masvidal-040214521.html",
+        "https://www.fightful.com/mma/middleweight-title-fight-jorge-masvidal-return-set-for-ufc-337/",
+        "https://bleacherreport.com/articles/25544633-jorge-masvidal-come-out-retirement-fight-mike-perry-ufc-337"
+      ],
+      "posts": []
+    },
+    {
+      "id": "strickland-vs-imavov-2-ufc-337-official",
+      "title": "UPDATE: Sean Strickland vs. Nassourdine Imavov 2 official for the middleweight title, UFC 337 main event (February, Orlando)",
+      "people": [
+        "Sean Strickland",
+        "Nassourdine Imavov"
+      ],
+      "event": "UFC 337 (February 2027, Orlando)",
+      "first_reported": "2026-12-13",
+      "held_for_evening": true,
+      "update_of": "strickland-vs-imavov-rematch-feb-florida",
+      "facts": [
+        "Announced by the UFC during the UFC 335 broadcast (Dec 12): Strickland defends the middleweight title vs. Imavov in a rematch, UFC 337 main event in Orlando, February (Fightful, Uncrowned/Yahoo)",
+        "Strickland (31-7), 35, began his second title reign by beating Khamzat Chimaev in May; Imavov (17-4, 1 NC) gets his first UFC title shot",
+        "Genuine update: Oct 28 post was a report ('close to being signed'); now official",
+        "Dec 13 1 PM run: held for evening. Post as v2 Reel UPDATE, left Sean Strickland (serious drive photo, not the funny ones), right Nassourdine Imavov"
+      ],
+      "sources": [
+        "https://www.fightful.com/mma/middleweight-title-fight-jorge-masvidal-return-set-for-ufc-337/",
+        "https://sports.yahoo.com/mma/article/ufc-337-sean-stricklands-return-jorge-masvidal-vs-mike-perry-official-for-february-041708442.html"
+      ],
+      "posts": []
+    },
+    {
+      "id": "misc-dec-13-pm",
+      "title": "Dec 13 1 PM run: UFC 337 bookings (Strickland vs. Imavov 2, Masvidal vs. Perry) held for evening; Lopes and Pereira still held",
+      "people": [],
+      "event": "UFC 335 / UFC 337",
+      "first_reported": "2026-12-13",
+      "facts": [
+        "Evening plan (4-a-day cap, Dec 13 count 0 of 4): Pereira, Lopes, Masvidal vs. Perry, Strickland vs. Imavov 2 = exactly 4",
+        "Pereira update check: Dana White said 'I'm not talking about any fights tonight' (Heavy, Dec 13); no Gane booking; Adesanya prediction is talk",
+        "Lopes: fighters' reactions point to Topuria ('Ilia next', Yahoo) but no callout or booking reported",
+        "Skipped (boxing/business, Trial Reels off): Dana White on Fury-Joshua/Hearn at the UFC 335 presser",
+        "Nothing qualifying from ONE (Tang Kai vs. Baatarkhuu, title still vacant, older) or PFL (Lyon Dec 19 card already known); BKFC 85 / RAF routine",
+        "No new Drive files since Dec 4; Metricool queue empty",
+        "Reels views (IGRE23, Dec 6-13): 231, 68, 228, 212, 81, 163, 29; median ~163, holding"
+      ],
+      "sources": [
+        "https://heavy.com/sports/ufc/dana-white-alex-pereira-ufc-335/",
+        "https://sports.yahoo.com/mma/articles/ilia-next-fighters-react-diego-050608860.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "lopes-kos-oliveira-bmf-ufc-335",
       "title": "Diego Lopes knocks out Charles Oliveira in 58 seconds, wins BMF title",
       "people": [
