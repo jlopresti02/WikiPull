@@ -52,11 +52,29 @@
       "STRICKLAND",
       "IMAVOV"
     ],
-    "question": "Strickland or Imavov?"
+    "question": "Strickland or Imavov?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/sean-strickland/cutouts/drive-sean-strickland.png",
+      "credit": "WWIT MMA News"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/nassourdine-imavov/cutouts/01-nassourdine-imavov.png",
+      "credit": "JoeKhanMMA / CC BY-SA 4.0"
+    }
   },
   "music_pool": "espn",
   "follow_card": true,
   "reel": true,
   "format": "v2",
-  "hot_tagline": "Disagree? Tell me why you're wrong."
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "subject": {
+    "kind": "fighter",
+    "image": "images/sean-strickland/cutouts/drive-sean-strickland.png",
+    "credit": "WWIT MMA News"
+  },
+  "music": "music/action-sport/01-crystals.mp3",
+  "music_credit": "\"Crystals\" by Professor Kliq / CC BY-SA 3.0",
+  "music_start": 164.0
 }

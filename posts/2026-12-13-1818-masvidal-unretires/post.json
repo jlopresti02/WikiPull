@@ -53,11 +53,29 @@
       "MASVIDAL",
       "PERRY"
     ],
-    "question": "Masvidal or Perry?"
+    "question": "Masvidal or Perry?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/jorge-masvidal/cutouts/drive-jorge-masvidal-looks-at-camera.png",
+      "credit": "WWIT MMA News"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/mike-perry/cutouts/01-mike-perry-at-ufc-229.png",
+      "credit": "MMAnytt / CC BY 3.0"
+    }
   },
   "music_pool": "espn",
   "follow_card": true,
   "reel": true,
   "format": "v2",
-  "hot_tagline": "Disagree? Tell me why you're wrong."
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "subject": {
+    "kind": "fighter",
+    "image": "images/jorge-masvidal/cutouts/drive-jorge-masvidal-looks-at-camera.png",
+    "credit": "WWIT MMA News"
+  },
+  "music": "music/action-sport/02-jet-peks-vs-nick-tremo-feat-son-of-the-sun-beat-to.mp3",
+  "music_credit": "\"Jet Peks vs Nick Tremo feat Son of the Sun - Beat To Me!\" by Jet Peks / CC BY-SA 3.0",
+  "music_start": 156.25
 }

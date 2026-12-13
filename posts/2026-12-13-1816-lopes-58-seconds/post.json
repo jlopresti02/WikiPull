@@ -54,11 +54,29 @@
       "TITLE SHOT",
       "BMF DEFENSE"
     ],
-    "question": "Title shot or BMF?"
+    "question": "Title shot or BMF?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/diego-lopes/cutouts/drive-diego-lopes.png",
+      "credit": "WWIT MMA News"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/charles-oliveira/cutouts/drive-charles-oliveira-bmf.png",
+      "credit": "WWIT MMA News"
+    }
   },
   "music_pool": "espn",
   "follow_card": true,
   "reel": true,
   "format": "v2",
-  "hot_tagline": "Disagree? Tell me why you're wrong."
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "subject": {
+    "kind": "fighter",
+    "image": "images/diego-lopes/cutouts/drive-diego-lopes.png",
+    "credit": "WWIT MMA News"
+  },
+  "music": "music/news-intro/03-channeling-power-into-a-new-dimension-intro.mp3",
+  "music_credit": "\"Channeling Power Into A New Dimension (Intro)\" by Dark Light / CC BY-SA 3.0",
+  "music_start": 168.5
 }
