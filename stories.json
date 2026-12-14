@@ -2,6 +2,43 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-13-10pm",
+      "title": "Dec 13 10 PM run: cap full (4 of 4); Gane vs. Velasquez (RAF 18) held for Dec 14 evening",
+      "first_reported": "2026-12-13",
+      "facts": [
+        "Metricool at run start: only Masvidal vs. Perry waiting (10:30 PM); Pereira 7:30, Lopes 8:30, Strickland-Imavov 9:30 assumed out",
+        "Skipped: UFC returns to Japan, UFC Fight Night 302, March 28, 2027, IG Arena, Nagoya (Yahoo, Dec 13 4:20 PM ET); location announcement, no fights booked (Horiguchi says he wants on it); below major-news bar",
+        "Skipped (talk): Brandon Moreno lists Kyoji Horiguchi among attractive next fights (Yahoo)",
+        "Nothing qualifying from ONE or PFL (PFL Lyon Dec 19 card already known); adjacent sports skipped (Trial Reels off); no breaking-news exception",
+        "No new Drive files (Gemini Images or Sketch Videos) since Dec 5",
+        "Reels views (IGRE23, Dec 7-12): 68, 228, 212, 81, 163, 29; Dec 13 evening Reels not in analytics yet"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
+      "id": "gane-vs-velasquez-raf-18",
+      "title": "UFC heavyweight champion Ciryl Gane vs. Cain Velasquez set for RAF 18 co-main (Feb 13, Fresno)",
+      "people": [
+        "Ciryl Gane",
+        "Cain Velasquez"
+      ],
+      "event": "RAF 18 (Feb 13, 2027, Save Mart Center, Fresno)",
+      "first_reported": "2026-12-13",
+      "sport": "wrestling",
+      "held_for_evening": true,
+      "facts": [
+        "Reigning UFC heavyweight champion Ciryl Gane faces former UFC heavyweight champion Cain Velasquez in the RAF 18 co-main event, Feb 13, Save Mart Center, Fresno (MMA Junkie via Yahoo, Matt Erickson, Dec 14 01:15 UTC = Dec 13 8:15 PM ET)",
+        "Same card as Merab Dvalishvili vs. Demetrious Johnson (headliner, posted Dec 3) and Cris Cyborg vs. Julianna Peña (posted Dec 4)",
+        "Pereira (KO'd Pavlovich at UFC 335) wants a Gane rematch for the heavyweight title; not booked",
+        "Dec 13 10 PM run: Dec 13 already at 4 of 4, not breaking-exception level (wrestling crossover booking). HELD FOR Dec 14 EVENING. Plan: regular v2 Reel per the Merab-DJ / Cyborg-Peña precedent, left Ciryl Gane (images/ciryl-gane cutouts), right Cain Velasquez (no cutouts yet, new name; workflow fetches; check the face). Report only what outlets say about Velasquez"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/ciryl-gane-vs-cain-velasquez-011519744.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-13-6pm",
       "title": "Dec 13 6 PM run: 4 held stories posted (Pereira, Lopes, Strickland vs. Imavov 2, Masvidal vs. Perry)",
       "people": [],
