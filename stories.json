@@ -2,6 +2,25 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-14-am",
+      "title": "Dec 14 9 AM run: no qualifying new stories; Gane vs. Velasquez still held for evening",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-14",
+      "facts": [
+        "Skipped (callout, no booking): Max Holloway called out new BMF champion Diego Lopes on X for March 2027; Lopes at presser: 'The money talk'; no UFC/Dana comment (Last Word on Sports via Yahoo, Dec 14 06:22 UTC). Revisit if the UFC moves toward booking it",
+        "Skipped (talk): fighters react to Lopes' KO of Oliveira ('Ilia next') (Yahoo); UFC 335 Promotional Guidelines pay (Yahoo)",
+        "Nothing qualifying from ONE or PFL (PFL Lyon Dec 19 card already known); adjacent sports skipped (Trial Reels off); no breaking-news exception",
+        "No new Drive files (Gemini Images or Sketch Videos) since Dec 5; Metricool queue empty at run start; Dec 14 count 0 of 4",
+        "Reels views (IGRE23): Dec 13 evening Pereira 167, Lopes 152, Strickland-Imavov 144, Masvidal 95; Dec 12 46; Dec 10 fight-fixing 164"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/max-holloway-calls-bmf-champion-062231277.html",
+        "https://sports.yahoo.com/mma/articles/ilia-next-fighters-react-diego-050608860.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-13-10pm",
       "title": "Dec 13 10 PM run: cap full (4 of 4); Gane vs. Velasquez (RAF 18) held for Dec 14 evening",
       "first_reported": "2026-12-13",
@@ -31,7 +50,8 @@
         "Reigning UFC heavyweight champion Ciryl Gane faces former UFC heavyweight champion Cain Velasquez in the RAF 18 co-main event, Feb 13, Save Mart Center, Fresno (MMA Junkie via Yahoo, Matt Erickson, Dec 14 01:15 UTC = Dec 13 8:15 PM ET)",
         "Same card as Merab Dvalishvili vs. Demetrious Johnson (headliner, posted Dec 3) and Cris Cyborg vs. Julianna Peña (posted Dec 4)",
         "Pereira (KO'd Pavlovich at UFC 335) wants a Gane rematch for the heavyweight title; not booked",
-        "Dec 13 10 PM run: Dec 13 already at 4 of 4, not breaking-exception level (wrestling crossover booking). HELD FOR Dec 14 EVENING. Plan: regular v2 Reel per the Merab-DJ / Cyborg-Peña precedent, left Ciryl Gane (images/ciryl-gane cutouts), right Cain Velasquez (no cutouts yet, new name; workflow fetches; check the face). Report only what outlets say about Velasquez"
+        "Dec 13 10 PM run: Dec 13 already at 4 of 4, not breaking-exception level (wrestling crossover booking). HELD FOR Dec 14 EVENING. Plan: regular v2 Reel per the Merab-DJ / Cyborg-Peña precedent, left Ciryl Gane (images/ciryl-gane cutouts), right Cain Velasquez (no cutouts yet, new name; workflow fetches; check the face). Report only what outlets say about Velasquez",
+        "Dec 14 9 AM run: still held for Dec 14 evening (reach recovery: evening only); no new facts overnight"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/ciryl-gane-vs-cain-velasquez-011519744.html"
