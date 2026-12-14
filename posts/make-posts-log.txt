@@ -1,32 +1,19 @@
+Searching Wikimedia Commons for: Cain Velasquez
+  saved images/cain-velasquez/01-cain-velasquez.jpg  [CC BY-SA 3.0]
+  saved images/cain-velasquez/02-cain-velasquez-crop.jpg  [CC BY-SA 3.0]
+Done: 2 image(s) saved.
+[0;93m2026-12-14 23:11:11.374602934 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Using background-removal model: birefnet-portrait
+  cutout images/cain-velasquez/cutouts/01-cain-velasquez.png
+  cutout images/cain-velasquez/cutouts/02-cain-velasquez-crop.png
+Done: 2 new cutout(s).
 
-== 2026-12-13-1815-pereira-wants-gane.json
-Image: {'type': 'fighter', 'name': 'Alex Pereira', 'file': 'drive-alex-pereira-3'} -> fighter images/alex-pereira/cutouts/drive-alex-pereira-3.png  headline: Gane Next?
-v2 left: images/alex-pereira/cutouts/drive-alex-pereira-3.png
-v2 right: images/ciryl-gane/cutouts/01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump.png
-Music: music/news-intro/02-a-new-dawn-intro.mp3 from 108.75s
-Rendered posts/2026-12-13-1815-pereira-wants-gane/post.png (fighter)
-Rendered posts/2026-12-13-1815-pereira-wants-gane/reel.mp4 (format v2)
-
-== 2026-12-13-1816-lopes-58-seconds.json
-Image: {'type': 'fighter', 'name': 'Diego Lopes', 'file': 'drive-diego-lopes'} -> fighter images/diego-lopes/cutouts/drive-diego-lopes.png  headline: 58 Seconds
-v2 left: images/diego-lopes/cutouts/drive-diego-lopes.png
-v2 right: images/charles-oliveira/cutouts/drive-charles-oliveira-bmf.png
-Music: music/news-intro/03-channeling-power-into-a-new-dimension-intro.mp3 from 168.5s
-Rendered posts/2026-12-13-1816-lopes-58-seconds/post.png (fighter)
-Rendered posts/2026-12-13-1816-lopes-58-seconds/reel.mp4 (format v2)
-
-== 2026-12-13-1817-strickland-imavov-official.json
-Image: {'type': 'fighter', 'name': 'Sean Strickland', 'file': 'drive-sean-strickland'} -> fighter images/sean-strickland/cutouts/drive-sean-strickland.png  headline: It's Official
-v2 left: images/sean-strickland/cutouts/drive-sean-strickland.png
-v2 right: images/nassourdine-imavov/cutouts/01-nassourdine-imavov.png
-Music: music/action-sport/01-crystals.mp3 from 164.0s
-Rendered posts/2026-12-13-1817-strickland-imavov-official/post.png (fighter)
-Rendered posts/2026-12-13-1817-strickland-imavov-official/reel.mp4 (format v2)
-
-== 2026-12-13-1818-masvidal-unretires.json
-Image: {'type': 'fighter', 'name': 'Jorge Masvidal', 'file': 'drive-jorge-masvidal-looks-at-camera'} -> fighter images/jorge-masvidal/cutouts/drive-jorge-masvidal-looks-at-camera.png  headline: He's Back
-v2 left: images/jorge-masvidal/cutouts/drive-jorge-masvidal-looks-at-camera.png
-v2 right: images/mike-perry/cutouts/01-mike-perry-at-ufc-229.png
-Music: music/action-sport/02-jet-peks-vs-nick-tremo-feat-son-of-the-sun-beat-to.mp3 from 156.25s
-Rendered posts/2026-12-13-1818-masvidal-unretires/post.png (fighter)
-Rendered posts/2026-12-13-1818-masvidal-unretires/reel.mp4 (format v2)
+== 2026-12-14-1815-gane-vs-cain.json
+Image: {'type': 'fighter', 'name': 'Ciryl Gane', 'file': '01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump'} -> fighter images/ciryl-gane/cutouts/01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump.png  headline: Champ vs Cain
+v2 left: images/ciryl-gane/cutouts/01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump.png
+$ fetch.py Cain Velasquez --count 5
+$ cutout.py /home/runner/work/WikiPull/WikiPull/images/cain-velasquez
+v2 right: images/cain-velasquez/cutouts/01-cain-velasquez.png
+Music: music/action-sport/03-acrobat.mp3 from 158.75s
+Rendered posts/2026-12-14-1815-gane-vs-cain/post.png (fighter)
+Rendered posts/2026-12-14-1815-gane-vs-cain/reel.mp4 (format v2)
