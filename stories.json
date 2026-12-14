@@ -2,6 +2,20 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-14-6pm",
+      "title": "Dec 14 6 PM run: held Gane vs. Velasquez posted; no other qualifying stories",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-14",
+      "facts": [
+        "No new qualifying MMA stories since the 1 PM run (Cageside Press, Yahoo, CBS sweep; latest items are Holloway BMF callout and Cavalcanti response, already skipped)",
+        "Nothing qualifying from ONE or PFL (PFL Lyon Dec 19 card already known); adjacent sports skipped (Trial Reels off); no breaking-news exception",
+        "No new Drive files (Gemini Images) since Dec 4; Metricool queue empty at run start; Dec 14 count 1 of 4"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
       "id": "misc-dec-14-pm",
       "title": "Dec 14 1 PM run: no qualifying new stories; Gane vs. Velasquez still held for evening",
       "people": [],
@@ -67,19 +81,26 @@
       "event": "RAF 18 (Feb 13, 2027, Save Mart Center, Fresno)",
       "first_reported": "2026-12-13",
       "sport": "wrestling",
-      "held_for_evening": true,
       "facts": [
         "Reigning UFC heavyweight champion Ciryl Gane faces former UFC heavyweight champion Cain Velasquez in the RAF 18 co-main event, Feb 13, Save Mart Center, Fresno (MMA Junkie via Yahoo, Matt Erickson, Dec 14 01:15 UTC = Dec 13 8:15 PM ET)",
         "Same card as Merab Dvalishvili vs. Demetrious Johnson (headliner, posted Dec 3) and Cris Cyborg vs. Julianna Peña (posted Dec 4)",
         "Pereira (KO'd Pavlovich at UFC 335) wants a Gane rematch for the heavyweight title; not booked",
         "Dec 13 10 PM run: Dec 13 already at 4 of 4, not breaking-exception level (wrestling crossover booking). HELD FOR Dec 14 EVENING. Plan: regular v2 Reel per the Merab-DJ / Cyborg-Peña precedent, left Ciryl Gane (images/ciryl-gane cutouts), right Cain Velasquez (no cutouts yet, new name; workflow fetches; check the face). Report only what outlets say about Velasquez",
         "Dec 14 9 AM run: still held for Dec 14 evening (reach recovery: evening only); no new facts overnight",
-        "Dec 14 1 PM run: still held for Dec 14 evening; no new facts"
+        "Dec 14 1 PM run: still held for Dec 14 evening; no new facts",
+        "Dec 14 6 PM run: posted as a regular v2 Reel (reigning UFC champ in a star crossover booking; Merab-DJ / Cyborg-Peña precedent). No new facts since Dec 13"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/ciryl-gane-vs-cain-velasquez-011519744.html"
       ],
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-14-1815-gane-vs-cain",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "misc-dec-13-6pm",

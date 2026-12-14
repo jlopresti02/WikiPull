@@ -1,0 +1,29 @@
+{
+  "story_id": "gane-vs-velasquez-raf-18",
+  "headline": "Champ vs Cain",
+  "visual": [
+    {"type": "fighter", "name": "Ciryl Gane", "file": "01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump"},
+    {"type": "fighter", "name": "Cain Velasquez"}
+  ],
+  "color": "#d2202f",
+  "caption": "UFC heavyweight champion Ciryl Gane is wrestling Cain Velasquez, and it's champ vs. ex-champ on the mat.\nGane or Cain? 👇\n\nGane meets former UFC heavyweight champion Velasquez in the RAF 18 co-main event on Feb. 13 in Fresno. Merab Dvalishvili vs. Demetrious Johnson headlines the freestyle wrestling card.\n\n🔥 Hot take: On a wrestling mat, Cain's pressure is too much for Gane.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "RAF", "RAF18", "CirylGane", "CainVelasquez"],
+  "sources": ["MMA Junkie"],
+  "music_pool": "espn",
+  "question": "Gane or Cain?",
+  "hot_take": "On the mat, Cain's pressure is *too much* for Gane.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "RAF 18 · WRESTLING",
+    "kicker": "CHAMP VS EX-CHAMP",
+    "hook": "Gane vs Cain",
+    "left": [{"name": "Ciryl Gane", "file": "01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump"}],
+    "right": [{"name": "Cain Velasquez"}],
+    "story": "UFC heavyweight champ Ciryl Gane wrestles former champ Cain Velasquez in the RAF 18 co-main on Feb. 13 in Fresno.",
+    "chips": ["FEB 13 · FRESNO", "RAF 18 CO-MAIN", "HEAVYWEIGHTS"],
+    "options": ["GANE", "CAIN"],
+    "question": "Gane or Cain?"
+  }
+}
