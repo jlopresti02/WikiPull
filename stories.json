@@ -98,7 +98,10 @@
           "post": "2026-12-14-1815-gane-vs-cain",
           "kind": "new",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "scheduled_for": "2026-12-14T19:30:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-6022631190159930713",
+          "image": "v2: Ciryl Gane (Wikimedia, White House) vs Cain Velasquez (Wikimedia, new)"
         }
       ]
     },
