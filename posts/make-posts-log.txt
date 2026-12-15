@@ -1,19 +1,22 @@
-Searching Wikimedia Commons for: Cain Velasquez
-  saved images/cain-velasquez/01-cain-velasquez.jpg  [CC BY-SA 3.0]
-  saved images/cain-velasquez/02-cain-velasquez-crop.jpg  [CC BY-SA 3.0]
-Done: 2 image(s) saved.
-[0;93m2026-12-14 23:11:11.374602934 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Searching Wikimedia Commons for: Manon Fiorot
+  saved images/manon-fiorot/01-manon-fiorot-et-aldric-cassata-le-couple-goal-du-mma-mma-ext.jpg  [CC BY 3.0]
+Done: 1 image(s) saved.
+[0;93m2026-12-15 23:11:18.732374491 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Using background-removal model: birefnet-portrait
-  cutout images/cain-velasquez/cutouts/01-cain-velasquez.png
-  cutout images/cain-velasquez/cutouts/02-cain-velasquez-crop.png
-Done: 2 new cutout(s).
+  cutout images/manon-fiorot/cutouts/01-manon-fiorot-et-aldric-cassata-le-couple-goal-du-mma-mma-ext.png
+Done: 1 new cutout(s).
 
-== 2026-12-14-1815-gane-vs-cain.json
-Image: {'type': 'fighter', 'name': 'Ciryl Gane', 'file': '01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump'} -> fighter images/ciryl-gane/cutouts/01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump.png  headline: Champ vs Cain
-v2 left: images/ciryl-gane/cutouts/01-ciryl-gane-in-the-oval-office-while-president-donald-j-trump.png
-$ fetch.py Cain Velasquez --count 5
-$ cutout.py /home/runner/work/WikiPull/WikiPull/images/cain-velasquez
-v2 right: images/cain-velasquez/cutouts/01-cain-velasquez.png
-Music: music/action-sport/03-acrobat.mp3 from 158.75s
-Rendered posts/2026-12-14-1815-gane-vs-cain/post.png (fighter)
-Rendered posts/2026-12-14-1815-gane-vs-cain/reel.mp4 (format v2)
+== 2026-12-15-1815-not-guilty-pleas.json
+Image: {'type': 'fighter', 'name': 'Darrick Minner', 'file': '02-darrick-minner-solo'} -> fighter images/darrick-minner/cutouts/02-darrick-minner-solo.png  headline: Not Guilty Pleas
+Rendered posts/2026-12-15-1815-not-guilty-pleas/post.png (fighter)
+Rendered posts/2026-12-15-1815-not-guilty-pleas/reel.mp4 (format serious)
+
+== 2026-12-15-1816-fiorot-vs-wang.json
+Image: {'type': 'fighter', 'name': 'Wang Cong', 'file': 'drive-wang-cong'} -> fighter images/wang-cong/cutouts/drive-wang-cong.png  headline: No Room To Lose
+v2 left: images/wang-cong/cutouts/drive-wang-cong.png
+$ fetch.py Manon Fiorot --count 5
+$ cutout.py /home/runner/work/WikiPull/WikiPull/images/manon-fiorot
+v2 right: images/manon-fiorot/cutouts/01-manon-fiorot-et-aldric-cassata-le-couple-goal-du-mma-mma-ext.png
+Music: music/sports/01-sport-is-cool.mp3 from 160.5s
+!! 2026-12-15-1816-fiorot-vs-wang.json not rendered: 2026-12-15-1816-fiorot-vs-wang.json: headline must be 1 to 3 words
+1 post(s) failed; they stay in posts/queue/.

@@ -56,6 +56,24 @@
       "WANG",
       "FIOROT"
     ],
-    "question": "Wang or Fiorot?"
-  }
+    "question": "Wang or Fiorot?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/wang-cong/cutouts/drive-wang-cong.png",
+      "credit": "WWIT MMA News"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/manon-fiorot/cutouts/01-manon-fiorot-et-aldric-cassata-le-couple-goal-du-mma-mma-ext.png",
+      "credit": "Lucie Bertaud / CC BY 3.0"
+    }
+  },
+  "subject": {
+    "kind": "fighter",
+    "image": "images/wang-cong/cutouts/drive-wang-cong.png",
+    "credit": "WWIT MMA News"
+  },
+  "music": "music/sports/01-sport-is-cool.mp3",
+  "music_credit": "\"Sport Is cool\" by Marco Margna / CC BY-SA 3.0",
+  "music_start": 160.5
 }
