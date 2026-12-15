@@ -2,6 +2,52 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-15-am",
+      "title": "Dec 15 9 AM run: fight-fixing not-guilty pleas held for evening; no other qualifying stories",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-15",
+      "facts": [
+        "Skipped (known/no booking): Almaty 2027 event, Rakhmonov return and Garry rematch talk, unconfirmed May 1 rumor (HITC via Yahoo, Dec 15)",
+        "Skipped (no opponent, not booked): Mike Malott expects a UFC 336 Toronto spot / interim title backup (Heavy, Sherdog, Dec 15). Revisit if an opponent is named",
+        "Skipped (talk): Prates' three-fight plan; Pinas calls out Prochazka; Schaub on McGregor vs. Masvidal-Perry winner; Cormier and Bisping on Lopes/Holloway; O'Malley on Fury-Joshua; Pereira on nearly being knocked out by Pavlovich",
+        "Nothing qualifying found from ONE (Fight Night 50, Dec 18) or PFL (Lyon, Dec 19), cards already known; Trial Reels off; no breaking-news exception",
+        "No new Drive files; Metricool queue empty; Dec 15 count 0 of 4",
+        "Reels views (IGRE23): Dec 13 evening now Pereira 393, Lopes 614, Strickland-Imavov 564, Masvidal 606 (were 167, 152, 144, 95); Gane vs. Velasquez 168 after one night"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/shavkat-rakhmonovs-return-may-finally-125758169.html",
+        "https://sports.yahoo.com/mma/articles/mike-malott-gets-good-news-022848727.html",
+        "https://sports.yahoo.com/mma/articles/carlos-prates-outlines-3-fight-032943813.html"
+      ],
+      "posts": []
+    },
+    {
+      "id": "krause-minner-molina-plead-not-guilty",
+      "title": "UPDATE: James Krause, Darrick Minner and Jeff Molina plead not guilty in federal fight-fixing case",
+      "people": [
+        "James Krause",
+        "Darrick Minner",
+        "Jeff Molina"
+      ],
+      "event": null,
+      "first_reported": "2026-12-14",
+      "update_of": "ex-ufc-fighters-charged-fight-fixing",
+      "held_for_evening": true,
+      "facts": [
+        "Krause, Minner and Molina appeared in court Monday Dec 14, each pleaded not guilty and each was released on a $100,000 bond (Uncrowned/Yahoo, Dec 15 00:23 UTC, citing Courthouse News Service; Cageside Press headline matches, page not readable)",
+        "Charges: wire fraud conspiracy, sports bribery, money laundering conspiracy; more than 20 years possible if convicted",
+        "Isaac Dulgarian is not among the three; his plea status was not found. Do not say he pleaded",
+        "Genuine update: the Dec 10 post covered the indictment and expected surrenders",
+        "Dec 15 9 AM run: HELD FOR Dec 15 EVENING (evening only). Plan: serious format, kicker UPDATE, Darrick Minner photo 02-darrick-minner-solo (no Krause or Molina cutouts); close on presumed innocent; no hot take, question or first comment. Check for newer facts first"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/breaking-news/article/3-former-ufc-fighters-plead-not-guilty-to-federal-fight-fixing-allegations-001955674.html",
+        "https://cagesidepress.com/2026/12/14/krause-minner-molina-plead-not-guilty-released-100k-bond/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-14-10pm",
       "title": "Dec 14 10 PM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
