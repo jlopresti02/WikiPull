@@ -2,6 +2,26 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-15-6pm",
+      "title": "Dec 15 6 PM run: fight-fixing pleas and Fiorot vs. Wang posted",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-15",
+      "facts": [
+        "Skipped (below the bar, no star or confirmed ranked contender): Charles Jourdain vs. Rob Font added to UFC 337 (MMA Junkie, Dec 15 3 PM ET)",
+        "Skipped (talk): Usman Nurmagomedov on UFC or PFL; Cavalcanti vs. Montague's camp; Hearn on Dana White",
+        "Skipped (stale): Macy Chiasson retirement (Dec 9)",
+        "Nothing qualifying from ONE, PFL or adjacent sports; Trial Reels off; no breaking-news exception",
+        "No new Drive files; Metricool queue empty at run start; Dec 15 count 2 of 4",
+        "Renderer notes: headline max is 3 words; a v2 tag as long as 'UFC CLEVELAND · FLYWEIGHT' overlaps the logo, keep it about 15 characters",
+        "Reels views (IGRE23): Dec 13 evening Pereira 393, Lopes 614, Strickland-Imavov 564, Masvidal 606; Gane vs. Velasquez 168; unchanged since 1 PM"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/charles-jourdain-vs-rob-font-200050106.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-15-pm",
       "title": "Dec 15 1 PM run: Fiorot vs. Wang held for evening; fight-fixing update still held, Dulgarian fact added",
       "people": [],
@@ -46,7 +66,10 @@
           "post": "2026-12-15-1816-fiorot-vs-wang",
           "kind": "new",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "scheduled_for": "2026-12-15T20:30:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-1123837215168444362",
+          "image": "v2: Wang Cong (Drive) vs Manon Fiorot (Wikimedia, new; face checked)"
         }
       ]
     },
@@ -104,7 +127,10 @@
           "post": "2026-12-15-1815-not-guilty-pleas",
           "kind": "update",
           "format": "reel",
-          "style": "serious"
+          "style": "serious",
+          "scheduled_for": "2026-12-15T19:30:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-2506428560780997936",
+          "image": "Darrick Minner (Wikimedia), serious"
         }
       ]
     },
