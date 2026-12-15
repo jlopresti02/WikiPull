@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-14-10pm",
+      "title": "Dec 14 10 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-14",
+      "facts": [
+        "Skipped (location/business, no date, venue or fights): UFC and Zuffa Boxing to hold first events in Kazakhstan (Almaty) in 2027 under a multi-year TKO deal (MMA Junkie and Deadline via Yahoo, Dec 14 ~4 PM ET); same call as UFC Japan on Dec 13. Revisit if Rakhmonov or a title fight is booked for it",
+        "Skipped (unconfirmed): USS Midway in San Diego reported as a possible venue for the 2027 White House follow-up (Blake Avignon via SB Nation, Dec 14); no venue agreement or date. Revisit if the UFC confirms",
+        "Skipped (talk, no booking): Pereira wants Jon Jones to end his retirement; Harrison denies mocking Cavalcanti's injury; Lopes leans toward staying at lightweight; Pereira apologizes to Pavlovich for KO celebration (Sherdog/Yahoo, Dec 14)",
+        "Nothing qualifying from ONE or PFL (PFL Lyon Dec 19 card already known); adjacent sports not swept separately (Trial Reels off); no breaking-news exception",
+        "Gane vs. Velasquez Reel published 7:30 PM; not in analytics yet. No new Drive files; Metricool queue empty; Dec 14 count 1 of 4",
+        "Reels views (IGRE23, Dec 13 evening): 95, 144, 152, 167; unchanged"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/ufc-host-fight-night-event-210101844.html",
+        "https://sports.yahoo.com/mma/articles/ufc-zuffa-boxing-hold-first-205922321.html",
+        "https://sports.yahoo.com/mma/articles/report-ufc-big-white-house-134534855.html",
+        "https://sports.yahoo.com/mma/articles/alex-pereira-eyes-jon-jones-042513285.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-14-6pm",
       "title": "Dec 14 6 PM run: held Gane vs. Velasquez posted; no other qualifying stories",
       "people": [],
