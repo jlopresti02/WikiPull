@@ -2,6 +2,48 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-15-pm",
+      "title": "Dec 15 1 PM run: Fiorot vs. Wang held for evening; fight-fixing update still held, Dulgarian fact added",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-15",
+      "facts": [
+        "Skipped (repeat/unconfirmed): USS Midway as 2027 White House follow-up venue, still no UFC confirmation",
+        "Skipped (below the bar): California commission approves grounded-knee trial for Scott Coker's Ki MMA events; Tsarukyan grappling win in Dubai; Cavalcanti/Harrison dispute; Pereira 'out on his feet' vs. Pavlovich; UFC Almaty deal (known)",
+        "Nothing new from ONE (Fight Night 50; Kade Ruotolo injury withdrawal is from Nov 6, stale) or PFL (Lyon, Dec 19); adjacent sports: nothing qualifying, Trial Reels off; no breaking-news exception",
+        "News site front pages (MMA Mania, Yahoo MMA, Cageside Press) could not be opened; sweep relied on searches and article pages",
+        "No new Drive files; Metricool queue empty; Dec 15 count 0 of 4",
+        "Reels views (IGRE23): Dec 13 evening Pereira 393, Lopes 614, Strickland-Imavov 564, Masvidal 606; Gane vs. Velasquez 168; unchanged since 9 AM"
+      ],
+      "sources": [
+        "https://www.mmanews.com/article/james-krause-pleads-not-guilty-manon-fiorot-ufc-cleveland"
+      ],
+      "posts": []
+    },
+    {
+      "id": "fiorot-vs-wang-ufc-cleveland",
+      "title": "Manon Fiorot vs. Wang Cong official for UFC Cleveland (Feb 13, 2027)",
+      "people": [
+        "Manon Fiorot",
+        "Wang Cong"
+      ],
+      "event": "UFC Fight Night Cleveland (Feb 13, 2027, Rocket Arena)",
+      "first_reported": "2026-12-15",
+      "held_for_evening": true,
+      "facts": [
+        "Women's flyweight bout announced by the UFC Dec 15 (MMA Junkie/Yahoo, SI); both are former title challengers",
+        "Fiorot lost her title fight to Valentina Shevchenko at UFC 315; lost to Alexa Grasso in September; returns from a 3-month ostarine suspension (contaminated supplement, per the UFC), eligible Jan 19, 2027",
+        "Wang, ranked No. 8, lost the vacant title fight to Natalia Silva by decision at UFC 332 in October, ending a four-fight win streak",
+        "Card is headlined by Joe Pyfer vs. Bo Nickal; Garbrandt vs. Vera also on it",
+        "Dec 15 1 PM run: HELD FOR Dec 15 EVENING as a fight announcement with ranked contenders; rank it below the fight-fixing update. Plan: v2 Reel, left Wang Cong (drive-wang-cong), right Manon Fiorot (no cutouts or Drive photo; workflow must fetch one, check the face; with no photo, hold for photo)"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/ufc-cleveland-lands-fight-between-143132540.html",
+        "https://www.si.com/fannation/mma/news/ufc-cleveland-adds-huge-fight-featuring-former-ufc-title-challengers"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-15-am",
       "title": "Dec 15 9 AM run: fight-fixing not-guilty pleas held for evening; no other qualifying stories",
       "people": [],
@@ -24,11 +66,12 @@
     },
     {
       "id": "krause-minner-molina-plead-not-guilty",
-      "title": "UPDATE: James Krause, Darrick Minner and Jeff Molina plead not guilty in federal fight-fixing case",
+      "title": "UPDATE: Krause, Minner and Molina plead not guilty in federal fight-fixing case; Isaac Dulgarian expected to plead guilty Feb 1",
       "people": [
         "James Krause",
         "Darrick Minner",
-        "Jeff Molina"
+        "Jeff Molina",
+        "Isaac Dulgarian"
       ],
       "event": null,
       "first_reported": "2026-12-14",
@@ -37,13 +80,16 @@
       "facts": [
         "Krause, Minner and Molina appeared in court Monday Dec 14, each pleaded not guilty and each was released on a $100,000 bond (Uncrowned/Yahoo, Dec 15 00:23 UTC, citing Courthouse News Service; Cageside Press headline matches, page not readable)",
         "Charges: wire fraud conspiracy, sports bribery, money laundering conspiracy; more than 20 years possible if convicted",
-        "Isaac Dulgarian is not among the three; his plea status was not found. Do not say he pleaded",
+        "Dulgarian is charged separately, over his 2025 loss to Yadier Del Valle, and is EXPECTED to plead guilty (Courthouse News, Dec 14: 'in the coming weeks'; MMA Mania/Yahoo, Dec 15 12:06 PM ET: Feb 1, date credited to Courthouse News reporter Erik Uebelacker). He has not pleaded yet: never write 'pleaded guilty'",
         "Genuine update: the Dec 10 post covered the indictment and expected surrenders",
-        "Dec 15 9 AM run: HELD FOR Dec 15 EVENING (evening only). Plan: serious format, kicker UPDATE, Darrick Minner photo 02-darrick-minner-solo (no Krause or Molina cutouts); close on presumed innocent; no hot take, question or first comment. Check for newer facts first"
+        "Dec 15 9 AM run: HELD FOR Dec 15 EVENING (evening only). Plan: serious format, kicker UPDATE, Darrick Minner photo 02-darrick-minner-solo (no Krause or Molina cutouts); close on presumed innocent; no hot take, question or first comment. Check for newer facts first",
+        "Dec 15 1 PM run: still HELD FOR Dec 15 EVENING, now with the Dulgarian fact. The photo is Darrick Minner, who pleaded NOT guilty: headline must fit him (e.g. 'Not Guilty Pleas'); never put a 'guilty plea' headline or title over his face. Dulgarian goes in the facts list, worded as expected/reported. No Dulgarian photo in the bank. Leave out the betting-line details"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/breaking-news/article/3-former-ufc-fighters-plead-not-guilty-to-federal-fight-fixing-allegations-001955674.html",
-        "https://cagesidepress.com/2026/12/14/krause-minner-molina-plead-not-guilty-released-100k-bond/"
+        "https://cagesidepress.com/2026/12/14/krause-minner-molina-plead-not-guilty-released-100k-bond/",
+        "https://www.courthousenews.com/three-ex-ufc-fighters-plead-not-guilty-in-fight-fixing-case/",
+        "https://sports.yahoo.com/mma/articles/former-ufc-fighter-breaks-pack-170643626.html"
       ],
       "posts": []
     },
