@@ -1,0 +1,61 @@
+{
+  "story_id": "fiorot-vs-wang-ufc-cleveland",
+  "headline": "No Room To Lose",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Wang Cong",
+      "file": "drive-wang-cong"
+    },
+    {
+      "type": "fighter",
+      "name": "Manon Fiorot"
+    }
+  ],
+  "color": "#1f3fbf",
+  "caption": "Wang Cong vs. Manon Fiorot is official, and neither can afford another loss.\nWang or Fiorot? 👇\n\nThe two former UFC flyweight title challengers meet at UFC Cleveland on Feb. 13. Wang is coming off a title fight loss to Natalia Silva at UFC 332, while Fiorot lost to Alexa Grasso in September.\n\n🔥 Hot take: The loser is out of the title picture for all of 2027.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "UFCCleveland",
+    "ManonFiorot",
+    "WangCong"
+  ],
+  "sources": [
+    "MMA Junkie",
+    "Sports Illustrated"
+  ],
+  "music_pool": "espn",
+  "question": "Wang or Fiorot?",
+  "hot_take": "The loser is *out* of the title picture for all of 2027.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "UFC CLEVELAND · FLYWEIGHT",
+    "kicker": "FIGHT ANNOUNCED",
+    "hook": "Wang vs Fiorot",
+    "left": [
+      {
+        "name": "Wang Cong",
+        "file": "drive-wang-cong"
+      }
+    ],
+    "right": [
+      {
+        "name": "Manon Fiorot"
+      }
+    ],
+    "story": "Former title challengers Wang Cong and Manon Fiorot meet at UFC Cleveland, both coming off a loss.",
+    "chips": [
+      "FEB 13 · CLEVELAND",
+      "WOMEN'S FLYWEIGHT",
+      "BOTH OFF A LOSS"
+    ],
+    "options": [
+      "WANG",
+      "FIOROT"
+    ],
+    "question": "Wang or Fiorot?"
+  }
+}

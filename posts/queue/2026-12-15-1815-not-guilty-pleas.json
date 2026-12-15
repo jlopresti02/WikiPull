@@ -1,0 +1,39 @@
+{
+  "story_id": "krause-minner-molina-plead-not-guilty",
+  "headline": "Not Guilty Pleas",
+  "format": "serious",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Darrick Minner",
+      "file": "02-darrick-minner-solo"
+    }
+  ],
+  "color": "#111111",
+  "caption": "UPDATE: James Krause, Darrick Minner and Jeff Molina have pleaded not guilty in the federal fight-fixing case.\nThe three former UFC fighters appeared in a Brooklyn court on Monday and were released on $100,000 bonds. Isaac Dulgarian, who is charged separately, is expected to plead guilty on Feb. 1, per reports.\n\nAll are presumed innocent unless proven guilty.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "MMA",
+    "JamesKrause",
+    "DarrickMinner"
+  ],
+  "sources": [
+    "MMA Junkie",
+    "Courthouse News",
+    "Uncrowned"
+  ],
+  "serious": {
+    "tag": "MMA NEWS",
+    "kicker": "UPDATE",
+    "title": "Krause, Minner and Molina plead not guilty",
+    "facts": [
+      "Appeared in Brooklyn federal court Monday",
+      "Released on $100,000 bonds",
+      "Charges include sports bribery and wire fraud conspiracy",
+      "Isaac Dulgarian, charged separately, reportedly expected to plead guilty Feb. 1"
+    ],
+    "closing": "All are presumed innocent unless proven guilty."
+  },
+  "reel": true
+}
