@@ -1,0 +1,61 @@
+{
+  "story_id": "borralho-vs-rodrigues-ufc-337",
+  "headline": "Robocop Next",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Caio Borralho"
+    },
+    {
+      "type": "fighter",
+      "name": "Gregory Rodrigues"
+    }
+  ],
+  "color": "#1f3fbf",
+  "caption": "Caio Borralho gets \"RoboCop\" next: Borralho vs. Gregory Rodrigues is official for UFC 337.\nBorralho or RoboCop? 👇\n\nThe middleweight contenders meet Feb. 20 in Orlando, on the same card as Sean Strickland vs. Nassourdine Imavov 2 for the title. Rodrigues has won four straight, and Borralho has won two in a row.\n\n🔥 Hot take: The winner should fight for the belt next.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "UFC337",
+    "CaioBorralho",
+    "GregoryRodrigues"
+  ],
+  "sources": [
+    "MMA Junkie",
+    "MiddleEasy",
+    "Sherdog"
+  ],
+  "question": "Borralho or RoboCop?",
+  "hot_take": "The winner should fight for the *belt* next.",
+  "v2": {
+    "tag": "UFC 337",
+    "kicker": "FIGHT ANNOUNCED",
+    "hook": "Borralho vs RoboCop",
+    "left": [
+      {
+        "name": "Caio Borralho"
+      }
+    ],
+    "right": [
+      {
+        "name": "Gregory Rodrigues"
+      }
+    ],
+    "story": "Middleweight contenders Caio Borralho and Gregory Rodrigues meet on the Strickland vs. Imavov 2 card.",
+    "chips": [
+      "FEB 20 · ORLANDO",
+      "MIDDLEWEIGHT",
+      "RODRIGUES: 4 STRAIGHT"
+    ],
+    "options": [
+      "BORRALHO",
+      "ROBOCOP"
+    ],
+    "question": "Borralho or RoboCop?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "hot_tagline": "Disagree? Tell me why you're wrong."
+}

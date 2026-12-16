@@ -36,14 +36,22 @@
         "Borralho is a top-five middleweight, 16 wins in his last 17; lost to Imavov in Sept 2025, then beat Reinier de Ridder and Yousri Belgaroui (UFC 334)",
         "Rodrigues ('Robocop') is on a four-fight win streak and upset Anthony Hernandez in an August main event (write 'beat', not 'upset')",
         "Same card as Strickland vs. Imavov 2 for the middleweight title; SI reads the bout as cover if either title fighter drops out (SI's view, not a UFC statement)",
-        "Dec 16 1 PM run: HELD FOR Dec 16 EVENING as an official booking with a ranked contender; rank it below Gaethje vs. Tsarukyan. Plan: v2 Reel, left Caio Borralho, right Gregory Rodrigues; neither has cutouts or a Drive photo, so the workflow must fetch them: check both faces (common names), and with no photo hold for photo"
+        "Dec 16 1 PM run: HELD FOR Dec 16 EVENING as an official booking with a ranked contender; rank it below Gaethje vs. Tsarukyan. Plan: v2 Reel, left Caio Borralho, right Gregory Rodrigues; neither has cutouts or a Drive photo, so the workflow must fetch them: check both faces (common names), and with no photo hold for photo",
+        "MiddleEasy (Dec 16): Borralho 19-2, two straight wins; Rodrigues 20-6, four straight wins"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/caio-borralho-vs-gregory-rodrigues-162608271.html",
-        "https://www.si.com/fannation/mma/news/ufc-confirms-multiple-fights-sean-strickland-ufc-337"
+        "https://www.si.com/fannation/mma/news/ufc-confirms-multiple-fights-sean-strickland-ufc-337",
+        "https://middleeasy.com/mma-news/caio-borralho-gregory-rodrigues-ufc337-orlando-confirmed/"
       ],
-      "held_for_evening": true,
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-16-1816-borralho-vs-robocop",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "misc-dec-16-am",
@@ -78,20 +86,28 @@
       ],
       "event": "Not announced",
       "first_reported": "2026-12-13",
-      "held_for_evening": true,
       "facts": [
         "At the UFC 335 post-fight presser (Dec 12) Dana White said the UFC has a decision on Gaethje's next fight but is waiting to announce it. Asked to confirm Tsarukyan he said no, then: 'But if Arman said it then it's probably true' (EssentiallySports via Yardbarker, Dec 13)",
         "Tsarukyan told Joe Rogan he is fighting next for the title if the UFC's rumored Anaheim event is in March (same article)",
         "NOT booked or announced. UFC 338, March 13 and Anaheim are only tied to the bout by AgentMMA: do not state them as fact",
         "Gaethje won the title by KO of Ilia Topuria at UFC Freedom 250 (June 14); Tsarukyan has since beaten Mauricio Ruffy",
         "Dec 16 9 AM run: HELD FOR Dec 16 EVENING as a very possible projected title fight (both sides and the promotion point to it). It is 3 days old and earlier runs never logged it, so recheck first: post the booking instead if it is announced; drop if overtaken or if not posted Dec 16. Plan: v2 Reel, left Justin Gaethje (drive-justin-gaethje-belt), right Arman Tsarukyan (02-arman-tsarukyan-2026, no Drive photo); word it as not official",
-        "Dec 16 1 PM run: still HELD FOR Dec 16 EVENING; no booking announced as of 1 PM. Only X accounts and AgentMMA claim UFC 338. A Dec 13 Bloody Elbow headline says Gaethje has 'seemingly informed UFC of retirement decision' (page could not be opened): check it before posting"
+        "Dec 16 1 PM run: still HELD FOR Dec 16 EVENING; no booking announced as of 1 PM. Only X accounts and AgentMMA claim UFC 338. A Dec 13 Bloody Elbow headline says Gaethje has 'seemingly informed UFC of retirement decision' (page could not be opened): check it before posting",
+        "Dec 16 6 PM run: still not announced; queued as a projected title fight, worded as not official. Bloody Elbow retirement headline could not be opened, so not mentioned"
       ],
       "sources": [
         "https://www.yardbarker.com/mma/articles/its_probably_true_dana_white_provides_major_update_on_justin_gaethje_vs_arman_tsarukyan_for_ufc_lightweight_belt/s1_17730_44704959",
-        "https://www.newsminimalist.com/articles/ufc-confirms-tsarukyan-as-next-lightweight-title-challenger-5cc1ed89"
+        "https://www.newsminimalist.com/articles/ufc-confirms-tsarukyan-as-next-lightweight-title-challenger-5cc1ed89",
+        "https://mmasucka.com/news/dana-white-hints-arman-tsarukyan-is-next-in-line-for-ufc-lightweight-title-shot/"
       ],
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-16-1815-gaethje-vs-tsarukyan",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "misc-dec-15-10pm",

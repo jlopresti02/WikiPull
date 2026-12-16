@@ -1,0 +1,64 @@
+{
+  "story_id": "gaethje-vs-tsarukyan-probably-true",
+  "headline": "Probably True",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Justin Gaethje",
+      "file": "drive-justin-gaethje-belt"
+    },
+    {
+      "type": "fighter",
+      "name": "Arman Tsarukyan",
+      "file": "02-arman-tsarukyan-2026"
+    }
+  ],
+  "color": "#d2202f",
+  "caption": "Justin Gaethje vs. Arman Tsarukyan for the UFC lightweight title is \"probably true,\" says Dana White.\nGaethje or Tsarukyan? 👇\n\nTsarukyan told Joe Rogan the UFC has promised him the next title shot. White wouldn't confirm it after UFC 335, but said the UFC knows what's next for Gaethje. Nothing is official yet.\n\n🔥 Hot take: Tsarukyan has waited long enough. No one else deserves this shot.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "JustinGaethje",
+    "ArmanTsarukyan",
+    "Lightweight"
+  ],
+  "sources": [
+    "Yardbarker",
+    "EssentiallySports",
+    "MMA Sucka"
+  ],
+  "question": "Gaethje or Tsarukyan?",
+  "hot_take": "Tsarukyan has waited long enough. *No one else* deserves this shot.",
+  "v2": {
+    "tag": "UFC LIGHTWEIGHT",
+    "kicker": "TITLE FIGHT NEXT?",
+    "hook": "Gaethje vs Tsarukyan",
+    "left": [
+      {
+        "name": "Justin Gaethje",
+        "file": "drive-justin-gaethje-belt"
+      }
+    ],
+    "right": [
+      {
+        "name": "Arman Tsarukyan",
+        "file": "02-arman-tsarukyan-2026"
+      }
+    ],
+    "story": "Tsarukyan says he's next for Gaethje's belt. Dana White won't confirm it, but says it's \"probably true.\"",
+    "chips": [
+      "LIGHTWEIGHT TITLE",
+      "NOT OFFICIAL YET"
+    ],
+    "options": [
+      "GAETHJE",
+      "TSARUKYAN"
+    ],
+    "question": "Gaethje or Tsarukyan?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "hot_tagline": "Disagree? Tell me why you're wrong."
+}
