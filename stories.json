@@ -2,6 +2,24 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-16-6pm",
+      "title": "Dec 16 6 PM run: Gaethje vs. Tsarukyan posted; Borralho vs. Rodrigues held for photo",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-16",
+      "facts": [
+        "Skipped (talk): Dana White asks why McGregor would fight again (Cageside Press, Bloody Elbow, Dec 16); Cavalcanti says no serious injury. Skipped (below the bar): two unbeaten DWCS signees added to UFC 337; Oktagon 103 title fight. Skipped (repeat): UFC London, Barber vs. Judice, Jourdain vs. Font",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC; only X accounts and AgentMMA claim it. POST when a reputable outlet, the UFC or PFL confirms",
+        "Nothing qualifying from ONE (Fight Night 50, Dec 18) or PFL (Lyon, Dec 19); adjacent sports not swept (Trial Reels off); no breaking-news exception",
+        "No new Drive files since Dec 8 search; Metricool queue empty at run start; Dec 16 count 1 of 4",
+        "Reels views (IGRE23): unchanged since 1 PM (Dec 15: 163, 138; Dec 14: 178; Dec 13 evening: 393, 615, 566, 608)"
+      ],
+      "sources": [
+        "https://cagesidepress.com/2026/12/16/dana-white-mcgregor-comeback-question-becomes-why/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-16-pm",
       "title": "Dec 16 1 PM run: Borralho vs. Rodrigues (now official) held for evening; Gaethje vs. Tsarukyan still held; nothing scheduled",
       "people": [],
@@ -37,7 +55,8 @@
         "Rodrigues ('Robocop') is on a four-fight win streak and upset Anthony Hernandez in an August main event (write 'beat', not 'upset')",
         "Same card as Strickland vs. Imavov 2 for the middleweight title; SI reads the bout as cover if either title fighter drops out (SI's view, not a UFC statement)",
         "Dec 16 1 PM run: HELD FOR Dec 16 EVENING as an official booking with a ranked contender; rank it below Gaethje vs. Tsarukyan. Plan: v2 Reel, left Caio Borralho, right Gregory Rodrigues; neither has cutouts or a Drive photo, so the workflow must fetch them: check both faces (common names), and with no photo hold for photo",
-        "MiddleEasy (Dec 16): Borralho 19-2, two straight wins; Rodrigues 20-6, four straight wins"
+        "MiddleEasy (Dec 16): Borralho 19-2, two straight wins; Rodrigues 20-6, four straight wins",
+        "Dec 16 6 PM run: rendered but HELD FOR PHOTO, not scheduled: no Drive or Wikimedia photo of Caio Borralho (left side was a silhouette). Rodrigues photo is fine (01-gregoryrodrigues). Re-queue posts/queue/2026-12-16-1816-borralho-vs-robocop.json from commit c1b96b4 with Borralho's Drive file; drop if no photo by Dec 18 evening"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/caio-borralho-vs-gregory-rodrigues-162608271.html",
@@ -51,7 +70,8 @@
           "format": "reel",
           "style": "v2"
         }
-      ]
+      ],
+      "held_for_photo": true
     },
     {
       "id": "misc-dec-16-am",
@@ -105,7 +125,10 @@
           "post": "2026-12-16-1815-gaethje-vs-tsarukyan",
           "kind": "new",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "image": "pair: Gaethje (Drive) + Tsarukyan (Wikimedia)",
+          "scheduled_for": "2026-12-16T19:00:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=8518680033349290472"
         }
       ]
     },
