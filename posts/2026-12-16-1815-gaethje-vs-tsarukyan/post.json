@@ -54,11 +54,29 @@
       "GAETHJE",
       "TSARUKYAN"
     ],
-    "question": "Gaethje or Tsarukyan?"
+    "question": "Gaethje or Tsarukyan?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/justin-gaethje/cutouts/drive-justin-gaethje-belt.png",
+      "credit": "WWIT MMA News"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/arman-tsarukyan/cutouts/02-arman-tsarukyan-2026.png",
+      "credit": "Godzilla1933 / CC BY-SA 4.0"
+    }
   },
   "music_pool": "espn",
   "follow_card": true,
   "reel": true,
   "format": "v2",
-  "hot_tagline": "Disagree? Tell me why you're wrong."
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "subject": {
+    "kind": "fighter",
+    "image": "images/justin-gaethje/cutouts/drive-justin-gaethje-belt.png",
+    "credit": "WWIT MMA News"
+  },
+  "music": "music/sports/02-professional-sports-require-passionate-supporters.mp3",
+  "music_credit": "\"Professional Sports Require Passionate Supporters 邦題：サポーターあってのプロスポーツな件\" by Ambient Samurai - Ichiro NAKAGAWA / CC BY 3.0",
+  "music_start": 164.75
 }

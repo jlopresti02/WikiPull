@@ -51,11 +51,30 @@
       "BORRALHO",
       "ROBOCOP"
     ],
-    "question": "Borralho or RoboCop?"
+    "question": "Borralho or RoboCop?",
+    "left_subject": {
+      "kind": "graphic",
+      "graphic": "mystery",
+      "image": null,
+      "credit": null
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/gregory-rodrigues/cutouts/01-gregoryrodrigues.png",
+      "credit": "Show Me The Money / CC BY 3.0"
+    }
   },
   "music_pool": "espn",
   "follow_card": true,
   "reel": true,
   "format": "v2",
-  "hot_tagline": "Disagree? Tell me why you're wrong."
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "subject": {
+    "kind": "fighter",
+    "image": "images/gregory-rodrigues/cutouts/01-gregoryrodrigues.png",
+    "credit": "Show Me The Money / CC BY 3.0"
+  },
+  "music": "music/sports/03-blood-sport-war.mp3",
+  "music_credit": "\"Blood Sport War\" by Nothing, I Know / CC BY 3.0",
+  "music_start": 8.5
 }
