@@ -2,6 +2,53 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-16-am",
+      "title": "Dec 16 9 AM run: Gaethje vs. Tsarukyan (missed Dec 13 news) held for evening; no new qualifying stories overnight",
+      "people": [],
+      "event": "",
+      "first_reported": "2026-12-16",
+      "facts": [
+        "Sweep since Dec 15 10 PM: nothing new qualifying",
+        "WATCH, still unconfirmed: Usman Nurmagomedov; Last Word on Sports (Dec 16 06:43 UTC) and SB Nation via Yahoo (Dec 16 02:56 UTC) only report the tease, no outlet, UFC or PFL confirmation. POST when confirmed",
+        "Skipped (stale and below the bar): Caio Borralho vs. Gregory Rodrigues agreed for UFC 337 (SB Nation/Yahoo, Dec 11), not logged by earlier runs; DWCS winner Igor Cavalcanti's win overturned over a failed drug test (Cageside Press, Dec 15), not a star",
+        "Skipped (talk): Pereira says he nearly got knocked out; Jones calls Pereira a 'class example'; O'Malley on the oblique kick ban and Ryan Garcia. Skipped (repeat): Jourdain vs. Font, Fiorot vs. Wang, not-guilty pleas",
+        "Nothing qualifying from ONE (Fight Night 50, Dec 18) or PFL (Lyon, Dec 19); adjacent sports: nothing qualifying, Trial Reels off; no breaking-news exception",
+        "No new Drive files since Dec 1 search; Metricool queue empty; Dec 16 count 0 of 4",
+        "Reels views (IGRE23): Dec 15 pleas 163, Fiorot vs. Wang 138; Dec 14 Gane vs. Velasquez 178; Dec 13 evening 393, 615, 566, 608"
+      ],
+      "sources": [
+        "https://www.sherdog.com/blog390",
+        "https://cagesidepress.com/",
+        "https://lastwordonsports.com/mma/2026/12/16/usman-nurmagomedov-pfl-ufc/",
+        "https://sports.yahoo.com/mma/articles/caio-borralho-gregory-rodrigues-agree-203000299.html"
+      ],
+      "posts": []
+    },
+    {
+      "id": "gaethje-vs-tsarukyan-probably-true",
+      "title": "Dana White on Justin Gaethje vs. Arman Tsarukyan for the lightweight title: not confirmed, but 'probably true'",
+      "people": [
+        "Justin Gaethje",
+        "Arman Tsarukyan",
+        "Dana White"
+      ],
+      "event": "Not announced",
+      "first_reported": "2026-12-13",
+      "held_for_evening": true,
+      "facts": [
+        "At the UFC 335 post-fight presser (Dec 12) Dana White said the UFC has a decision on Gaethje's next fight but is waiting to announce it. Asked to confirm Tsarukyan he said no, then: 'But if Arman said it then it's probably true' (EssentiallySports via Yardbarker, Dec 13)",
+        "Tsarukyan told Joe Rogan he is fighting next for the title if the UFC's rumored Anaheim event is in March (same article)",
+        "NOT booked or announced. UFC 338, March 13 and Anaheim are only tied to the bout by AgentMMA: do not state them as fact",
+        "Gaethje won the title by KO of Ilia Topuria at UFC Freedom 250 (June 14); Tsarukyan has since beaten Mauricio Ruffy",
+        "Dec 16 9 AM run: HELD FOR Dec 16 EVENING as a very possible projected title fight (both sides and the promotion point to it). It is 3 days old and earlier runs never logged it, so recheck first: post the booking instead if it is announced; drop if overtaken or if not posted Dec 16. Plan: v2 Reel, left Justin Gaethje (drive-justin-gaethje-belt), right Arman Tsarukyan (02-arman-tsarukyan-2026, no Drive photo); word it as not official"
+      ],
+      "sources": [
+        "https://www.yardbarker.com/mma/articles/its_probably_true_dana_white_provides_major_update_on_justin_gaethje_vs_arman_tsarukyan_for_ufc_lightweight_belt/s1_17730_44704959",
+        "https://www.newsminimalist.com/articles/ufc-confirms-tsarukyan-as-next-lightweight-title-challenger-5cc1ed89"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-15-10pm",
       "title": "Dec 15 10 PM run: no qualifying new stories; Usman Nurmagomedov announcement on watch",
       "people": [
