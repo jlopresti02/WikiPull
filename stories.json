@@ -2,6 +2,29 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-15-10pm",
+      "title": "Dec 15 10 PM run: no qualifying new stories; Usman Nurmagomedov announcement on watch",
+      "people": [
+        "Usman Nurmagomedov"
+      ],
+      "event": "",
+      "first_reported": "2026-12-15",
+      "facts": [
+        "WATCH, not posted: Usman Nurmagomedov (22-0, 1 NC, free agent since Oct) teased unspecified news on Instagram Dec 15 (SB Nation via Yahoo, Sherdog). UFC signing is only claimed by an X account and Agent MMA; no reputable outlet, UFC, PFL or his manager confirms (manager denied similar reports Nov 11). A tease is not news; POST when a reputable outlet or the UFC/PFL names the promotion (major signing; links to usman-nurmagomedov-free-agent-ufc-talks)",
+        "Skipped (callout, no booking): Holloway and BMF champ Lopes both want a March fight; no UFC comment or report of talks found",
+        "Skipped (repeat): Fiorot vs. Wang, not-guilty pleas (both posted tonight), Jourdain vs. Font, Malott/UFC 336. Skipped (talk): Makhachev backs Oliveira; Harrison on Cavalcanti; Matt Brown on Pereira-Gane",
+        "Nothing qualifying from ONE (Fight Night 50, Dec 18) or PFL (Lyon, Dec 19); adjacent sports: nothing qualifying, Trial Reels off; no breaking-news exception",
+        "Cageside Press and MMA Fighting front pages could not be opened; sweep relied on searches, Sherdog and Yardbarker lists, article pages",
+        "No new Drive files; Metricool queue empty, both evening Reels published (7:30, 8:30 PM); Dec 15 count 2 of 4",
+        "Reels views (IGRE23): Dec 13 evening 393, 614, 564, 606; Gane vs. Velasquez 168; unchanged, tonight's Reels not in analytics yet"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/ufc-bound-usman-nurmagomedov-teases-000000523.html",
+        "https://www.sherdog.com/news/news/Usman-Nurmagomedov-teases-unspecified-news-amid-UFC-PFL-speculation-204015"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-15-6pm",
       "title": "Dec 15 6 PM run: fight-fixing pleas and Fiorot vs. Wang posted",
       "people": [],
