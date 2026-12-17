@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-16-10pm",
+      "title": "Dec 16 10 PM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-16",
+      "facts": [
+        "Skipped (talk, no booking): Dana White not convinced McGregor fights again, no bout or contract news (SB Nation via Yahoo, Dec 17 00:58 UTC; follow-up to the story skipped at 6 PM); RAF CEO on added security after the Abu Dhabi brawl (MMA Sucka, Dec 16); Nickal on a title shot after Pyfer; O'Malley on retirement; Sonnen on Pereira",
+        "Skipped (repeat): UFC London, Barber vs. Judice, UFC 337 additions, fight-fixing pleas",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC; no reputable outlet, UFC or PFL confirmation. POST when confirmed",
+        "Borralho vs. Rodrigues still HELD FOR PHOTO: no Borralho file in Drive; drop if none by Dec 18 evening",
+        "Nothing qualifying from ONE (Fight Night 50, Dec 18) or PFL (Lyon, Dec 19); adjacent sports: only a light search, Trial Reels off; no breaking-news exception",
+        "LowKick, Sherdog and Yardbarker lists and some article pages could not be opened; sweep relied on searches, Cageside Press, MMA Sucka and Bleacher Report",
+        "No new Drive images since Dec 1 search; Metricool queue empty, Gaethje vs. Tsarukyan published 7 PM; Dec 16 count 1 of 4",
+        "Reels views (IGRE23): unchanged (Dec 15: 163, 138; Dec 14: 178; Dec 13 evening: 393, 615, 566, 608); tonight's Reel not in analytics yet"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/dana-white-not-convinced-conor-005820854.html",
+        "https://mmasucka.com/news/raf-ceo-chad-bronstein-promises-major-security-changes-after-dana-white-raises-concerns/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-16-6pm",
       "title": "Dec 16 6 PM run: Gaethje vs. Tsarukyan posted; Borralho vs. Rodrigues held for photo",
       "people": [],
