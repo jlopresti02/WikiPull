@@ -2,6 +2,30 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-17-6pm",
+      "title": "Dec 17 6 PM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-17",
+      "facts": [
+        "Skipped (talk, no booking): Adesanya wants the Shara Magomedov fight rebooked; Chimaev tells Nickal to earn a fight and says he won't attend Strickland vs. Imavov 2; Costa pitches Topuria vs. Oliveira 2; Cain Velasquez on his comeback vs. Gane (Bloody Elbow and others, Dec 17; headlines only)",
+        "Skipped (routine or repeat): UFC 337 card at 11 fights; Luis Hernandez vs. Mickey Gall at UFC 337; Lopes drops in the lightweight rankings after a Meta error; Overeem vs. Zimmerman (adjacent, Trial Reels off)",
+        "Skipped (sensitive, not a star): Sherdog headline on a police report about Tommy McMillen's November hospitalization",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC (X accounts only). Gaethje vs. Tsarukyan still not officially booked. POST either when confirmed",
+        "Borralho vs. Rodrigues still HELD FOR PHOTO: no Borralho file in Drive; drop if none by Dec 18 evening",
+        "Nothing qualifying from ONE (Fight Night 50, Dec 18; weigh-in results not published when checked) or PFL (Lyon, Dec 19); adjacent sports: only a light search; no breaking-news exception",
+        "Sherdog, Cageside Press, LowKick, MMA Fighting and MMA Mania front pages could not be opened; Bloody Elbow and BJPenn were old stored copies; sweep relied on searches",
+        "No new Drive files; Metricool queue empty; Dec 17 count 0 of 4",
+        "Reels views (IGRE23): unchanged since 1 PM (Gaethje vs. Tsarukyan 160; Dec 15: 174, 154; Dec 14: 178; Dec 13 evening: 393, 618, 567, 610)"
+      ],
+      "sources": [
+        "https://bloodyelbow.com/2026/12/17/israel-adesanya-calls-for-fight-against-shara-magomedov-to-be-rebooked-in-new-footage-following-recent-loss/",
+        "https://wire.report/article/chimaev-tells-bo-nickal-to-earn-matchup-after-ufc-cleveland-2026-12-17",
+        "https://www.sherdog.com/news/articles/How-to-watch-PFL-Lyon-Lapilus-vs-McKee-start-times-full-fight-card-204052"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-17-pm",
       "title": "Dec 17 1 PM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
       "people": [],
