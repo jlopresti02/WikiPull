@@ -2,6 +2,30 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-17-pm",
+      "title": "Dec 17 1 PM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-17",
+      "facts": [
+        "Skipped (talk, no booking): Charles Oliveira says he was grieving Allan Nascimento at UFC 335; Moicano on a Lopes fight; Nickal on Yoel Romero and the RAF 5 scale; Mairon Santos leans toward featherweight; Whittaker backs Lopes (Sherdog, LowKick, Dec 17)",
+        "Skipped (vague, one minor outlet): Dana White hints at a special event with five title fights, no name, date, venue or bouts (RingSide24, Dec 17). Revisit if the UFC announces it",
+        "Skipped (adjacent, Trial Reels off): Alistair Overeem now faces Zimmerman after Jimi Manuwa withdrew from the Paul vs. Doumbe card (MMA Junkie via Yahoo, Dec 17 15:30 UTC); Hearn family weighs Matchroom sale (Sherdog headline)",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC (X accounts and YouTube titles only). Gaethje vs. Tsarukyan still not officially booked; 'UFC confirms' headlines only repeat White's 'probably true'. POST either when confirmed",
+        "Borralho vs. Rodrigues still HELD FOR PHOTO: no Borralho file in Drive; drop if none by Dec 18 evening",
+        "Nothing qualifying from ONE (Fight Night 50, Dec 18; weigh-in results not in yet) or PFL (Lyon, Dec 19); adjacent sports: only a light search; no breaking-news exception",
+        "BJPenn was an old stored copy; NewsNow and one Sherdog article could not be opened",
+        "No new Drive files (none created since Dec 1); Metricool queue empty; Dec 17 count 0 of 4",
+        "Reels views (IGRE23): Gaethje vs. Tsarukyan 160; Dec 15: 174, 154; Dec 14: 178; Dec 13 evening: 393, 618, 567, 610"
+      ],
+      "sources": [
+        "https://www.sherdog.com/",
+        "https://ringside24.com/en/news/mma/261846-ufc-plans-a-major-event-with-five-title-fights",
+        "https://sports.yahoo.com/mma/articles/alistair-overeem-gets-opponent-paul-153049336.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-17-am",
       "title": "Dec 17 9 AM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
       "people": [],
