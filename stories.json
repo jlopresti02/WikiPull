@@ -2,6 +2,29 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-17-am",
+      "title": "Dec 17 9 AM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-17",
+      "facts": [
+        "Skipped (talk, no booking): Dana White on McGregor possibly not returning; White's reply to Garry's callout; Topuria on his White House loss; Belal Muhammad on Pereira and on Oliveira",
+        "Skipped (routine or repeat): UFC 337 additions, incl. Jessica Andrade vs. Tina Black and Wint vs. Frye (Heavy via Yahoo, Dec 17 00:57 UTC); UFC London, March 20 (no main event yet); BKFC strips Arlovski (Dec 14, adjacent, Trial Reels off)",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC (only X accounts and speculation). Gaethje vs. Tsarukyan still not officially booked. POST either when confirmed",
+        "Borralho vs. Rodrigues still HELD FOR PHOTO: no Borralho file in Drive; drop if none by Dec 18 evening",
+        "Nothing qualifying from ONE (Fight Night 50, Dec 18) or PFL (Lyon, Dec 19); adjacent sports: only a light search, Trial Reels off; no breaking-news exception",
+        "Cageside Press, MMA Mania and Bloody Elbow pages could not be opened; Sherdog, BJPenn and Tapology lists were old stored copies; sweep relied on searches, NewsNow and Yahoo",
+        "No new Drive images since Dec 8 search; Metricool queue empty; Dec 17 count 0 of 4",
+        "Reels views (IGRE23): Gaethje vs. Tsarukyan 160 after one night; Dec 15: 174, 154; Dec 14: 178; Dec 13 evening: 393, 618, 567, 610"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/multiple-fights-added-ufc-337-005738404.html",
+        "https://lastwordonsports.com/mma/2026/12/16/usman-nurmagomedov-pfl-ufc/",
+        "https://www.newsnow.co.uk/h/Sport/MMA/UFC"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-16-10pm",
       "title": "Dec 16 10 PM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
       "people": [],
