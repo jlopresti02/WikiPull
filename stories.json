@@ -2,6 +2,56 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-18-am",
+      "title": "Dec 18 9 AM run: Anane beats Carrillo (ONE title change) held for evening; nothing else qualifying; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-18",
+      "facts": [
+        "Held for evening: Nabil Anane def. Nico Carrillo (UD) for the ONE featherweight Muay Thai title, see its own entry",
+        "Skipped (business/format, not a star story): Dana White announces a DWCS-style one-night format for Road to UFC (Cageside Press, MMA Sucka, Dec 18)",
+        "Skipped (repeat or talk): UFC explains the ranking glitch that briefly put Diego Lopes at #1 (Cageside Press, Dec 18); Dana White's UFC Christmas party speech, no announcements (MMA Sucka, Dec 17); Gaethje vs. Tsarukyan still only 'reportedly close' (Agent MMA, Dec 14)",
+        "PFL Lyon (Dec 19) weigh-ins: everyone made weight, Lapilus vs. McKee for the vacant bantamweight title (Sherdog, Dec 18); nothing to post until results",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC; Gaethje vs. Tsarukyan not officially booked. POST either when confirmed",
+        "Borralho vs. Rodrigues still HELD FOR PHOTO: no Borralho file in Drive (no new Drive files since Oct); drop tonight if none by the 6 PM run",
+        "Adjacent sports: light search only (Trial Reels off); no breaking-news exception",
+        "Cageside Press articles could not be opened; Sherdog front page was a stored copy from Dec 17; sweep relied on searches, Agent MMA, MMA Sucka, wire.report",
+        "Metricool queue empty; Dec 18 count 0 of 4",
+        "Reels views (IGRE23): Gaethje vs. Tsarukyan 168 (Dec 16); Dec 15: 154, 176; Dec 14: 178; Dec 13 evening: 394, 618, 567, 610. Flat around 150-180, not recovering further"
+      ],
+      "sources": [
+        "https://wire.report/article/anane-beats-carrillo-by-unanimous-decision-to-win-one-feathe-2026-12-18",
+        "https://mmasucka.com/news/dana-white-explains-the-new-one-night-format-for-road-to-ufc/",
+        "https://www.sherdog.com/news/news/PFL-Lyon-weighin-results-Bantamweight-title-fight-set-204064",
+        "https://agentmma.com/news/94108-gaethje-vs-tsarukyan-reportedly-close-at-ufc-338-as-dana-white-confirms-gaethje"
+      ],
+      "posts": []
+    },
+    {
+      "id": "anane-beats-carrillo-one-featherweight-muay-thai-title",
+      "title": "Nabil Anane beats Nico Carrillo again to win the ONE featherweight Muay Thai world title (The Inner Circle 43, Bangkok)",
+      "people": [
+        "Nabil Anane",
+        "Nico Carrillo"
+      ],
+      "event": "The Inner Circle 43 (Dec 18, 2026, Bangkok)",
+      "first_reported": "2026-12-18",
+      "held_for_evening": true,
+      "facts": [
+        "Anane beat champion Nico Carrillo by unanimous decision to take the ONE featherweight Muay Thai world title (ONE Championship on X, Dec 18 8:43 AM ET, via wire.report)",
+        "Rematch: Anane stopped Carrillo by first-round TKO in their first meeting (ONE 170, Jan 2025) for the interim bantamweight Muay Thai title; Anane now 2-0 over Carrillo and a two-division ONE world champion",
+        "Carrillo went in as champion and promised a different result (MMA Sucka, onefc.com previews)",
+        "Dec 18 9 AM run: HELD FOR Dec 18 EVENING as a title change (major news). Reach-recovery rules: ONE goes as a regular REEL only if it stands up as star + stakes; Trial Reels are off. 6 PM run decides; rank below any UFC star story. Plan: v2 Reel, left Nabil Anane, right Nico Carrillo, headline '2-0' or 'NEW CHAMP'; hashtags MMA, ONEChampionship, InnerCircle43, NabilAnane, MuayThai. Neither has cutouts or a Drive photo: workflow must fetch Wikimedia (both have Wikipedia pages); check faces, hold for photo if missing",
+        "Scorecards not published when checked; confirm on onefc.com results page before posting"
+      ],
+      "sources": [
+        "https://wire.report/article/anane-beats-carrillo-by-unanimous-decision-to-win-one-feathe-2026-12-18",
+        "https://www.onefc.com/news/the-inner-circle-43-and-one-friday-fights-183-results-and-highlights-for-every-match/",
+        "https://mmasucka.com/news/nico-carrillo-promises-a-different-result-in-nabil-anane-title-rematch-at-the-inner-circle-43/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-17-10pm",
       "title": "Dec 17 10 PM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
       "people": [],
