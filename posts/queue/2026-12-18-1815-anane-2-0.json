@@ -1,0 +1,30 @@
+{
+  "story_id": "anane-beats-carrillo-one-featherweight-muay-thai-title",
+  "headline": "2-0",
+  "visual": [
+    {"type": "fighter", "name": "Nabil Anane"},
+    {"type": "fighter", "name": "Nico Carrillo"}
+  ],
+  "color": "#f5c518",
+  "caption": "Nabil Anane just beat Nico Carrillo again, and took his ONE world title.\nAnane or Carrillo? 👇\n\nAnane won a unanimous decision in Bangkok to take the ONE featherweight Muay Thai belt, dropping Carrillo in round 3. He's now 2-0 against Carrillo and a two-division ONE world champion.\n\n🔥 Hot take: Anane is the scariest striker in ONE right now.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMA", "ONEChampionship", "MuayThai", "NabilAnane", "NicoCarrillo"],
+  "sources": ["ONE Championship", "Yahoo Sports"],
+  "question": "Anane or Carrillo?",
+  "hot_take": "Anane is the *scariest* striker in ONE right now.",
+  "v2": {
+    "tag": "ONE · FEATHERWEIGHT MUAY THAI",
+    "kicker": "NEW CHAMP",
+    "hook": "Anane vs Carrillo",
+    "left": [{"name": "Nabil Anane"}],
+    "right": [{"name": "Nico Carrillo"}],
+    "story": "Anane beat Carrillo again, this time by unanimous decision, to take his featherweight Muay Thai title.",
+    "chips": ["2-0 VS CARRILLO", "TWO-DIVISION CHAMP"],
+    "options": ["ANANE", "CARRILLO"],
+    "question": "Anane or Carrillo?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "hot_tagline": "Disagree? Tell me why you're wrong."
+}

@@ -2,6 +2,24 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-18-6pm",
+      "title": "Dec 18 6 PM run: Anane vs. Carrillo posted; Borralho dropped",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-18",
+      "facts": [
+        "Skipped (talk, no booking): Merab criticizes Usman Nurmagomedov over his rumored UFC signing (Sherdog, SB Nation); Chimaev on Nickal; Merab wants Yan 4; Costa wants Topuria vs. Oliveira 2; Sterling on scoring hearings",
+        "Skipped (minor): Cavalcanti MRI shows no significant arm damage; PFL Lyon weigh-ins all on weight",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC; Gaethje vs. Tsarukyan",
+        "No new Drive files; Metricool queue empty at run start; Dec 18 count 1 of 4"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/list",
+        "https://sports.yahoo.com/mma/articles/midnight-mania-merab-reacts-dumbass-045900969.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-18-pm",
       "title": "Dec 18 1 PM run: no qualifying new stories; Anane vs. Carrillo still held for evening; nothing scheduled",
       "people": [],
@@ -59,20 +77,28 @@
       ],
       "event": "The Inner Circle 43 (Dec 18, 2026, Bangkok)",
       "first_reported": "2026-12-18",
-      "held_for_evening": true,
       "facts": [
         "Anane beat champion Nico Carrillo by unanimous decision to take the ONE featherweight Muay Thai world title (ONE Championship on X, Dec 18 8:43 AM ET, via wire.report)",
         "Rematch: Anane stopped Carrillo by first-round TKO in their first meeting (ONE 170, Jan 2025) for the interim bantamweight Muay Thai title; Anane now 2-0 over Carrillo and a two-division ONE world champion",
         "Carrillo went in as champion and promised a different result (MMA Sucka, onefc.com previews)",
         "Dec 18 9 AM run: HELD FOR Dec 18 EVENING as a title change (major news). Reach-recovery rules: ONE goes as a regular REEL only if it stands up as star + stakes; Trial Reels are off. 6 PM run decides; rank below any UFC star story. Plan: v2 Reel, left Nabil Anane, right Nico Carrillo, headline '2-0' or 'NEW CHAMP'; hashtags MMA, ONEChampionship, InnerCircle43, NabilAnane, MuayThai. Neither has cutouts or a Drive photo: workflow must fetch Wikimedia (both have Wikipedia pages); check faces, hold for photo if missing",
-        "Scorecards not published when checked; confirm on onefc.com results page before posting"
+        "Confirmed by ONE (onefc.com main event result): unanimous decision after five rounds, swept the scorecards; Anane dropped Carrillo with a right hand in round 3 (a round-4 Carrillo knockdown was ruled a slip); Anane 43-7, 10th ONE win",
+        "Dec 18 6 PM run: posted as a regular REEL (v2), 7:00 PM"
       ],
       "sources": [
         "https://wire.report/article/anane-beats-carrillo-by-unanimous-decision-to-win-one-feathe-2026-12-18",
         "https://www.onefc.com/news/the-inner-circle-43-and-one-friday-fights-183-results-and-highlights-for-every-match/",
-        "https://mmasucka.com/news/nico-carrillo-promises-a-different-result-in-nabil-anane-title-rematch-at-the-inner-circle-43/"
+        "https://mmasucka.com/news/nico-carrillo-promises-a-different-result-in-nabil-anane-title-rematch-at-the-inner-circle-43/",
+        "https://www.onefc.com/news/the-inner-circle-43-main-event-result-nabil-anane-bulldozes-nico-carrillo-to-seize-one-featherweight-muay-thai-world-title/"
       ],
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-18-1815-anane-2-0",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "misc-dec-17-10pm",
@@ -244,7 +270,8 @@
         "Same card as Strickland vs. Imavov 2 for the middleweight title; SI reads the bout as cover if either title fighter drops out (SI's view, not a UFC statement)",
         "Dec 16 1 PM run: HELD FOR Dec 16 EVENING as an official booking with a ranked contender; rank it below Gaethje vs. Tsarukyan. Plan: v2 Reel, left Caio Borralho, right Gregory Rodrigues; neither has cutouts or a Drive photo, so the workflow must fetch them: check both faces (common names), and with no photo hold for photo",
         "MiddleEasy (Dec 16): Borralho 19-2, two straight wins; Rodrigues 20-6, four straight wins",
-        "Dec 16 6 PM run: rendered but HELD FOR PHOTO, not scheduled: no Drive or Wikimedia photo of Caio Borralho (left side was a silhouette). Rodrigues photo is fine (01-gregoryrodrigues). Re-queue posts/queue/2026-12-16-1816-borralho-vs-robocop.json from commit c1b96b4 with Borralho's Drive file; drop if no photo by Dec 18 evening"
+        "Dec 16 6 PM run: rendered but HELD FOR PHOTO, not scheduled: no Drive or Wikimedia photo of Caio Borralho (left side was a silhouette). Rodrigues photo is fine (01-gregoryrodrigues). Re-queue posts/queue/2026-12-16-1816-borralho-vs-robocop.json from commit c1b96b4 with Borralho's Drive file; drop if no photo by Dec 18 evening",
+        "Dec 18 6 PM run: DROPPED, still no Borralho photo in Drive and the story is stale"
       ],
       "sources": [
         "https://sports.yahoo.com/mma/articles/caio-borralho-vs-gregory-rodrigues-162608271.html",
@@ -258,8 +285,7 @@
           "format": "reel",
           "style": "v2"
         }
-      ],
-      "held_for_photo": true
+      ]
     },
     {
       "id": "misc-dec-16-am",
