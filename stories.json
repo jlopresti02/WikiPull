@@ -2,6 +2,29 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-18-pm",
+      "title": "Dec 18 1 PM run: no qualifying new stories; Anane vs. Carrillo still held for evening; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-18",
+      "facts": [
+        "Still held for evening: Nabil Anane def. Nico Carrillo for the ONE featherweight Muay Thai title (own entry); 6 PM run decides",
+        "Skipped (talk, no booking): Dana White questions whether Conor McGregor can get ready for a UFC return (Sherdog, Dec 18)",
+        "Skipped (sensitive, lesser-known, follow-up to an older story): police report says suspected cocaine was found on Tommy McMillen during his Scottsdale hospitalization (Sherdog, Dec 18)",
+        "Skipped (adjacent, Trial Reels off): Alistair Overeem to box Errol Zimmerman after Jimi Manuwa withdraws (Sherdog, Dec 18)",
+        "Skipped (previews/opinion): PFL Lyon previews (Lapilus vs. McKee, Battle vs. Mbarga Atangana); White on Josh Hokit's persona; Harrison opinion piece",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC; Gaethje vs. Tsarukyan (Agent MMA: still only reported close for UFC 338). POST either when confirmed",
+        "Borralho vs. Rodrigues still HELD FOR PHOTO: no Borralho file in Drive (no new Drive files since Oct 15; no new Sketch Videos); drop at 6 PM run if none",
+        "No breaking-news exception; Metricool queue empty; Dec 18 count 0 of 4",
+        "Reels views (IGRE23): unchanged (Gaethje vs. Tsarukyan 168; Dec 15: 154, 176; Dec 14: 178; Dec 13 evening: 394, 618, 567, 610). Flat, not recovering further"
+      ],
+      "sources": [
+        "https://www.sherdog.com/",
+        "https://agentmma.com/news/94108-gaethje-vs-tsarukyan-reportedly-close-at-ufc-338-as-dana-white-confirms-gaethje"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-18-am",
       "title": "Dec 18 9 AM run: Anane beats Carrillo (ONE title change) held for evening; nothing else qualifying; nothing scheduled",
       "people": [],
