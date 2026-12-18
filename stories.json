@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-17-10pm",
+      "title": "Dec 17 10 PM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-17",
+      "facts": [
+        "Skipped (not new): Dana White 'possibly, I don't hate it' on Harrison vs. Nunes 2 at 145 (Heavy, Dec 17/18); same openness he voiced Nov 15, no booking",
+        "Skipped (talk, no booking): White teases Pimblett's 2027; White on Josh Hokit's persona (MMA Fighting, Sherdog); White on McGregor's head space; White on Toronto ahead of UFC 336",
+        "Skipped (adjacent, Trial Reels off): Martin Bakole joins Zuffa Boxing days after KO of Deontay Wilder (SPORTbible, BoxingNews24, Dec 17)",
+        "WATCH, still unconfirmed: Usman Nurmagomedov to the UFC; Gaethje vs. Tsarukyan not officially booked. POST either when confirmed",
+        "Borralho vs. Rodrigues still HELD FOR PHOTO: no Borralho file in Drive; drop if none by Dec 18 evening",
+        "Nothing qualifying from ONE (Fight Night 50 not yet held) or PFL (Lyon, Dec 19); no breaking-news exception",
+        "No new Drive images; Metricool queue empty; Dec 17 count 0 of 4",
+        "Reels views (IGRE23): unchanged (Gaethje vs. Tsarukyan 160; Dec 15: 174, 154; Dec 14: 178; Dec 13 evening: 393, 618, 567, 610)"
+      ],
+      "sources": [
+        "https://heavy.com/sports/ufc/dana-white-kayla-harrison-amanda-nunes/",
+        "https://www.newsnow.co.uk/h/Sport/MMA/Dana+White"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-17-6pm",
       "title": "Dec 17 6 PM run: no qualifying new stories; Borralho vs. Rodrigues still held for photo; nothing scheduled",
       "people": [],
