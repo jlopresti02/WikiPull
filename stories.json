@@ -2,6 +2,55 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-19-pm",
+      "title": "Dec 19 1 PM run: Makhachev signs with RAF held for evening; Anane vs. Carrillo still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-19",
+      "facts": [
+        "Held for evening: Islam Makhachev signs one-fight RAF deal (own entry); 6 PM run decides",
+        "WATCH, still unconfirmed: Gaethje vs. Tsarukyan for UFC 338 (Mar 13, Anaheim) only from X aggregators (UPFRONT MMA) and Agent MMA 'reportedly'; no UFC/ESPN/MMA Junkie confirmation found. Usman Nurmagomedov signing still only 'reportedly' plus his own tease. POST either when official",
+        "Skipped (ONE, no title change, Trial Reels off): ONE Fight Night 50 (Dec 18, Bangkok): Bravo TKO Kouyate; Diogo Reis retains flyweight submission grappling title over Bebeto Oliveira; Viet Anh Do stays unbeaten; Ok Rae Yoon TKO Enzo Sanchez; Adlan Umarov debut KO",
+        "Skipped (talk): Pereira wants a heavyweight title shot vs. Gane; Dana White open to a Jon Jones return; Chimaev on Nickal",
+        "Tonight: PFL Lyon (Lapilus vs. McKee, vacant bantamweight title) and RAF 16 (Chimaev vs. Rashad Evans; Nickal vs. Yoel Romero). 6 PM/10 PM runs and Dec 20 9 AM check results",
+        "Anane vs. Carrillo still HELD FOR PHOTO: no new Drive files (no files created/modified since Dec 17); drop at the 6 PM run if still none",
+        "No breaking-news exception; Metricool queue empty; Dec 19 count 0 of 4",
+        "Reels views (IGRE23): unchanged (Gaethje vs. Tsarukyan 169; Dec 15: 156, 176; Dec 14: 178; Dec 13 evening: 394, 618, 567, 611). No new posts to judge"
+      ],
+      "sources": [
+        "https://agentmma.com/news/94090-gaethje-vs-tsarukyan-reportedly-set-to-headline-ufc-338-in-anaheim-on-march-13",
+        "https://www.mykhel.com/more-sports/one-fight-night-50-results-ricardo-bravo-seizes-chaotic-finish-diogo-reis-outlasts-bebeto-oliveira-462411.html",
+        "https://www.sherdog.com/"
+      ],
+      "posts": []
+    },
+    {
+      "id": "makhachev-signs-with-raf",
+      "title": "UFC welterweight champion Islam Makhachev signs a one-fight deal with RAF (wrestling) while the UFC books an interim title fight",
+      "people": [
+        "Islam Makhachev",
+        "Jordan Burroughs",
+        "Carlos Prates",
+        "Michael Morales"
+      ],
+      "event": "RAF (date and opponent TBA)",
+      "first_reported": "2026-12-18",
+      "facts": [
+        "RAF announced on Instagram that it has signed UFC welterweight champion Islam Makhachev ('Islam Makhachev is coming to RAF'), a one-fight deal (Heavy, Dec 18 ~2 PM ET; The Independent via Yahoo, Dec 19)",
+        "No opponent or date yet; Heavy reports mutual interest with Olympic gold medalist Jordan Burroughs (Colby Covington floated as another logical opponent)",
+        "UFC context: Makhachev reportedly passed on a January title defense (Dana White: he doesn't want to compete until after Ramadan), and the UFC booked Carlos Prates vs. Michael Morales for the interim welterweight title at UFC 336 (Jan 30); Makhachev expected to face the winner (The Independent, Heavy)",
+        "Missed by the Dec 18 6 PM/10 PM and Dec 19 9 AM runs; found Dec 19 1 PM. Qualifies as major news (a champion's major signing). RAF 16 (Chimaev vs. Evans) is tonight, Dec 19",
+        "Dec 19 1 PM run: HELD FOR EVENING (reach-recovery rules). Plan for 6 PM run: regular v2 REEL, left Islam Makhachev (Drive photo, e.g. drive-islam-makhachev or drive-double-champ-1; serious/intense, not the funny one), right Jordan Burroughs (no cutout yet; workflow fetches Wikimedia, check face) or Colby Covington (has cutouts) as fallback; tag 'RAF · UFC CHAMP'; kicker 'CHAMP GOES WRESTLING'; headline e.g. 'RAF BOUND'; question 'BURROUGHS OR COLBY?'; hashtags MMA, UFC, RAF, IslamMakhachev, JordanBurroughs; sources Heavy, The Independent. Drop if RAF 16 produces a bigger Makhachev update (then post that instead)"
+      ],
+      "sources": [
+        "https://heavy.com/sports/ufc/ufc-champion-islam-makhachev-signs-raf/",
+        "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
+        "https://bloodyelbow.com/2026/12/18/islam-makhachev-becomes-latest-ufc-champion-to-sign-with-raf-wrestling/"
+      ],
+      "held_for_evening": true,
+      "posts": []
+    },
+    {
       "id": "misc-dec-19-am",
       "title": "Dec 19 9 AM run: no qualifying new stories; Anane vs. Carrillo still held for photo; nothing scheduled",
       "people": [],
