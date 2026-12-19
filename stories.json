@@ -2,6 +2,50 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-19-6pm",
+      "title": "Dec 19 6 PM run: Makhachev to RAF and Lapilus 16-second PFL title queued; Anane dropped",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-19",
+      "facts": [
+        "Skipped (not official, already posted Dec 16): Gaethje vs. Tsarukyan still only reported; Usman Nurmagomedov signing still only reported",
+        "Skipped (ONE, no new title news since Inner Circle 43)",
+        "Tonight: RAF 16 (Chimaev vs. Rashad Evans; Nickal vs. Romero) results for the 10 PM / Dec 20 9 AM runs",
+        "No new Drive files since Dec 17; Metricool queue was empty at 6 PM"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
+      "id": "lapilus-ko-mckee-final-pfl-title",
+      "title": "Taylor Lapilus stops unbeaten Mitch McKee in 16 seconds to win the PFL bantamweight title at PFL Lyon, the last PFL-branded event",
+      "people": [
+        "Taylor Lapilus",
+        "Mitch McKee"
+      ],
+      "event": "PFL Lyon (Dec 19, 2026, LDLC Arena, Lyon)",
+      "first_reported": "2026-12-19",
+      "facts": [
+        "Lapilus def. McKee, TKO R1 0:16 (short straight left, then punches; ref John McCarthy) for the vacant PFL bantamweight title (Sherdog)",
+        "Lapilus 26-4, seven straight wins; McKee 11-1, first loss; McKee protested the stoppage as premature (Sherdog)",
+        "Last PFL event before the MVP MMA rebrand; Lapilus is the final PFL champion and inaugural MVP MMA bantamweight champion (MMA Fighting via Yahoo)",
+        "Also on the card: Bafode Gassama 8-second KO of Coby Bradford (called quickest KO in PFL history); Bryan Battle, Fabian Edwards, Abdoul Abdouraguimov first-round subs"
+      ],
+      "sources": [
+        "https://www.sherdog.com/news/news/Taylor-Lapilus-destroys-Mitchell-McKee-in-16-seconds-to-capture-PFL-bantamweight-title-204068",
+        "https://sports.yahoo.com/mma/articles/pfl-lyon-results-taylor-lapilus-214905550.html",
+        "https://cagesidepress.com/2026/12/19/pfl-lyon-battle-tested-victorious-lapilus-blitzes-mckee/"
+      ],
+      "posts": [
+        {
+          "post": "2026-12-19-1816-lapilus-16-seconds",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
+    },
+    {
       "id": "misc-dec-19-pm",
       "title": "Dec 19 1 PM run: Makhachev signs with RAF held for evening; Anane vs. Carrillo still held for photo; nothing scheduled",
       "people": [],
@@ -40,15 +84,22 @@
         "No opponent or date yet; Heavy reports mutual interest with Olympic gold medalist Jordan Burroughs (Colby Covington floated as another logical opponent)",
         "UFC context: Makhachev reportedly passed on a January title defense (Dana White: he doesn't want to compete until after Ramadan), and the UFC booked Carlos Prates vs. Michael Morales for the interim welterweight title at UFC 336 (Jan 30); Makhachev expected to face the winner (The Independent, Heavy)",
         "Missed by the Dec 18 6 PM/10 PM and Dec 19 9 AM runs; found Dec 19 1 PM. Qualifies as major news (a champion's major signing). RAF 16 (Chimaev vs. Evans) is tonight, Dec 19",
-        "Dec 19 1 PM run: HELD FOR EVENING (reach-recovery rules). Plan for 6 PM run: regular v2 REEL, left Islam Makhachev (Drive photo, e.g. drive-islam-makhachev or drive-double-champ-1; serious/intense, not the funny one), right Jordan Burroughs (no cutout yet; workflow fetches Wikimedia, check face) or Colby Covington (has cutouts) as fallback; tag 'RAF · UFC CHAMP'; kicker 'CHAMP GOES WRESTLING'; headline e.g. 'RAF BOUND'; question 'BURROUGHS OR COLBY?'; hashtags MMA, UFC, RAF, IslamMakhachev, JordanBurroughs; sources Heavy, The Independent. Drop if RAF 16 produces a bigger Makhachev update (then post that instead)"
+        "Dec 19 1 PM run: HELD FOR EVENING (reach-recovery rules). Plan for 6 PM run: regular v2 REEL, left Islam Makhachev (Drive photo, e.g. drive-islam-makhachev or drive-double-champ-1; serious/intense, not the funny one), right Jordan Burroughs (no cutout yet; workflow fetches Wikimedia, check face) or Colby Covington (has cutouts) as fallback; tag 'RAF · UFC CHAMP'; kicker 'CHAMP GOES WRESTLING'; headline e.g. 'RAF BOUND'; question 'BURROUGHS OR COLBY?'; hashtags MMA, UFC, RAF, IslamMakhachev, JordanBurroughs; sources Heavy, The Independent. Drop if RAF 16 produces a bigger Makhachev update (then post that instead)",
+        "Dec 19 6 PM run: no bigger Makhachev update found; posted as v2 REEL (left drive-double-champ-1, right Jordan Burroughs / Colby Covington fallback)"
       ],
       "sources": [
         "https://heavy.com/sports/ufc/ufc-champion-islam-makhachev-signs-raf/",
         "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-signs-101214165.html",
         "https://bloodyelbow.com/2026/12/18/islam-makhachev-becomes-latest-ufc-champion-to-sign-with-raf-wrestling/"
       ],
-      "held_for_evening": true,
-      "posts": []
+      "posts": [
+        {
+          "post": "2026-12-19-1815-makhachev-raf-bound",
+          "kind": "new",
+          "format": "reel",
+          "style": "v2"
+        }
+      ]
     },
     {
       "id": "misc-dec-19-am",
@@ -181,7 +232,8 @@
         "Carrillo went in as champion and promised a different result (MMA Sucka, onefc.com previews)",
         "Dec 18 9 AM run: HELD FOR Dec 18 EVENING as a title change (major news). Reach-recovery rules: ONE goes as a regular REEL only if it stands up as star + stakes; Trial Reels are off. 6 PM run decides; rank below any UFC star story. Plan: v2 Reel, left Nabil Anane, right Nico Carrillo, headline '2-0' or 'NEW CHAMP'; hashtags MMA, ONEChampionship, InnerCircle43, NabilAnane, MuayThai. Neither has cutouts or a Drive photo: workflow must fetch Wikimedia (both have Wikipedia pages); check faces, hold for photo if missing",
         "Confirmed by ONE (onefc.com main event result): unanimous decision after five rounds, swept the scorecards; Anane dropped Carrillo with a right hand in round 3 (a round-4 Carrillo knockdown was ruled a slip); Anane 43-7, 10th ONE win",
-        "Dec 18 6 PM run: rendered but NOT scheduled. No-silhouette check failed: Nico Carrillo has no photo (no openly licensed image, nothing in Drive), and the only Nabil Anane photo is a corner shot where his coach covers his face. HELD FOR PHOTO: needs Drive photos of Carrillo and Anane; drop if none by Dec 19 evening"
+        "Dec 18 6 PM run: rendered but NOT scheduled. No-silhouette check failed: Nico Carrillo has no photo (no openly licensed image, nothing in Drive), and the only Nabil Anane photo is a corner shot where his coach covers his face. HELD FOR PHOTO: needs Drive photos of Carrillo and Anane; drop if none by Dec 19 evening",
+        "Dec 19 6 PM run: DROPPED as stale; no Drive photo of Anane or Carrillo ever arrived. Never scheduled"
       ],
       "sources": [
         "https://wire.report/article/anane-beats-carrillo-by-unanimous-decision-to-win-one-feathe-2026-12-18",
@@ -196,8 +248,7 @@
           "format": "reel",
           "style": "v2"
         }
-      ],
-      "held_for_photo": true
+      ]
     },
     {
       "id": "misc-dec-17-10pm",

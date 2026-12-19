@@ -1,0 +1,30 @@
+{
+  "story_id": "makhachev-signs-with-raf",
+  "headline": "RAF Bound",
+  "visual": [
+    {"type": "fighter", "name": "Islam Makhachev", "file": "drive-double-champ-1"},
+    {"type": "fighter", "name": "Jordan Burroughs"},
+    {"type": "fighter", "name": "Colby Covington"}
+  ],
+  "color": "#d2202f",
+  "caption": "UFC champ Islam Makhachev is taking his wrestling to RAF.\nBurroughs or Colby? 👇\n\nReal American Freestyle says it signed the UFC welterweight champion to a one-fight deal, with no opponent or date yet. Olympic gold medalist Jordan Burroughs is reportedly interested, while the UFC books an interim title fight in his absence.\n\n🔥 Hot take: Nobody at RAF takes Makhachev down. Nobody.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMA", "UFC", "RAF", "IslamMakhachev", "JordanBurroughs"],
+  "sources": ["Heavy", "The Independent", "Bloody Elbow"],
+  "question": "Burroughs or Colby?",
+  "hot_take": "Nobody at RAF takes Makhachev *down*. Nobody.",
+  "v2": {
+    "tag": "RAF · UFC CHAMP",
+    "kicker": "CHAMP GOES WRESTLING",
+    "hook": "Makhachev to RAF",
+    "left": [{"name": "Islam Makhachev", "file": "drive-double-champ-1"}],
+    "right": [{"name": "Jordan Burroughs"}, {"name": "Colby Covington"}],
+    "story": "RAF signed UFC welterweight champ Islam Makhachev to a one-fight wrestling deal. Opponent and date TBA.",
+    "chips": ["ONE-FIGHT DEAL", "OPPONENT TBA"],
+    "options": ["BURROUGHS", "COLBY"],
+    "question": "Burroughs or Colby?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2"
+}
