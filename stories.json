@@ -3,7 +3,7 @@
   "stories": [
     {
       "id": "misc-dec-19-6pm",
-      "title": "Dec 19 6 PM run: Makhachev to RAF and Lapilus 16-second PFL title queued; Anane dropped",
+      "title": "Dec 19 6 PM run: Makhachev RAF Bound scheduled 7 PM; Lapilus held for photo; Anane dropped",
       "people": [],
       "event": null,
       "first_reported": "2026-12-19",
@@ -11,7 +11,8 @@
         "Skipped (not official, already posted Dec 16): Gaethje vs. Tsarukyan still only reported; Usman Nurmagomedov signing still only reported",
         "Skipped (ONE, no new title news since Inner Circle 43)",
         "Tonight: RAF 16 (Chimaev vs. Rashad Evans; Nickal vs. Romero) results for the 10 PM / Dec 20 9 AM runs",
-        "No new Drive files since Dec 17; Metricool queue was empty at 6 PM"
+        "No new Drive files since Dec 17; Metricool queue was empty at 6 PM",
+        "Reels views (IGRE23) unchanged: Dec 17 169; Dec 16 156, 176; Dec 15 178; Dec 14 evening 394-618. Dec 19 count 1 of 4"
       ],
       "sources": [],
       "posts": []
@@ -29,7 +30,8 @@
         "Lapilus def. McKee, TKO R1 0:16 (short straight left, then punches; ref John McCarthy) for the vacant PFL bantamweight title (Sherdog)",
         "Lapilus 26-4, seven straight wins; McKee 11-1, first loss; McKee protested the stoppage as premature (Sherdog)",
         "Last PFL event before the MVP MMA rebrand; Lapilus is the final PFL champion and inaugural MVP MMA bantamweight champion (MMA Fighting via Yahoo)",
-        "Also on the card: Bafode Gassama 8-second KO of Coby Bradford (called quickest KO in PFL history); Bryan Battle, Fabian Edwards, Abdoul Abdouraguimov first-round subs"
+        "Also on the card: Bafode Gassama 8-second KO of Coby Bradford (called quickest KO in PFL history); Bryan Battle, Fabian Edwards, Abdoul Abdouraguimov first-round subs",
+        "Dec 19 6 PM run: rendered but NOT scheduled; no photo of Taylor Lapilus or Mitch McKee (both silhouettes). HELD FOR PHOTO: needs Drive photos; drop if none by Dec 21"
       ],
       "sources": [
         "https://www.sherdog.com/news/news/Taylor-Lapilus-destroys-Mitchell-McKee-in-16-seconds-to-capture-PFL-bantamweight-title-204068",
@@ -43,7 +45,8 @@
           "format": "reel",
           "style": "v2"
         }
-      ]
+      ],
+      "held_for_photo": true
     },
     {
       "id": "misc-dec-19-pm",
@@ -97,7 +100,10 @@
           "post": "2026-12-19-1815-makhachev-raf-bound",
           "kind": "new",
           "format": "reel",
-          "style": "v2"
+          "style": "v2",
+          "scheduled_for": "2026-12-19T19:00:00-05:00",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-6811086796006536207",
+          "image": "drive-double-champ-1 + Colby Covington (Burroughs had no photo)"
         }
       ]
     },
