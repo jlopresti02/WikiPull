@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-18-10pm",
+      "title": "Dec 18 10 PM run: no qualifying new stories; Anane vs. Carrillo still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-18",
+      "facts": [
+        "Skipped (talk, no booking): Tsarukyan says his title fight 'just has to be confirmed' (MMA Mania, Dec 17; UFC hasn't announced it); Dana White says the door is open for Jon Jones despite arthritis admission (Bloody Elbow, Dec 18; Jones retirement angle already covered); Dana teases Pimblett's 2027 (Yahoo)",
+        "Skipped (unranked, not official): Lucas Armand vs. Adama Diop heavyweight bout for UFC Vegas 126, per MMA Junkie sources (Dec 18)",
+        "Skipped (adjacent, Trial Reels off): Misfits DeMoor vs. Arlovski; Overeem vs. Zimmerman",
+        "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338); Usman Nurmagomedov to the UFC. POST either when official",
+        "Anane vs. Carrillo still HELD FOR PHOTO: no new Drive files (folder unchanged since Oct 15); drop if no photo by the Dec 19 evening run",
+        "PFL Lyon is Dec 19; no breaking-news exception; Metricool queue empty; Dec 18 count 0 of 4",
+        "Reels views (IGRE23): unchanged (Gaethje vs. Tsarukyan 168; Dec 15: 154, 176; Dec 14: 178; Dec 13 evening: 394, 618, 567, 610). No new posts to judge"
+      ],
+      "sources": [
+        "https://www.mmamania.com/latest-news/492887/finally-arman-tsarukyan-teases-ufc-title-fight-announcement-they-just-gotta-confirm-it",
+        "https://bloodyelbow.com/2026/12/18/dana-white-says-the-door-is-always-open-for-jon-jones-to-return-to-ufc-despite-arthritis-admission/",
+        "https://sports.yahoo.com/mma/articles/ufc-books-heavyweight-clash-las-235514187.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-18-6pm",
       "title": "Dec 18 6 PM run: Anane vs. Carrillo held for photo; Borralho dropped; nothing scheduled",
       "people": [],
