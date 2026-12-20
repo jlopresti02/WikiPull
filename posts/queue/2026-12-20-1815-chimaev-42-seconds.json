@@ -1,0 +1,30 @@
+{
+  "story_id": "chimaev-tech-falls-evans-raf-16",
+  "headline": "42 Seconds",
+  "visual": [
+    {"type": "fighter", "name": "Khamzat Chimaev", "file": "drive-khamzat-chimaev"},
+    {"type": "fighter", "name": "Georges St-Pierre"},
+    {"type": "fighter", "name": "Rashad Evans"}
+  ],
+  "color": "#d2202f",
+  "caption": "Khamzat Chimaev needed about 42 seconds to tech-fall Rashad Evans, then called out GSP.\nGSP or no way? 👇\n\nChimaev beat the UFC Hall of Famer 10-0 at RAF 16 in Uniondale, New York, keeping his RAF light heavyweight title without giving up a point. He spotted Georges St-Pierre in the crowd and told the 'old man' to come back.\n\n🔥 Hot take: Nobody in RAF can score a single point on Chimaev.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMA", "RAF", "RAF16", "KhamzatChimaev", "GeorgesStPierre"],
+  "sources": ["Yahoo Sports", "BJJEE", "Boxing News"],
+  "question": "GSP or no way?",
+  "hot_take": "Nobody in RAF can score a single point on *Chimaev*.",
+  "v2": {
+    "tag": "RAF 16 · LIGHT HEAVYWEIGHT",
+    "kicker": "GSP CALLED OUT",
+    "hook": "Chimaev vs GSP?",
+    "left": [{"name": "Khamzat Chimaev", "file": "drive-khamzat-chimaev"}],
+    "right": [{"name": "Georges St-Pierre"}, {"name": "Rashad Evans"}],
+    "story": "Chimaev tech-falled Rashad Evans 10-0 in about 42 seconds, then told GSP to come back.",
+    "chips": ["10-0 TECH FALL", "~42 SECONDS", "RAF TITLE KEPT"],
+    "options": ["GSP", "NO WAY"],
+    "question": "GSP or no way?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2"
+}

@@ -1,0 +1,59 @@
+{
+  "story_id": "omalley-comeback-moraes-raf-16",
+  "headline": "Comeback",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Sean O'Malley"
+    },
+    {
+      "type": "fighter",
+      "name": "Marlon Moraes"
+    }
+  ],
+  "color": "#f5c518",
+  "caption": "Sean O'Malley was down 7-2 to Marlon Moraes and still won his RAF debut.\nReal wrestler or lucky? 👇\n\nThe former UFC bantamweight champion rallied late and scored at the very end to beat Moraes at RAF 16 in Uniondale, New York. It was O'Malley's first pro freestyle wrestling match.\n\n🔥 Hot take: Suga's wrestling is now his most underrated weapon.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMA",
+    "UFC",
+    "RAF16",
+    "SeanOMalley",
+    "MarlonMoraes"
+  ],
+  "sources": [
+    "Bloody Elbow",
+    "Yahoo Sports"
+  ],
+  "question": "Real wrestler or lucky?",
+  "hot_take": "Suga's wrestling is now his most *underrated* weapon.",
+  "v2": {
+    "tag": "RAF 16 · WRESTLING DEBUT",
+    "kicker": "DOWN 7-2, STILL WON",
+    "hook": "O'Malley vs Moraes",
+    "left": [
+      {
+        "name": "Sean O'Malley"
+      }
+    ],
+    "right": [
+      {
+        "name": "Marlon Moraes"
+      }
+    ],
+    "story": "O'Malley trailed Moraes 7-2 and scored at the end to win his RAF debut.",
+    "chips": [
+      "RAF DEBUT",
+      "WAS DOWN 7-2",
+      "LATE WINNER"
+    ],
+    "options": [
+      "REAL",
+      "LUCKY"
+    ],
+    "question": "Real wrestler or lucky?"
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2"
+}
