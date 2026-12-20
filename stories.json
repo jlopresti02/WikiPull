@@ -2,6 +2,26 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-20-pm",
+      "title": "Dec 20 1 PM run: no new qualifying stories; Chimaev and O'Malley still held for evening; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-20",
+      "facts": [
+        "Still held for evening (6 PM run decides): Chimaev tech fall of Rashad Evans + GSP callout; O'Malley comeback over Moraes (own entries). No GSP response found yet",
+        "Skipped (not a fight-affecting injury, MRI pending): Aljamain Sterling suspects a grade 2-3 groin tear after his 11-0 tech-fall loss to Juan Archuleta at RAF 16, wants a rematch (MiddleEasy, Yahoo, Dec 20); not booked in the UFC",
+        "Skipped (adjacent, Trial Reels off): Devin Haney drops and beats Liam Paro to unify two welterweight titles (Yahoo/MMA Junkie)",
+        "Skipped (routine): MMA Junkie rankings Dec 20 flyweight shake-up",
+        "No new Drive files since Dec 17; Lapilus still HELD FOR PHOTO, drop if none by Dec 21",
+        "Metricool queue empty at 1 PM. Reels views (IGRE23): Makhachev RAF Bound 185; Dec 17 172; Dec 16 159, 179. Steady around 160-185, no further recovery. Dec 20 count 0 of 4"
+      ],
+      "sources": [
+        "https://middleeasy.com/mma-news/aljamain-sterling-groin-injury-mri-raf16-archuleta/",
+        "https://sports.yahoo.com/boxing/live/devin-haney-vs-liam-paro-live-results-round-by-round-updates-ring-walks-for-tonights-title-fight-200000881.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-20-am",
       "title": "Dec 20 9 AM run: RAF 16 results; Chimaev and O'Malley held for evening; nothing scheduled",
       "people": [],
