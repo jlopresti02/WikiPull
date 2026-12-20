@@ -1,58 +1,22 @@
-Searching Wikimedia Commons for: Jordan Burroughs
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
-Searching Wikimedia Commons for: Taylor Lapilus
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
-Searching Wikimedia Commons for: Mitch McKee
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
-Searching Wikimedia Commons for: Mitchell McKee
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
-Searching Wikimedia Commons for: Taylor Lapilus
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
-Searching Wikimedia Commons for: Mitch McKee
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
-Searching Wikimedia Commons for: Mitchell McKee
+Searching Wikimedia Commons for: Georges St-Pierre
   No file names matched; falling back to looser results.
   No file names matched; falling back to looser results.
   No openly licensed images found.
 Done: 0 image(s) saved.
 
-== 2026-12-19-1815-makhachev-raf-bound.json
-Image: {'type': 'fighter', 'name': 'Islam Makhachev', 'file': 'drive-double-champ-1'} -> fighter images/islam-makhachev/cutouts/drive-double-champ-1.png  headline: RAF Bound
-v2 left: images/islam-makhachev/cutouts/drive-double-champ-1.png
-$ fetch.py Jordan Burroughs --count 5
-v2 right: images/colby-covington/cutouts/01-colby-covington-2023.png
-Music: music/news-intro/02-a-new-dawn-intro.mp3 from 108.75s
-Rendered posts/2026-12-19-1815-makhachev-raf-bound/post.png (fighter)
-Rendered posts/2026-12-19-1815-makhachev-raf-bound/reel.mp4 (format v2)
+== 2026-12-20-1815-chimaev-42-seconds.json
+Image: {'type': 'fighter', 'name': 'Khamzat Chimaev', 'file': 'drive-khamzat-chimaev'} -> fighter images/khamzat-chimaev/cutouts/drive-khamzat-chimaev.png  headline: 42 Seconds
+v2 left: images/khamzat-chimaev/cutouts/drive-khamzat-chimaev.png
+$ fetch.py Georges St-Pierre --count 5
+v2 right: images/rashad-evans/cutouts/01-rashad-evans-joins-fleet-week-miami-2024-2-cropped.png
+Music: music/action-sport/01-crystals.mp3 from 164.0s
+Rendered posts/2026-12-20-1815-chimaev-42-seconds/post.png (fighter)
+Rendered posts/2026-12-20-1815-chimaev-42-seconds/reel.mp4 (format v2)
 
-== 2026-12-19-1816-lapilus-16-seconds.json
-$ fetch.py Taylor Lapilus --count 5
-$ fetch.py Mitch McKee --count 5
-$ fetch.py Mitchell McKee --count 5
-Image: {'type': 'text'} -> none   headline: 16 Seconds
-$ fetch.py Taylor Lapilus --count 5
-v2 left: silhouette
-$ fetch.py Mitch McKee --count 5
-$ fetch.py Mitchell McKee --count 5
-v2 right: silhouette
-Music: music/news-intro/03-channeling-power-into-a-new-dimension-intro.mp3 from 168.5s
-Rendered posts/2026-12-19-1816-lapilus-16-seconds/post.png (none)
-Rendered posts/2026-12-19-1816-lapilus-16-seconds/reel.mp4 (format v2)
+== 2026-12-20-1816-omalley-comeback.json
+Image: {'type': 'fighter', 'name': "Sean O'Malley"} -> fighter images/sean-o-malley/cutouts/01-sean-o-malley-in-2024.png  headline: Comeback
+v2 left: images/sean-o-malley/cutouts/01-sean-o-malley-in-2024.png
+v2 right: images/marlon-moraes/cutouts/01-marlon-moraes.png
+Music: music/action-sport/02-jet-peks-vs-nick-tremo-feat-son-of-the-sun-beat-to.mp3 from 156.25s
+Rendered posts/2026-12-20-1816-omalley-comeback/post.png (fighter)
+Rendered posts/2026-12-20-1816-omalley-comeback/reel.mp4 (format v2)

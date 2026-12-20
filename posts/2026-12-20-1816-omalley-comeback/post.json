@@ -50,10 +50,28 @@
       "REAL",
       "LUCKY"
     ],
-    "question": "Real wrestler or lucky?"
+    "question": "Real wrestler or lucky?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/sean-o-malley/cutouts/01-sean-o-malley-in-2024.png",
+      "credit": "Musicmakestheworldgoround / CC0"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/marlon-moraes/cutouts/01-marlon-moraes.png",
+      "credit": "Sambo1096 / CC BY-SA 4.0"
+    }
   },
   "music_pool": "espn",
   "follow_card": true,
   "reel": true,
-  "format": "v2"
+  "format": "v2",
+  "subject": {
+    "kind": "fighter",
+    "image": "images/sean-o-malley/cutouts/01-sean-o-malley-in-2024.png",
+    "credit": "Musicmakestheworldgoround / CC0"
+  },
+  "music": "music/action-sport/02-jet-peks-vs-nick-tremo-feat-son-of-the-sun-beat-to.mp3",
+  "music_credit": "\"Jet Peks vs Nick Tremo feat Son of the Sun - Beat To Me!\" by Jet Peks / CC BY-SA 3.0",
+  "music_start": 156.25
 }
