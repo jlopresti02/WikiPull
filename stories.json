@@ -2,6 +2,68 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-20-am",
+      "title": "Dec 20 9 AM run: RAF 16 results; Chimaev and O'Malley held for evening; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-20",
+      "facts": [
+        "No UFC event Dec 19 (next: UFC Dallas Jan 16), so no results carousel",
+        "Held for evening (reach mode, 9 AM run holds): Chimaev 42-second tech fall of Rashad Evans + GSP callout; O'Malley comeback win over Moraes in RAF debut (own entries)",
+        "Skipped: Nickal def. Romero 9-1 at RAF 16 (lesser hook; Nickal vs. Pyfer already posted); Merab def. Kenzo Biyong (no method reported); Sterling lost vs. Archuleta (per Bloody Elbow only, no details)",
+        "No new UFC/PFL/ONE bookings, injuries or major news found overnight; ONE: nothing new since ONE Fight Night 50",
+        "Lapilus still HELD FOR PHOTO: no new Drive files since Dec 17; drop if none by Dec 21",
+        "Metricool queue empty at 9 AM. Reels views (IGRE23): Makhachev RAF Bound 185; Dec 17 172; Dec 16 159, 179 (steady ~160-185, not recovering further)"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
+      "id": "chimaev-tech-falls-evans-raf-16",
+      "title": "UPDATE/RESULT: Khamzat Chimaev tech-falls Rashad Evans 10-0 in about 42 seconds at RAF 16, calls out Georges St-Pierre",
+      "people": [
+        "Khamzat Chimaev",
+        "Rashad Evans",
+        "Georges St-Pierre"
+      ],
+      "event": "RAF 16 (Dec 19, 2026, Nassau Coliseum, Uniondale NY)",
+      "first_reported": "2026-12-20",
+      "facts": [
+        "Result update to chimaev-vs-rashad-evans-raf-16: Chimaev def. Evans by technical fall 10-0 inside the first minute (about 42 s): takedown, back take, gut-wrench rolls (Yahoo Sports, BJJEE)",
+        "Chimaev stays unbeaten in RAF and still hasn't given up a point (Yahoo Sports); match was for his RAF light heavyweight crossover title",
+        "Chimaev spotted GSP in attendance and told the 'old man' to come back (Yahoo Sports, BJJEE, Boxing News); no GSP response found yet",
+        "Held for evening; v2 idea: left Chimaev (drive-khamzat-chimaev-champ), right Georges St-Pierre (no cutouts yet; workflow fetches) or Rashad Evans as fallback"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/khamzat-chimaev-rag-dolls-rashad-043946537.html",
+        "https://bjjee.com/bjj-news/khamzat-chimaev-beats-rashad-evans-in-under-a-minute-at-raf-16-calls-out-georges-st-pierre",
+        "https://boxingnews.com/news/chimaev-calls-out-gsp-raf-16"
+      ],
+      "posts": [],
+      "held_for_evening": true
+    },
+    {
+      "id": "omalley-comeback-moraes-raf-16",
+      "title": "Sean O'Malley rallies from 7-2 down to beat Marlon Moraes at the end in his RAF debut",
+      "people": [
+        "Sean O'Malley",
+        "Marlon Moraes"
+      ],
+      "event": "RAF 16 (Dec 19, 2026)",
+      "first_reported": "2026-12-20",
+      "facts": [
+        "O'Malley trailed Moraes 7-2 and came back to win with a last-second score in his RAF wrestling debut (Bloody Elbow, Yahoo Sports)",
+        "Related headline: O'Malley called out Dominick Cruz and TJ Dillashaw after the win (Boxing News related link; confirm before using)",
+        "Held for evening; both have cutouts"
+      ],
+      "sources": [
+        "https://bloodyelbow.com/2026/12/19/sean-omalley-wins-raf-wrestling-debut-with-stunning-comeback-from-7-2-down-against-marlon-moraes/",
+        "https://sports.yahoo.com/wrestling/live/raf-16-live-results-round-by-round-updates-for-tonights-khamzat-chimaev-vs-rashad-evans-card-223000177.html"
+      ],
+      "posts": [],
+      "held_for_evening": true
+    },
+    {
       "id": "misc-dec-19-10pm",
       "title": "Dec 19 10 PM run: nothing new qualified; nothing scheduled",
       "people": [],
