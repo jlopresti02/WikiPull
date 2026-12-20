@@ -2,6 +2,22 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-19-10pm",
+      "title": "Dec 19 10 PM run: nothing new qualified; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-19",
+      "facts": [
+        "Makhachev RAF Bound published 7 PM as scheduled; Dec 19 count 1 of 4; Metricool queue otherwise empty",
+        "RAF 16 (Chimaev vs. Rashad Evans, Nickal vs. Romero, O'Malley vs. Moraes) results not yet available from any reputable outlet by ~10:15 PM ET (live pages still previews); Dec 20 9 AM run to check results",
+        "No new UFC/PFL/ONE bookings, injuries or major news since 6 PM; Chimaev backup refusal, Jon Jones, Kazakhstan already skipped earlier as talk/location",
+        "Lapilus still HELD FOR PHOTO: no new Drive files since Dec 17; drop if none by Dec 21",
+        "Reels views (IGRE23) unchanged: Dec 17 169; Dec 16 156, 176; Makhachev not yet reported"
+      ],
+      "sources": [],
+      "posts": []
+    },
+    {
       "id": "misc-dec-19-6pm",
       "title": "Dec 19 6 PM run: Makhachev RAF Bound scheduled 7 PM; Lapilus held for photo; Anane dropped",
       "people": [],
