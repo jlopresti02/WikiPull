@@ -2,6 +2,33 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-20-10pm",
+      "title": "Dec 20 10 PM run: no qualifying new stories; Lapilus still held for photo; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-20",
+      "facts": [
+        "Chimaev '42 Seconds' (7 PM) and O'Malley 'Comeback' (7:30 PM) both published; Dec 20 count 2 of 4; Metricool queue empty",
+        "Skipped (talk, no booking): Georges St-Pierre says he attended RAF 16 out of curiosity, is retired at 45 and isn't aiming to compete, but 'never say never'; no direct answer to Chimaev's callout reported (MMA News, Dec 20)",
+        "Skipped (unverified allegation against a named person, no booking): Muhammad Mokaev claims Amir Albazi pulled a gun on him; Albazi 'no comment' (Cageside Press headline, Dec 20)",
+        "Skipped (routine booking): Michal Oleksiejczuk vs. Vicente Luque for UFC Cleveland, Feb 13 (Cageside Press headline, Dec 20; article not opened)",
+        "Skipped (repeat, already skipped Dec 17): Jessica Andrade vs. Tina Black and Gandra vs. Ferreira at UFC 337",
+        "Skipped (adjacent, Trial Reels off): Jarrell Miller KOs Tony Yoka in Ghana, calls out Anthony Joshua (Yahoo)",
+        "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338); Usman Nurmagomedov to the UFC. ONE: nothing new since Dec 18",
+        "Lapilus still HELD FOR PHOTO: no new Drive files since Dec 10; drop if none by Dec 21",
+        "Sherdog news list and Bloody Elbow pages could not be opened this run",
+        "Reels views (IGRE23): Makhachev RAF Bound 185; Dec 16 evening 172; Dec 15 evening 159, 179; flat ~160-185. Tonight's two not reported yet"
+      ],
+      "sources": [
+        "https://www.mmanews.com/article/georges-st-pierre-says-nothing-impossible-after-attending-2",
+        "https://cagesidepress.com/2026/12/20/muhammad-mokaev-amir-albazi-pulled-gun/",
+        "https://cagesidepress.com/2026/12/20/michal-oleksiejczuk-joins-brother-ufc-cleveland-vicente-luque/",
+        "https://sports.yahoo.com/mma/articles/ufc-337-strickland-vs-imavov-230000081.html",
+        "https://sports.yahoo.com/boxing/live/jarrell-miller-vs-tony-yoka-live-results-round-by-round-updates-ring-walks-for-todays-ghana-fights-161500357.html"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-20-6pm",
       "title": "Dec 20 6 PM run: Chimaev '42 Seconds' and O'Malley 'Comeback' posted from evening hold",
       "people": [],
