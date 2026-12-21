@@ -2,6 +2,32 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-21-am",
+      "title": "Dec 21 9 AM run: no qualifying new stories; Lapilus hold dropped; nothing scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-21",
+      "facts": [
+        "Skipped (not signed, claims conflict): RAF CEO Chad Bronstein says Georges St-Pierre is 'definitely coming' to RAF after he gets his pilot licence (Yahoo, Dec 20 13:33 UTC; wire.report citing MMA Fighting), but no contract, date or opponent, and GSP says he is retired, 45, and did not attend RAF 16 to sign (Yahoo Morning Report, Dec 21). WATCH: POST if RAF or GSP announces a signing or opponent; GSP needs a Drive photo first",
+        "Skipped (talk): GSP wants McGregor vs. Gaethje before both retire (Yahoo/ClutchPoints, Dec 21); Tsarukyan calls Pimblett a bigger fight than Gaethje; Chimaev asks the UFC to allow roster matchups in RAF; Vallejos says Jean Silva avoids a Lopes rematch; Costa accepts Fighting Nerds coach's apology",
+        "Skipped (repeat, MRI still pending): Aljamain Sterling suspected grade 2-3 groin tear at RAF 16, MRI this week (Sherdog, Dec 21). WATCH: MRI result",
+        "Skipped (location follow-up): Rizin boss Sakakibara 'we won't lose' on UFC's return to Japan (Sherdog, Dec 21)",
+        "Skipped (adjacent, Trial Reels off): Mayweather announces January Bangkok fight and CJI 3 first names (MMA Mania headlines, not opened, dates unchecked)",
+        "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338); Usman Nurmagomedov to the UFC. ONE: nothing new since Dec 18; PFL/MVP: nothing new",
+        "No new Drive images or Sketch Videos; Metricool queue empty; no held stories left; Dec 21 count 0 of 4; no breaking-news exception",
+        "Cageside Press, MMA Sucka, onefc.com and MMA Mania pages could not be opened; Yahoo MMA front page was an old stored copy; sweep relied on searches, Yardbarker, Sherdog, LowKick and Agent MMA",
+        "Reels views (IGRE23): Dec 20: O'Malley 168, Chimaev 169; Dec 19 Makhachev 194; Dec 16 173; Dec 15 161, 179; Dec 14 189; Dec 13 evening 394-618. Flat ~160-195, not recovering"
+      ],
+      "sources": [
+        "https://sports.yahoo.com/mma/articles/georges-st-pierre-definitely-coming-133344406.html",
+        "https://sports.yahoo.com/mma/articles/morning-report-georges-st-pierre-130000053.html",
+        "https://sports.yahoo.com/mma/articles/ufc-legend-wants-conor-mcgregor-134123134.html",
+        "https://www.sherdog.com/news/news/Aljamain-Sterling-says-MRI-will-clarify-extent-of-suspected-groin-tear-at-RAF-16-204079",
+        "https://www.yardbarker.com/mma"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-20-10pm",
       "title": "Dec 20 10 PM run: no qualifying new stories; Lapilus still held for photo; nothing scheduled",
       "people": [],
@@ -195,7 +221,8 @@
         "Lapilus 26-4, seven straight wins; McKee 11-1, first loss; McKee protested the stoppage as premature (Sherdog)",
         "Last PFL event before the MVP MMA rebrand; Lapilus is the final PFL champion and inaugural MVP MMA bantamweight champion (MMA Fighting via Yahoo)",
         "Also on the card: Bafode Gassama 8-second KO of Coby Bradford (called quickest KO in PFL history); Bryan Battle, Fabian Edwards, Abdoul Abdouraguimov first-round subs",
-        "Dec 19 6 PM run: rendered but NOT scheduled; no photo of Taylor Lapilus or Mitch McKee (both silhouettes). HELD FOR PHOTO: needs Drive photos; drop if none by Dec 21"
+        "Dec 19 6 PM run: rendered but NOT scheduled; no photo of Taylor Lapilus or Mitch McKee (both silhouettes). HELD FOR PHOTO: needs Drive photos; drop if none by Dec 21",
+        "Dec 21 9 AM run: DROPPED, no Lapilus or McKee photo in Drive and the story is about 2 days old; never scheduled"
       ],
       "sources": [
         "https://www.sherdog.com/news/news/Taylor-Lapilus-destroys-Mitchell-McKee-in-16-seconds-to-capture-PFL-bantamweight-title-204068",
@@ -209,8 +236,7 @@
           "format": "reel",
           "style": "v2"
         }
-      ],
-      "held_for_photo": true
+      ]
     },
     {
       "id": "misc-dec-19-pm",
