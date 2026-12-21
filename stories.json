@@ -2,6 +2,29 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-21-pm",
+      "title": "Dec 21 1 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-21",
+      "facts": [
+        "Skipped (repeat, routine): Jessica Andrade vs. Tina Black now officially confirmed for UFC 337 (Cageside Press headline, Dec 21; skipped as routine Dec 17 and Dec 20)",
+        "Skipped (talk/light, Bloody Elbow headlines Dec 21, not opened): Pimblett wants a UFC rule change before a possible Topuria fight; Pimblett grapples Hafthor Bjornsson; Jose Aldo grappling match at 40; a 1-7 fighter calls out Jake Paul for his MMA debut",
+        "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338, reportedly March 13, Anaheim); Usman Nurmagomedov to the UFC; GSP to RAF (no signing or opponent); Sterling MRI result pending",
+        "ONE, PFL/MVP: nothing new found. Adjacent sports: nothing notable found (Trial Reels off)",
+        "No new Drive images or Sketch Videos; Metricool queue empty; no held stories; Dec 21 count 0 of 4; no breaking-news exception",
+        "Agent MMA and BJPenn news lists could not be opened; Yardbarker, Sherdog, Bloody Elbow home pages were older stored copies, so this sweep leaned on searches and Cageside Press",
+        "Reels views (IGRE23): Dec 20 168, 169; Dec 19 194; Dec 16 173; Dec 15 161, 179; Dec 14 189; Dec 13 evening 394-618. Unchanged since 9 AM, not recovering"
+      ],
+      "sources": [
+        "https://cagesidepress.com/2026/12/21/jessica-andrade-tina-black-officially-confirmed-ufc-337/",
+        "https://bloodyelbow.com/2026/12/21/paddy-pimblett-calls-for-ufc-rule-change-before-potential-ilia-topuria-fight/",
+        "https://bloodyelbow.com/2026/12/21/jake-paul-gets-new-opponent-option-for-mma-debut-as-1-7-fighter-calls-him-out/",
+        "https://bloodyelbow.com/2026/12/21/jose-aldo-holds-his-own-against-active-ufc-fighter-in-grappling-match-at-40-years-old/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-21-am",
       "title": "Dec 21 9 AM run: no qualifying new stories; Lapilus hold dropped; nothing scheduled",
       "people": [],
