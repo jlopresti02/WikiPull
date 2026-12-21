@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-21-6pm",
+      "title": "Dec 21 6 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-21",
+      "facts": [
+        "Quiet Monday: the only new item found since 1 PM was Sherdog's Dec 21 rankings (Lapilus enters bantamweight top 10); skipped as rankings/routine, Lapilus hold already dropped",
+        "Skipped (repeat): Jessica Andrade vs. Tina Black official for UFC 337 (Cageside Press, Dec 21 17:27 UTC); UFC London 2027 at The O2 (no fights); Overeem vs. Zimmerman (adjacent, Trial Reels off)",
+        "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338; Agent MMA Dec 14 says not formally announced); Usman Nurmagomedov to the UFC; GSP to RAF; Sterling MRI result (nothing found)",
+        "ONE, PFL/MVP: nothing new found. Adjacent sports: nothing new found (Trial Reels off)",
+        "No new Drive images or Sketch Videos since Dec 10; Metricool queue empty; no held stories; Dec 21 count 0 of 4; no breaking-news exception",
+        "ESPN, Bloody Elbow and Tapology pages were stored copies (Tapology from January); sweep relied on searches, Cageside Press feed and Sherdog",
+        "Reels views (IGRE23): Dec 20 168, 169; Dec 19 194; Dec 16 173; Dec 15 161, 179; Dec 14 189; Dec 13 evening 394-618. Unchanged, flat ~160-195, not recovering"
+      ],
+      "sources": [
+        "https://cagesidepress.com/feed/",
+        "https://www.sherdog.com/",
+        "https://agentmma.com/news/94108-gaethje-vs-tsarukyan-reportedly-close-at-ufc-338-as-dana-white-confirms-gaethje"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-21-pm",
       "title": "Dec 21 1 PM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
