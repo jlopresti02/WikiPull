@@ -25,7 +25,10 @@
      "post": "2026-12-22-1815-merab-vs-song",
      "kind": "new",
      "format": "reel",
-     "style": "v2"
+     "style": "v2",
+     "scheduled_for": "2026-12-22T19:00:00-05:00",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=1724364326416435277",
+     "image": "left drive-merab-dvalishvili, right 01-song-yadong-clean (Wikimedia cutout, stray background head removed by hand)"
     }
    ]
   },
@@ -40,7 +43,9 @@
     "Skipped (ONE, Trial Reels off): Gilbert Nakatani vs. Karen Ghazaryan set for ONE Fight Night 51, Jan 29 (Cageside, Dec 22)",
     "Skipped (already logged/talk): Jessica Andrade vs. Tina Black official for UFC 337 (Cageside, Dec 21); Mokaev gun allegation vs. Albazi (Dec 20); Raul Rosas Jr. on O'Malley vs. Yan; Vallejos on Jean Silva; Sakakibara on UFC Japan; Paulo Costa ends Fighting Nerds dispute; Sherdog awards/rankings",
     "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338); Sterling MRI result; Usman Nurmagomedov to the UFC; GSP to RAF",
-    "No new Drive images; Metricool queue empty; no held stories; Dec 22 count 1 of 4; no breaking-news exception"
+    "No new Drive images; Metricool queue empty; no held stories; Dec 22 count 1 of 4; no breaking-news exception",
+    "Scheduled: 'Next Up?' (Merab vs. Song) regular v2 Reel, 7:00 PM. First render had a stray background head in Song's Wikimedia cutout; cleaned (01-song-yadong-clean) and re-rendered",
+    "Reels views (IGRE23): Dec 20 172, 175; Dec 19 194. Flat, not recovering (no new posts since Dec 20)"
    ],
    "sources": [
     "https://cagesidepress.com/feed/",
