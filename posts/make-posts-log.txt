@@ -1,22 +1,19 @@
-Searching Wikimedia Commons for: Georges St-Pierre
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
+Searching Wikimedia Commons for: Song Yadong
+  saved images/song-yadong/01-song-yadong.jpg  [CC BY 4.0]
+  saved images/song-yadong/02-song-yadong-at-ufc-macau.jpg  [CC BY 4.0]
+Done: 2 image(s) saved.
+[0;93m2026-12-22 23:11:47.956723857 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Using background-removal model: birefnet-portrait
+  cutout images/song-yadong/cutouts/01-song-yadong.png
+  cutout images/song-yadong/cutouts/02-song-yadong-at-ufc-macau.png
+Done: 2 new cutout(s).
 
-== 2026-12-20-1815-chimaev-42-seconds.json
-Image: {'type': 'fighter', 'name': 'Khamzat Chimaev', 'file': 'drive-khamzat-chimaev'} -> fighter images/khamzat-chimaev/cutouts/drive-khamzat-chimaev.png  headline: 42 Seconds
-v2 left: images/khamzat-chimaev/cutouts/drive-khamzat-chimaev.png
-$ fetch.py Georges St-Pierre --count 5
-v2 right: images/rashad-evans/cutouts/01-rashad-evans-joins-fleet-week-miami-2024-2-cropped.png
-Music: music/action-sport/01-crystals.mp3 from 164.0s
-Rendered posts/2026-12-20-1815-chimaev-42-seconds/post.png (fighter)
-Rendered posts/2026-12-20-1815-chimaev-42-seconds/reel.mp4 (format v2)
-
-== 2026-12-20-1816-omalley-comeback.json
-Image: {'type': 'fighter', 'name': "Sean O'Malley"} -> fighter images/sean-o-malley/cutouts/01-sean-o-malley-in-2024.png  headline: Comeback
-v2 left: images/sean-o-malley/cutouts/01-sean-o-malley-in-2024.png
-v2 right: images/marlon-moraes/cutouts/01-marlon-moraes.png
-Music: music/action-sport/02-jet-peks-vs-nick-tremo-feat-son-of-the-sun-beat-to.mp3 from 156.25s
-Rendered posts/2026-12-20-1816-omalley-comeback/post.png (fighter)
-Rendered posts/2026-12-20-1816-omalley-comeback/reel.mp4 (format v2)
+== 2026-12-22-1815-merab-vs-song.json
+Image: {'type': 'fighter', 'name': 'Merab Dvalishvili', 'file': 'drive-merab-dvalishvili'} -> fighter images/merab-dvalishvili/cutouts/drive-merab-dvalishvili.png  headline: Next Up?
+v2 left: images/merab-dvalishvili/cutouts/drive-merab-dvalishvili.png
+$ fetch.py Song Yadong --count 5
+$ cutout.py /home/runner/work/WikiPull/WikiPull/images/song-yadong
+v2 right: images/song-yadong/cutouts/01-song-yadong.png
+Music: music/action-sport/03-acrobat.mp3 from 158.75s
+Rendered posts/2026-12-22-1815-merab-vs-song/post.png (fighter)
+Rendered posts/2026-12-22-1815-merab-vs-song/reel.mp4 (format v2)
