@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-21-10pm",
+      "title": "Dec 21 10 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-21",
+      "facts": [
+        "Skipped (betting story, personal investment, not a UFC business change): Dana White says he bought Goated.com, an international online crypto casino and sportsbook (ESPN, Dec 21 8:27 PM ET); UFC says it's a personal investment, site takes no US customers and won't offer combat sports wagering. Precedent: betting stories skipped (Masvidal bet). User can request it",
+        "Skipped (repeat): Dana White 'door is always open' for Jon Jones (Athlon, Dec 20; logged Dec 18); Pimblett 'fat bastard' retirement quote (Cageside, Dec 21, talk)",
+        "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338); Sterling MRI result (nothing found); GSP to RAF; Usman Nurmagomedov to the UFC",
+        "ONE, PFL/MVP: nothing new found. Adjacent sports: nothing notable found (Trial Reels off)",
+        "No new Drive images or Sketch Videos; Metricool queue empty; no held stories; Dec 21 count 0 of 4; no breaking-news exception",
+        "Cageside Press feed could not be opened this run; sweep relied on searches",
+        "Reels views (IGRE23): Dec 20 168, 169; Dec 19 194. Unchanged, flat ~160-195, not recovering"
+      ],
+      "sources": [
+        "https://www.espn.com/mma/story/_/id/50853372/ufc-ceo-dana-white-announces-purchased-online-casino",
+        "https://athlonsports.com/mma/dana-white-reverses-jon-jones-ufc-comeback-stance",
+        "https://cagesidepress.com/2026/12/21/paddy-pimblett-fat-bastard-when-career-wraps/"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-21-6pm",
       "title": "Dec 21 6 PM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
