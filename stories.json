@@ -2,6 +2,28 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-dec-22-pm",
+      "title": "Dec 22 1 PM run: no qualifying new stories; nothing held or scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2026-12-22",
+      "facts": [
+        "Skipped (talk/opinion, no booking): Matt Brown disagrees with Dana on McGregor's future; Dana mocks Jake Paul vs. Joshua; Jake Paul backs Hearn; Gane fouling defense; Hokit calls out Khamzat at 205; Makhachev 1,000 days P4P; Makhachev RAF statement (signing already posted Dec 19)",
+        "Skipped (adjacent grappling, Trial Reels off): Figueiredo vs. Moreno 5 at UFC BJJ (logged Dec 22 AM)",
+        "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338; Dec 16 post already covers the report); Usman Nurmagomedov UFC/PFL decision; GSP to RAF; Sterling groin injury details. POST when official",
+        "ONE, PFL/MVP: nothing new found. Adjacent sports: nothing notable found (Trial Reels off)",
+        "No new Drive images or Sketch Videos; Metricool queue empty; no held stories; Dec 22 count 0 of 4; no breaking-news exception",
+        "Several news pages served stale cached copies (Sherdog, NewsNow, Yardbarker); sweep relied on searches",
+        "Reels views (IGRE23): Dec 20 172, 175; Dec 19 194; Dec 16 173; Dec 15 161, 179; Dec 14 189 (Dec 13 night 394-618). Flat ~160-195, not recovering"
+      ],
+      "sources": [
+        "https://www.newsnow.com/us/Sports/MMA/UFC",
+        "https://www.yardbarker.com/mma",
+        "https://agentmma.com/news/94108-gaethje-vs-tsarukyan-reportedly-close-at-ufc-338-as-dana-white-confirms-gaethje"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-dec-22-am",
       "title": "Dec 22 9 AM run: no qualifying new stories; nothing held or scheduled",
       "people": [],
