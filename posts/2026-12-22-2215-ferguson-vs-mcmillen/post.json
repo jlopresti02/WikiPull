@@ -4,7 +4,8 @@
   "visual": [
     {
       "type": "fighter",
-      "name": "Tony Ferguson"
+      "name": "Tony Ferguson",
+      "file": "01-tony-ferguson-clean"
     },
     {
       "type": "fighter",
@@ -34,7 +35,8 @@
     "hook": "Ferguson vs McMillen",
     "left": [
       {
-        "name": "Tony Ferguson"
+        "name": "Tony Ferguson",
+        "file": "01-tony-ferguson-clean"
       }
     ],
     "right": [
@@ -56,7 +58,7 @@
     "question": "Tony or Tommy?",
     "left_subject": {
       "kind": "fighter",
-      "image": "images/tony-ferguson/cutouts/01-tony-ferguson-2025.png",
+      "image": "images/tony-ferguson/cutouts/01-tony-ferguson-clean.png",
       "credit": "GhaziTwaissi / CC0"
     },
     "right_subject": {
@@ -71,10 +73,10 @@
   "format": "v2",
   "subject": {
     "kind": "fighter",
-    "image": "images/tony-ferguson/cutouts/01-tony-ferguson-2025.png",
+    "image": "images/tony-ferguson/cutouts/01-tony-ferguson-clean.png",
     "credit": "GhaziTwaissi / CC0"
   },
-  "music": "music/sports/02-professional-sports-require-passionate-supporters.mp3",
-  "music_credit": "\"Professional Sports Require Passionate Supporters 邦題：サポーターあってのプロスポーツな件\" by Ambient Samurai - Ichiro NAKAGAWA / CC BY 3.0",
-  "music_start": 164.75
+  "music": "music/sports/03-blood-sport-war.mp3",
+  "music_credit": "\"Blood Sport War\" by Nothing, I Know / CC BY 3.0",
+  "music_start": 8.5
 }

@@ -1,17 +1,8 @@
-Searching Wikimedia Commons for: Tony Ferguson
-  saved images/tony-ferguson/01-tony-ferguson-2025.jpg  [CC0]
-Done: 1 image(s) saved.
-[0;93m2026-12-23 03:12:04.354296680 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Using background-removal model: birefnet-portrait
-  cutout images/tony-ferguson/cutouts/01-tony-ferguson-2025.png
-Done: 1 new cutout(s).
 
 == 2026-12-22-2215-ferguson-vs-mcmillen.json
-$ fetch.py Tony Ferguson --count 5
-$ cutout.py /home/runner/work/WikiPull/WikiPull/images/tony-ferguson
-Image: {'type': 'fighter', 'name': 'Tony Ferguson'} -> fighter images/tony-ferguson/cutouts/01-tony-ferguson-2025.png  headline: Tony's Back
-v2 left: images/tony-ferguson/cutouts/01-tony-ferguson-2025.png
+Image: {'type': 'fighter', 'name': 'Tony Ferguson', 'file': '01-tony-ferguson-clean'} -> fighter images/tony-ferguson/cutouts/01-tony-ferguson-clean.png  headline: Tony's Back
+v2 left: images/tony-ferguson/cutouts/01-tony-ferguson-clean.png
 v2 right: images/tommy-mcmillen/cutouts/drive-tommy-mcmillen.png
-Music: music/sports/02-professional-sports-require-passionate-supporters.mp3 from 164.75s
+Music: music/sports/03-blood-sport-war.mp3 from 8.5s
 Rendered posts/2026-12-22-2215-ferguson-vs-mcmillen/post.png (fighter)
 Rendered posts/2026-12-22-2215-ferguson-vs-mcmillen/reel.mp4 (format v2)
