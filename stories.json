@@ -2,6 +2,47 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-23-1pm",
+   "title": "Dec 23 1 PM run: one qualifying story held for the evening (Poirier brain damage); nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-23",
+   "facts": [
+    "Held for evening: Dustin Poirier says brain scans show irreversible damage (see poirier-irreversible-brain-damage, serious format)",
+    "Skipped (adjacent boxing, Trial Reels off): Jake Paul shoves Cedric Doumbe at weigh-ins, security separates them (Dec 24 Dubai); Floyd Mayweather cancels boxing comeback over nonpayment (MMA Mania)",
+    "Skipped (talk/no booking or already logged): Blachowicz on why he never fought Prochazka; Rogan would call UFC for free; Pimblett credits himself for Topuria's rise; Cejudo criticizes once-a-year champions; Goddard on foul crackdown; McGregor responds to retirement talk; Gable Steveson training at Cormier's academy; GSP on aliens; Petr Yan title-shot case; Figueiredo vs. Moreno 5 (UFC BJJ, Jan 21, logged); Magomedov vs. Mousasi grappling (logged); Merab vs. Song (posted Dec 22)",
+    "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338); Sterling MRI result; Usman Nurmagomedov to the UFC; GSP to RAF",
+    "ONE, PFL/MVP: nothing new. No new Drive images (none created since Dec 20) or Sketch Videos; Metricool queue empty; no held-for-photo stories; Dec 23 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Ferguson 'Tony's Back' 28 (~14 h in, weak); Merab 'Next Up?' 180; Dec 20 172, 175; Dec 19 197. Flat, not recovering"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/mma/articles/daily-mania-wednesday-140500341.html",
+    "https://www.yardbarker.com/mma",
+    "https://sports.yahoo.com/boxing/articles/jake-paul-shoves-cedric-doumbe-150735449.html"
+   ],
+   "posts": []
+  },
+  {
+   "id": "poirier-irreversible-brain-damage",
+   "title": "Dustin Poirier says brain scans show irreversible damage",
+   "people": [
+    "Dustin Poirier"
+   ],
+   "event": null,
+   "first_reported": "2026-12-23",
+   "facts": [
+    "On the 'RIDEOUT: The Other Side of Hard' show, retired ex-interim UFC lightweight champ Dustin Poirier said he has irreversible damage to his brain (MMA Junkie via Yahoo, Dec 23 11 AM ET; Yardbarker headline Dec 23)",
+    "He said he first noticed symptoms after the 2017 Eddie Alvarez fight at UFC 211 (no contest after an illegal knee); his wife noticed mood swings; a New Orleans neurologist found the damage but couldn't say when it happened",
+    "Dec 23 1 PM run: qualifies as major news (a star's serious health revelation). Sensitive: use the SERIOUS format (kicker 'REPORTED' or 'IN HIS WORDS', plain headline like 'POIRIER'S WARNING' / 'BRAIN DAMAGE', facts worded as his own account, kind closing line; no hot take, no question, no first comment). Photo: images/dustin-poirier/cutouts (01-dustin-poirier-2024 or 02-dustin-poirier-stance; no Drive photo). Held for the evening under reach recovery rules"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/mma/articles/ex-ufc-star-dustin-poirier-160102867.html",
+    "https://www.yardbarker.com/mma"
+   ],
+   "held_for_evening": true,
+   "posts": []
+  },
+  {
    "id": "misc-dec-23-am",
    "title": "Dec 23 9 AM run: no qualifying new stories; nothing held or scheduled",
    "people": [],
