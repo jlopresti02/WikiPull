@@ -1,8 +1,5 @@
 
-== 2026-12-22-2215-ferguson-vs-mcmillen.json
-Image: {'type': 'fighter', 'name': 'Tony Ferguson', 'file': '01-tony-ferguson-clean'} -> fighter images/tony-ferguson/cutouts/01-tony-ferguson-clean.png  headline: Tony's Back
-v2 left: images/tony-ferguson/cutouts/01-tony-ferguson-clean.png
-v2 right: images/tommy-mcmillen/cutouts/drive-tommy-mcmillen.png
-Music: music/sports/03-blood-sport-war.mp3 from 8.5s
-Rendered posts/2026-12-22-2215-ferguson-vs-mcmillen/post.png (fighter)
-Rendered posts/2026-12-22-2215-ferguson-vs-mcmillen/reel.mp4 (format v2)
+== 2026-12-23-1815-poirier-brain-damage.json
+Image: {'type': 'fighter', 'name': 'Dustin Poirier', 'file': '02-dustin-poirier-stance'} -> fighter images/dustin-poirier/cutouts/02-dustin-poirier-stance.png  headline: Poirier's Warning
+Rendered posts/2026-12-23-1815-poirier-brain-damage/post.png (fighter)
+Rendered posts/2026-12-23-1815-poirier-brain-damage/reel.mp4 (format serious)

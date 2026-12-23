@@ -3,12 +3,25 @@
   "headline": "Poirier's Warning",
   "format": "serious",
   "visual": [
-    {"type": "fighter", "name": "Dustin Poirier", "file": "02-dustin-poirier-stance"}
+    {
+      "type": "fighter",
+      "name": "Dustin Poirier",
+      "file": "02-dustin-poirier-stance"
+    }
   ],
   "color": "#111111",
   "caption": "Dustin Poirier says brain scans show damage that can't be undone.\nThe former UFC interim lightweight champion opened up on the RIDEOUT show, saying a New Orleans neurologist found the damage but couldn't pin down when it happened. Poirier said he first noticed symptoms after his 2017 fight with Eddie Alvarez, and his wife saw mood swings.\n\nWishing Dustin and his family the very best. 🙏",
-  "hashtags": ["MMANews", "UFC", "MMA", "DustinPoirier", "BrainHealth"],
-  "sources": ["MMA Junkie", "Yahoo Sports"],
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "MMA",
+    "DustinPoirier",
+    "BrainHealth"
+  ],
+  "sources": [
+    "MMA Junkie",
+    "Yahoo Sports"
+  ],
   "serious": {
     "tag": "MMA NEWS",
     "kicker": "IN HIS WORDS",
@@ -21,5 +34,10 @@
     ],
     "closing": "Wishing Dustin Poirier and his family the very best."
   },
-  "reel": true
+  "reel": true,
+  "subject": {
+    "kind": "fighter",
+    "image": "images/dustin-poirier/cutouts/02-dustin-poirier-stance.png",
+    "credit": "TLF Apparel / CC BY 3.0"
+  }
 }
