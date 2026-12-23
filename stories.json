@@ -65,7 +65,9 @@
      "post": "2026-12-23-1815-poirier-brain-damage",
      "kind": "new",
      "format": "reel",
-     "style": "serious"
+     "style": "serious",
+     "scheduled_for": "2026-12-23T19:00:00-05:00",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-2978313182042110184"
     }
    ]
   },
