@@ -2,6 +2,26 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-23-6pm",
+   "title": "Dec 23 6 PM run: posted held Poirier story; no other qualifying news",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-23",
+   "facts": [
+    "Posted: Poirier 'Poirier's Warning' (serious format, from evening hold)",
+    "Skipped (talk/political, no booking): Sean Strickland says Trump should be impeached (MLive via Yahoo, Dec 23); Brunson vs. Anthony Smith bare-knuckle (adjacent, Trial Reels off); ESPN 2026 MMA awards (Gaethje, Harrison); UFC P4P rankings into 2027",
+    "Skipped (ONE, not big): Ben Tynan vs. Marlon Godoy heads ONE Fight Night 51",
+    "Skipped (adjacent boxing, Trial Reels off): Jake Paul vs. Cedric Doumbe fight week (Dec 24)",
+    "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338); Sterling MRI result; Usman Nurmagomedov to the UFC; GSP to RAF",
+    "No new Drive images (none since Dec 20); Metricool queue empty at run start; Dec 23 count 1 of 4"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/mma/articles/ufc-champion-once-maga-why-194633680.html",
+    "https://sports.yahoo.com/mma/articles/ben-tynan-vs-marlon-godoy-164612661.html"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-23-1pm",
    "title": "Dec 23 1 PM run: one qualifying story held for the evening (Poirier brain damage); nothing scheduled",
    "people": [],
@@ -33,14 +53,21 @@
    "facts": [
     "On the 'RIDEOUT: The Other Side of Hard' show, retired ex-interim UFC lightweight champ Dustin Poirier said he has irreversible damage to his brain (MMA Junkie via Yahoo, Dec 23 11 AM ET; Yardbarker headline Dec 23)",
     "He said he first noticed symptoms after the 2017 Eddie Alvarez fight at UFC 211 (no contest after an illegal knee); his wife noticed mood swings; a New Orleans neurologist found the damage but couldn't say when it happened",
-    "Dec 23 1 PM run: qualifies as major news (a star's serious health revelation). Sensitive: use the SERIOUS format (kicker 'REPORTED' or 'IN HIS WORDS', plain headline like 'POIRIER'S WARNING' / 'BRAIN DAMAGE', facts worded as his own account, kind closing line; no hot take, no question, no first comment). Photo: images/dustin-poirier/cutouts (01-dustin-poirier-2024 or 02-dustin-poirier-stance; no Drive photo). Held for the evening under reach recovery rules"
+    "Dec 23 1 PM run: qualifies as major news (a star's serious health revelation). Sensitive: use the SERIOUS format (kicker 'REPORTED' or 'IN HIS WORDS', plain headline like 'POIRIER'S WARNING' / 'BRAIN DAMAGE', facts worded as his own account, kind closing line; no hot take, no question, no first comment). Photo: images/dustin-poirier/cutouts (01-dustin-poirier-2024 or 02-dustin-poirier-stance; no Drive photo). Held for the evening under reach recovery rules",
+    "Dec 23 6 PM run: posted from hold as a serious-format Reel (stance photo; the 2024 cutout is bloody, wrong for a health story). Note: Poirier first mentioned brain scarring as a retirement factor in July 2026 (BoxingNews/MMA Mania); the new facts are 'irreversible', the neurologist, and symptoms traced to 2017"
    ],
    "sources": [
     "https://sports.yahoo.com/mma/articles/ex-ufc-star-dustin-poirier-160102867.html",
     "https://www.yardbarker.com/mma"
    ],
-   "held_for_evening": true,
-   "posts": []
+   "posts": [
+    {
+     "post": "2026-12-23-1815-poirier-brain-damage",
+     "kind": "new",
+     "format": "reel",
+     "style": "serious"
+    }
+   ]
   },
   {
    "id": "misc-dec-23-am",
