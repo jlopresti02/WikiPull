@@ -1,0 +1,87 @@
+{
+  "story_id": "doumbe-knocks-out-jake-paul-dubai",
+  "headline": "Paul KO'd",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Jake Paul",
+      "file": "02-jake-paul-53116882732"
+    },
+    {
+      "type": "fighter",
+      "name": "Cédric Doumbé"
+    },
+    {
+      "type": "fighter",
+      "name": "Cedric Doumbe"
+    }
+  ],
+  "color": "#d2202f",
+  "caption": "Cedric Doumbe just knocked out Jake Paul in Dubai.\nRematch or retire? 👇\n\nThe former GLORY kickboxing champ and PFL fighter landed a left hook in Round 6 (2:59) at Coca-Cola Arena on Christmas Eve. It's Paul's second straight knockout loss, after Anthony Joshua stopped him last December.\n\n🔥 Hot take: Doumbe just beat Jake Paul at his own game.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "Boxing",
+    "PaulDoumbe",
+    "JakePaul",
+    "CedricDoumbe"
+  ],
+  "sources": [
+    "theScore",
+    "DAZN",
+    "Bleacher Report"
+  ],
+  "question": "Rematch or retire?",
+  "hot_take": "Doumbe just *beat* Jake Paul at his own game.",
+  "v2": {
+    "tag": "BOXING · DUBAI",
+    "kicker": "KNOCKED OUT",
+    "hook": "Doumbe KOs Paul",
+    "left": [
+      {
+        "name": "Jake Paul",
+        "file": "02-jake-paul-53116882732"
+      }
+    ],
+    "right": [
+      {
+        "name": "Cédric Doumbé"
+      },
+      {
+        "name": "Cedric Doumbe"
+      }
+    ],
+    "story": "Kickboxing champ Cedric Doumbe stopped Jake Paul with a left hook in Round 6.",
+    "chips": [
+      "R6 · 2:59",
+      "LEFT HOOK",
+      "COCA-COLA ARENA"
+    ],
+    "options": [
+      "REMATCH",
+      "RETIRE"
+    ],
+    "question": "Rematch or retire?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/jake-paul/cutouts/02-jake-paul-53116882732.png",
+      "credit": "Erik Drost / CC BY 2.0"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/c-dric-doumb/cutouts/01-cedric-doumbe-2017.png",
+      "credit": "Paulblank http://www.postproduktie.nl / CC BY-SA 4.0"
+    }
+  },
+  "music_pool": "espn",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "subject": {
+    "kind": "fighter",
+    "image": "images/jake-paul/cutouts/02-jake-paul-53116882732.png",
+    "credit": "Erik Drost / CC BY 2.0"
+  },
+  "music": "music/news-intro/01-intro-a-new-song.mp3",
+  "music_credit": "\"Intro - A new song\" by M Productions / CC BY-SA 3.0",
+  "music_start": 22.25
+}

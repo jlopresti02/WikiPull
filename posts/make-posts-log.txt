@@ -1,5 +1,17 @@
+Searching Wikimedia Commons for: Cédric Doumbé
+  saved images/c-dric-doumb/01-cedric-doumbe-2017.jpg  [CC BY-SA 4.0]
+Done: 1 image(s) saved.
+[0;93m2026-12-24 23:06:25.309673320 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Using background-removal model: birefnet-portrait
+  cutout images/c-dric-doumb/cutouts/01-cedric-doumbe-2017.png
+Done: 1 new cutout(s).
 
-== 2026-12-23-1815-poirier-brain-damage.json
-Image: {'type': 'fighter', 'name': 'Dustin Poirier', 'file': '02-dustin-poirier-stance'} -> fighter images/dustin-poirier/cutouts/02-dustin-poirier-stance.png  headline: Poirier's Warning
-Rendered posts/2026-12-23-1815-poirier-brain-damage/post.png (fighter)
-Rendered posts/2026-12-23-1815-poirier-brain-damage/reel.mp4 (format serious)
+== 2026-12-24-1815-doumbe-kos-paul.json
+Image: {'type': 'fighter', 'name': 'Jake Paul', 'file': '02-jake-paul-53116882732'} -> fighter images/jake-paul/cutouts/02-jake-paul-53116882732.png  headline: Paul KO'd
+v2 left: images/jake-paul/cutouts/02-jake-paul-53116882732.png
+$ fetch.py Cédric Doumbé --count 5
+$ cutout.py /home/runner/work/WikiPull/WikiPull/images/c-dric-doumb
+v2 right: images/c-dric-doumb/cutouts/01-cedric-doumbe-2017.png
+Music: music/news-intro/01-intro-a-new-song.mp3 from 22.25s
+Rendered posts/2026-12-24-1815-doumbe-kos-paul/post.png (fighter)
+Rendered posts/2026-12-24-1815-doumbe-kos-paul/reel.mp4 (format v2)
