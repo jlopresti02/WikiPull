@@ -2,6 +2,28 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-23-10pm",
+   "title": "Dec 23 10 PM run: no qualifying new stories; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-23",
+   "facts": [
+    "Quiet evening before Christmas Eve: no new booking, title change, major injury/withdrawal or signing found since the 6 PM run",
+    "Skipped (talk, no booking): Sean Strickland says he 'can't muster' excitement for the UFC 337 title fight vs. Nassourdine Imavov, cites fighter pay (MMA Mania via Yahoo, Dec 23); Makhachev posts an hourglass teaser (no fight booked; MMA Knockout/SI)",
+    "Skipped (repeat): Makhachev signs with RAF (posted Dec 19); MVP to put boxing and MMA under one brand after PFL's final event (follow-up to the July merger and the Dec 19 'final PFL' story)",
+    "Skipped (adjacent boxing, Trial Reels off): Jake Paul vs. Cedric Doumbe (Dec 24, Dubai) fight week",
+    "WATCH, still unconfirmed: Gaethje vs. Tsarukyan (UFC 338); Sterling MRI result; Usman Nurmagomedov to the UFC; GSP to RAF",
+    "ONE, PFL/MVP: nothing new. No new Drive images or Sketch Videos since Dec 20; Metricool queue empty; no held stories; Dec 23 count 1 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Merab 'Next Up?' 180; Ferguson 'Tony's Back' 28; Dec 20 172, 175; Dec 19 197. Poirier (7 PM) not in analytics yet. Flat, not recovering"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/mma/articles/ufc-337-sean-strickland-t-230000138.html",
+    "https://sports.yahoo.com/mma/articles/ufc-champion-islam-makhachev-teases-194304835.html",
+    "https://www.sherdog.com/news/news/list"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-23-6pm",
    "title": "Dec 23 6 PM run: posted held Poirier story; no other qualifying news",
    "people": [],
