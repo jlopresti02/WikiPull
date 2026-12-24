@@ -2,6 +2,37 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "doumbe-knocks-out-jake-paul-dubai",
+   "title": "Cedric Doumbe knocks out Jake Paul in Round 6 in Dubai",
+   "people": [
+    "Jake Paul",
+    "Cédric Doumbé"
+   ],
+   "event": "Jake Paul vs. Cedric Doumbe (MVP, Dubai, Dec 24 2026)",
+   "first_reported": "2026-12-24",
+   "sport": "boxing",
+   "facts": [
+    "Doumbe stopped Paul with a left hook at 2:59 of Round 6 of a scheduled 8-round cruiserweight bout at Coca-Cola Arena, Dubai (theScore)",
+    "Paul's first fight since his 6th-round KO loss to Anthony Joshua in Dec 2025 (ESPN)",
+    "Doumbe: former GLORY welterweight kickboxing champion, PFL MMA fighter",
+    "Posted as a regular Reel despite reach-recovery 'no adjacent sports' rule: star result with MMA crossover (PFL fighter beats PFL owner Jake Paul), same reasoning as the RAF crossover Reels in Nov-Dec"
+   ],
+   "sources": [
+    "https://www.thescore.com/news/3692576/cedric-doumbe-stuns-jake-paul-with-6-th-round-ko",
+    "https://www.dazn.com/en-CA/news/boxing/jake-paul-vs-cedric-doumbe-live-updates-results-highlights/jhjcbmps4x4b189x7gqyze1i9",
+    "https://bleacherreport.com/articles/25548512-jake-paul-loses-cedric-doumbe-ko-punch-stats-and-prize-money-boxing-fight",
+    "https://www.espn.com.au/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis"
+   ],
+   "posts": [
+    {
+     "post": "2026-12-24-1815-doumbe-kos-paul",
+     "kind": "new",
+     "format": "reel",
+     "style": "v2"
+    }
+   ]
+  },
+  {
    "id": "misc-dec-24-pm",
    "title": "Dec 24 1 PM run: no qualifying new stories; nothing held or scheduled",
    "people": [],
