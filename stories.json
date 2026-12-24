@@ -2,6 +2,27 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-24-am",
+   "title": "Dec 24 9 AM run: no qualifying new stories; nothing held or scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-24",
+   "facts": [
+    "Quiet overnight into Christmas Eve: no new booking, title change, major injury/withdrawal or signing from a reputable outlet since the 10 PM run",
+    "Skipped (talk, no booking / already reviewed Dec 23): McGregor 25-minute sparring footage and 'not done' (Bloody Elbow, Yahoo); Cejudo on inactive champions; Sonnen on Perry vs. McGregor; Gable Steveson training at Cormier's gym ahead of UFC 336",
+    "Skipped (unconfirmed, X accounts only): Usman Nurmagomedov 'reportedly signed' with the UFC (MMA Uncensored on X; his manager denied earlier reports in Nov); Gaethje vs. Tsarukyan 'set' for UFC 338 (Upfront MMA on X; still only reported by Agent MMA)",
+    "Adjacent, tonight (Trial Reels off): Jake Paul vs. Cedric Doumbe in Dubai (Paul made weight), Alistair Overeem vs. Errol Zimmerman on that card; Shara Magomedov vs. Gegard Mousasi HYPE FC grappling; ACA 211 Dec 25",
+    "ONE, PFL/MVP: nothing new. No new Drive images or Sketch Videos since Dec 20; Metricool queue empty; no held stories; Dec 24 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Poirier 'Poirier's Warning' 195; Ferguson 62; Merab 204; Dec 20 175, 176; Dec 19 197. Flat around 175-200, not recovering"
+   ],
+   "sources": [
+    "https://athlonsports.com/mma/mma-news-today-december-23-2026-poirier-mcgregor-strickland",
+    "https://sports.yahoo.com/mma/articles/ufc-veterans-combat-sports-action-130107608.html",
+    "https://agentmma.com/news/94090-gaethje-vs-tsarukyan-reportedly-set-to-headline-ufc-338-in-anaheim-on-march-13"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-23-10pm",
    "title": "Dec 23 10 PM run: no qualifying new stories; nothing scheduled",
    "people": [],
