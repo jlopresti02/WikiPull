@@ -2,6 +2,27 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-24-pm",
+   "title": "Dec 24 1 PM run: no qualifying new stories; nothing held or scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-24",
+   "facts": [
+    "Quiet Christmas Eve morning: no new booking, title change, major injury/withdrawal or signing from a reputable outlet since the 9 AM run",
+    "Skipped (talk, no booking): Michael Morales says Makhachev sitting out UFC 336 isn't a champion's mentality (MMA Junkie via Yahoo, Dec 24); Strickland 'told to vacate' after saying he's burnt out and wants Jake Paul (Bloody Elbow, pundit talk); McGregor 'not done' footage (already reviewed)",
+    "Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338 (Agent MMA, Dec 14; no UFC announcement); Usman Nurmagomedov UFC signing",
+    "Adjacent (Trial Reels off): Jake Paul vs. Cedric Doumbe main card in Dubai starts ~2 PM ET, result not in yet; Nevada judge dismisses bid to stop Mayweather fight in Bangkok",
+    "ONE, PFL/MVP: nothing new. No new Drive images since Dec 20; Metricool queue empty; no held stories; Dec 24 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Poirier 195; Ferguson 62; Merab 204; Dec 20 175, 176; Dec 19 197. Flat around 175-200, not recovering"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/mma/articles/michael-morales-islam-makhachev-not-154528186.html",
+    "https://bloodyelbow.com/2026/12/24/sean-strickland-told-to-vacate-ufc-title-after-he-claims-hes-burnt-out-and-wants-to-fight-jake-paul/",
+    "https://sports.yahoo.com/boxing/articles/jake-paul-vs-cedric-doumbe-123124410.html"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-24-am",
    "title": "Dec 24 9 AM run: no qualifying new stories; nothing held or scheduled",
    "people": [],
