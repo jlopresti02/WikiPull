@@ -15,7 +15,8 @@
     "Doumbe stopped Paul with a left hook at 2:59 of Round 6 of a scheduled 8-round cruiserweight bout at Coca-Cola Arena, Dubai (theScore)",
     "Paul's first fight since his 6th-round KO loss to Anthony Joshua in Dec 2025 (ESPN)",
     "Doumbe: former GLORY welterweight kickboxing champion, PFL MMA fighter",
-    "Posted as a regular Reel despite reach-recovery 'no adjacent sports' rule: star result with MMA crossover (PFL fighter beats PFL owner Jake Paul), same reasoning as the RAF crossover Reels in Nov-Dec"
+    "Posted as a regular Reel despite reach-recovery 'no adjacent sports' rule: star result with MMA crossover (PFL fighter beats PFL owner Jake Paul), same reasoning as the RAF crossover Reels in Nov-Dec",
+    "6 PM run: UFC/PFL/ONE quiet; no new Drive images; Dec 24 count 1 of 4"
    ],
    "sources": [
     "https://www.thescore.com/news/3692576/cedric-doumbe-stuns-jake-paul-with-6-th-round-ko",
@@ -28,7 +29,10 @@
      "post": "2026-12-24-1815-doumbe-kos-paul",
      "kind": "new",
      "format": "reel",
-     "style": "v2"
+     "style": "v2",
+     "scheduled_for": "2026-12-24T19:00:00-05:00",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-2146715295068041829",
+     "image": "v2: Jake Paul (Wikimedia 02) vs Cédric Doumbé (Wikimedia 2017)"
     }
    ]
   },
