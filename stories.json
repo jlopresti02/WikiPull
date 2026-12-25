@@ -2,6 +2,26 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-25-am",
+   "title": "Dec 25 9 AM run: no qualifying new stories; nothing held or scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-25",
+   "facts": [
+    "Quiet Christmas overnight: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or signing from a reputable outlet since the 10 PM run",
+    "Skipped (follow-up talk to the posted Doumbe KO, no booking): MVP CEO Nakisa Bidarian says Doumbe can choose boxing, kickboxing or MMA next; MVP's 2027 priority is Paul vs. KSI, not announced (SB Nation via Yahoo, Dec 25)",
+    "Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338 (Agent MMA, Dec 14; no UFC announcement). Minor: 2026 UFC Honors fan-choice nominees (Yahoo)",
+    "ONE, PFL/MVP, adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; no held stories; Dec 25 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Doumbe 'Doumbe KOs Paul' 62; Poirier 227; Ferguson 62; Merab 206; Dec 20 175, 176; Dec 19 201. Stars hold ~175-225, not recovering"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/mma/articles/mma-mvp-let-cedric-doumbe-122927737.html",
+    "https://agentmma.com/news/94108-gaethje-vs-tsarukyan-reportedly-close-at-ufc-338-as-dana-white-confirms-gaethje",
+    "https://sports.yahoo.com/mma/articles/2026-ufc-honors-fan-choice-130145367.html"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-24-10pm",
    "title": "Dec 24 10 PM run: no qualifying new stories; nothing scheduled",
    "people": [],
