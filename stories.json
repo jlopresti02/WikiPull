@@ -40,9 +40,28 @@
      "kind": "update",
      "format": "reel",
      "style": "v2",
-     "image": "left drive-khamzat-chimaev, right 01-michael-page"
+     "image": "left drive-khamzat-chimaev, right 01-michael-page",
+     "scheduled_for": "2026-12-25T19:00:00-05:00",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-4315496256690960514"
     }
    ]
+  },
+  {
+   "id": "misc-dec-25-6pm",
+   "title": "Dec 25 6 PM run: posted Chimaev shuts out MVP (update); nothing else qualified",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-25",
+   "facts": [
+    "Posted: 'Shutout' Chimaev def. Michael Page 5-0 (ALF League 1), v2 Reel 7:00 PM. Dec 25 count 1 of 4",
+    "Skipped (talk/roundups): fighters' Christmas posts; Jake Paul/KSI faceoff commentary; UFC 2026 stats roundup; UFC Honors fan-choice nominees",
+    "ONE, PFL/MVP, adjacent: nothing new. No new Drive images or sketch videos; no held stories; no breaking-news exception",
+    "Reels views (IGRE23): Doumbe 62, Poirier 227, Ferguson 62, Merab 206, earlier ~175-201; flat, not recovering"
+   ],
+   "sources": [
+    "https://www.mmanews.com/article/khamzat-chimaev-shuts-out-michael-venom-page-alf-league-1"
+   ],
+   "posts": []
   },
   {
    "id": "misc-dec-25-pm",
