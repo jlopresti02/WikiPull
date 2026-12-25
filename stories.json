@@ -2,6 +2,25 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-25-pm",
+   "title": "Dec 25 1 PM run: no qualifying new stories; nothing held or scheduled; Chimaev vs. MVP result pending",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-25",
+   "facts": [
+    "Chimaev vs. Michael Page (ALF League 1, Tbilisi; booking posted Dec 8 as 'Christmas Clash') is live today, show started 10 AM ET; no result reported yet as of ~1:15 PM ET (Yahoo live results show undercard only). A confirmed Chimaev result is a star result = genuine update: 6 PM run should check and post it in the evening (v2, left Khamzat Chimaev Drive cutout, right Michael Page Wikimedia cutout)",
+    "Skipped (boxing, Trial Reels off / not booked): Jake Paul says he is in concussion protocol after the Doumbe KO; KSI says Paul fight is signed for 2027, Paul's side less certain (MMA News, Dec 25)",
+    "Skipped (tease, no promotion named): Ali Abdelaziz teases a 'shocking' next move for free agent Usman Nurmagomedov (MMA News). Skipped (repeat/known): Morales vs. Prates interim title at UFC 336; Overeem calls out Verhoeven; UFC.com 2026 fight list; UFC Honors voting",
+    "ONE, PFL/MVP, adjacent: nothing new. No new Drive images; Sketch Videos already logged; Metricool queue empty; no held stories; Dec 25 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): unchanged from 9 AM (Doumbe 62, Poirier 227, Ferguson 62, Merab 206); not recovering"
+   ],
+   "sources": [
+    "https://www.mmanews.com/article/mma-news-today-december-25-2026",
+    "https://sports.yahoo.com/mma/articles/alf-league-1-chimaev-vs-164029220.html"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-25-am",
    "title": "Dec 25 9 AM run: no qualifying new stories; nothing held or scheduled",
    "people": [],
