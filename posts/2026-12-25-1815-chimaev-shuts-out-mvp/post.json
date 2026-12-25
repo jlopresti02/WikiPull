@@ -1,0 +1,83 @@
+{
+  "story_id": "chimaev-vs-michael-page-alf-tbilisi",
+  "headline": "Shutout",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Khamzat Chimaev",
+      "file": "drive-khamzat-chimaev"
+    },
+    {
+      "type": "fighter",
+      "name": "Michael Page",
+      "file": "01-michael-page"
+    }
+  ],
+  "color": "#f5c518",
+  "caption": "UPDATE: Khamzat Chimaev just shut out Michael 'Venom' Page 5-0 on Christmas Day.\nStrickland or Imavov next? 👇\n\nChimaev scored all his points in round one of the ALF League 1 grappling main event in Tbilisi, Georgia, with no strikes allowed. The former UFC middleweight champ says he plans to face the winner of Strickland vs. Imavov at UFC 337.\n\n🔥 Hot take: Without strikes, MVP never had a path against Khamzat.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "Grappling",
+    "KhamzatChimaev",
+    "MichaelPage"
+  ],
+  "sources": [
+    "MMA News",
+    "SB Nation",
+    "MMA Fighting"
+  ],
+  "music_pool": "espn",
+  "question": "Strickland or Imavov?",
+  "hot_take": "Without strikes, MVP *never* had a path against Khamzat.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "ALF LEAGUE 1 · TBILISI",
+    "kicker": "5-0 ON CHRISTMAS",
+    "hook": "Chimaev def. MVP",
+    "left": [
+      {
+        "name": "Khamzat Chimaev",
+        "file": "drive-khamzat-chimaev"
+      }
+    ],
+    "right": [
+      {
+        "name": "Michael Page",
+        "file": "01-michael-page"
+      }
+    ],
+    "story": "Chimaev shut out Michael Page 5-0 in a grappling match, scoring everything in round one.",
+    "chips": [
+      "5-0 ON POINTS",
+      "NO STRIKES",
+      "UFC 337 WINNER NEXT?"
+    ],
+    "options": [
+      "STRICKLAND",
+      "IMAVOV"
+    ],
+    "question": "Strickland or Imavov?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/khamzat-chimaev/cutouts/drive-khamzat-chimaev.png",
+      "credit": "WWIT MMA News"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/michael-page/cutouts/01-michael-page.png",
+      "credit": "Amoby / CC0"
+    }
+  },
+  "subject": {
+    "kind": "fighter",
+    "image": "images/khamzat-chimaev/cutouts/drive-khamzat-chimaev.png",
+    "credit": "WWIT MMA News"
+  },
+  "music": "music/news-intro/02-a-new-dawn-intro.mp3",
+  "music_credit": "\"A New Dawn (Intro)\" by Eden Prayer / CC BY-SA 3.0",
+  "music_start": 108.75
+}
