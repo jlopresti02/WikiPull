@@ -2,6 +2,47 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-26-am",
+   "title": "Dec 26 9 AM run: Tsarukyan vs. Chikadze held for evening; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-26",
+   "facts": [
+    "Held for evening: Tsarukyan vs. Chikadze HYPE Armenia grappling main event (Dec 30)",
+    "Skipped (talk/old): Strickland says Jake Paul agreed to fight him amid UFC contract dispute (BoxingNews.com, Dec 25; same story logged Dec 24); Usman Nurmagomedov UFC signing still unconfirmed (Rogan comment); year-end best-of lists; TJ Laramie wants MVP MMA",
+    "Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338",
+    "ONE, PFL/MVP, adjacent: nothing new. No new Drive images or Sketch Videos; no held-for-photo stories; Metricool queue empty; Dec 26 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Chimaev 'Shutout' (Dec 25 7 PM) 55; Doumbe 68; Poirier 232; Ferguson 62; Merab 206; not recovering"
+   ],
+   "sources": [
+    "https://www.yardbarker.com/mma"
+   ],
+   "posts": []
+  },
+  {
+   "id": "tsarukyan-vs-chikadze-hype-armenia",
+   "title": "Arman Tsarukyan vs. Giga Chikadze set as submission grappling main event of HYPE Armenia, Dec 30, Yerevan",
+   "people": [
+    "Arman Tsarukyan",
+    "Giga Chikadze"
+   ],
+   "event": "HYPE Armenia (Dec 30, 2026, Karen Demirchyan Sports and Concert Complex, Yerevan)",
+   "first_reported": "2026-12-26",
+   "facts": [
+    "Tsarukyan (UFC's No. 2-ranked lightweight) confirmed on Instagram he will headline HYPE Armenia vs. Giga Chikadze on Dec 30 in Yerevan, his home country; submission grappling, single continuous round (~10 min), no weight class announced (EssentiallySports, HITC via Yahoo, Middle Easy, Dec 26)",
+    "Chikadze's grappling debut; UFC parted ways with him in November after a first-round stoppage loss to Joanderson Brito at UFC 331; he lost to Zabit Magomedsharipov by pin in his RAF wrestling debut (EssentiallySports, Middle Easy)",
+    "Tsarukyan's 5th HYPE headliner; he is also booked vs. Henry Cejudo at RAF 17 (Jan 23, Charlotte). Same card: Shara Magomedov vs. Gegard Mousasi (already logged), Mokaev vs. Tevanyan",
+    "Dec 26 9 AM run: HELD FOR EVENING as a star booking (Chimaev-MVP grappling precedent). Plan: v2 Reel, left Arman Tsarukyan (images/arman-tsarukyan cutout 02-arman-tsarukyan-2026), right Giga Chikadze (no cutouts or Drive photo; workflow must fetch a Wikimedia photo, check the face; with no photo, hold for photo). No betting language"
+   ],
+   "sources": [
+    "https://www.essentiallysports.com/ufc-mma-news-arman-tsarukyan-confirms-opponent-for-next-hype-fc-headliner-on-same-card-featuring-shara-bullet/",
+    "https://sports.yahoo.com/mma/articles/arman-tsarukyan-vs-giga-chikadze-111910300.html",
+    "https://middleeasy.com/mma-news/arman-tsarukyan-giga-chikadze-hype-armenia-december30/"
+   ],
+   "held_for_evening": true,
+   "posts": []
+  },
+  {
    "id": "misc-dec-25-10pm",
    "title": "Dec 25 10 PM run: no qualifying new stories; nothing held or scheduled",
    "people": [],
