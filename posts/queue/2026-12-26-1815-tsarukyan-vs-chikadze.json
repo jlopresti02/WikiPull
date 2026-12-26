@@ -1,0 +1,30 @@
+{
+  "story_id": "tsarukyan-vs-chikadze-hype-armenia",
+  "headline": "Home Turf",
+  "visual": [
+    {"type": "fighter", "name": "Arman Tsarukyan", "file": "02-arman-tsarukyan-2026"},
+    {"type": "fighter", "name": "Giga Chikadze"}
+  ],
+  "color": "#d2202f",
+  "caption": "Arman Tsarukyan will headline in Armenia against Giga Chikadze on Dec 30.\nTap or no tap? 👇\n\nThe UFC's No. 2 lightweight faces the former UFC featherweight in a one-round submission grappling main event at HYPE Armenia in Yerevan. It's Chikadze's first grappling match since leaving the UFC in November.\n\n🔥 Hot take: Chikadze won't survive ten minutes on the mat with Arman.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "UFC", "Grappling", "ArmanTsarukyan", "GigaChikadze"],
+  "sources": ["EssentiallySports", "HITC", "Middle Easy"],
+  "music_pool": "espn",
+  "question": "Tap or no tap?",
+  "hot_take": "Chikadze won't *survive* ten minutes on the mat with Arman.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "HYPE ARMENIA · YEREVAN",
+    "kicker": "DEC 30 GRAPPLING",
+    "hook": "Arman vs Giga",
+    "left": [{"name": "Arman Tsarukyan", "file": "02-arman-tsarukyan-2026"}],
+    "right": [{"name": "Giga Chikadze"}],
+    "story": "Tsarukyan headlines at home against Chikadze in a one-round submission grappling match.",
+    "chips": ["DEC 30 · YEREVAN", "SUB GRAPPLING", "NO. 2 LIGHTWEIGHT"],
+    "options": ["TAP", "NO TAP"],
+    "question": "Tap or no tap?"
+  }
+}
