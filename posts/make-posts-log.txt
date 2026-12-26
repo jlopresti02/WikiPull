@@ -1,8 +1,14 @@
+Searching Wikimedia Commons for: Giga Chikadze
+  No file names matched; falling back to looser results.
+  No file names matched; falling back to looser results.
+  No openly licensed images found.
+Done: 0 image(s) saved.
 
-== 2026-12-25-1815-chimaev-shuts-out-mvp.json
-Image: {'type': 'fighter', 'name': 'Khamzat Chimaev', 'file': 'drive-khamzat-chimaev'} -> fighter images/khamzat-chimaev/cutouts/drive-khamzat-chimaev.png  headline: Shutout
-v2 left: images/khamzat-chimaev/cutouts/drive-khamzat-chimaev.png
-v2 right: images/michael-page/cutouts/01-michael-page.png
-Music: music/news-intro/02-a-new-dawn-intro.mp3 from 108.75s
-Rendered posts/2026-12-25-1815-chimaev-shuts-out-mvp/post.png (fighter)
-Rendered posts/2026-12-25-1815-chimaev-shuts-out-mvp/reel.mp4 (format v2)
+== 2026-12-26-1815-tsarukyan-vs-chikadze.json
+Image: {'type': 'fighter', 'name': 'Arman Tsarukyan', 'file': '02-arman-tsarukyan-2026'} -> fighter images/arman-tsarukyan/cutouts/02-arman-tsarukyan-2026.png  headline: Home Turf
+v2 left: images/arman-tsarukyan/cutouts/02-arman-tsarukyan-2026.png
+$ fetch.py Giga Chikadze --count 5
+v2 right: silhouette
+Music: music/news-intro/03-channeling-power-into-a-new-dimension-intro.mp3 from 168.5s
+Rendered posts/2026-12-26-1815-tsarukyan-vs-chikadze/post.png (fighter)
+Rendered posts/2026-12-26-1815-tsarukyan-vs-chikadze/reel.mp4 (format v2)
