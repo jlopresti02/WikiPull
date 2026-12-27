@@ -2,6 +2,24 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-27-am",
+   "title": "Dec 27 9 AM run: no qualifying stories; Tsarukyan vs. Chikadze still held for photo",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-27",
+   "facts": [
+    "Quiet overnight (since the Dec 26 10 PM run): no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Skipped (talk/tease, no booking): Paulo Costa says he accepts a Navajo Stirling fight (MMA Sucka, callout); Salahdine Parnasse teases a fight announcement (no opponent named); Carlos Prates predicts Morales will be champ but not at UFC 336 (talk); Makhachev on Topuria comparisons and Jon Jones (interview); King Green blames UFC 335 loss on quitting weed (interview); Chimaev on Dagestan-Georgia rivalry (talk); Josh Hokit calls out Will Compton for RAF (callout)",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no Giga Chikadze photo in Drive; event Dec 30). Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338",
+    "ONE, PFL/MVP, RIZIN, adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 27 count 0 of 4; no breaking-news exception; no UFC event Dec 26, so no results carousel",
+    "Reels views (IGRE23): Chimaev 'Shutout' 59; Doumbe 70; Poirier 233; Ferguson 63; Merab 207; not recovering"
+   ],
+   "sources": [
+    "https://mmasucka.com/news/"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-26-10pm",
    "title": "Dec 26 10 PM run: no qualifying stories; Tsarukyan vs. Chikadze still held for photo",
    "people": [],
