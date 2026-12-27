@@ -2,6 +2,47 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-27-pm",
+   "title": "Dec 27 1 PM run: Blaydes vs. Fortune held for evening; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-27",
+   "facts": [
+    "Since the 9 AM run: only qualifying item is Blaydes vs. Fortune for UFC Vegas 125 (held for evening)",
+    "Skipped (talk/callout/interview or already logged): Masvidal vows to be relentless vs. Mike Perry (masvidal-vs-perry-ufc-337-official already logged; interview); Masvidal praises Pereira's KO of Pavlovich (talk); Carlos Prates calls out Makhachev with a meme (callout); Damian Pinas wants next fight (callout); King Green on KSI-Jake Paul confrontation (talk); Makhachev TikTok debut (lighthearted); Joe Pyfer on online negativity (interview); Gaethje vs. Tsarukyan for UFC 338 still only reported (Dec 14 reports), nothing official",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no Giga Chikadze photo in Drive; event Dec 30)",
+    "ONE, PFL/MVP, RIZIN (Super RIZIN 6 Dec 31, nothing new), adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 27 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Chimaev 'Shutout' 59; Doumbe 70; Poirier 233; Ferguson 63; Merab 207; not recovering"
+   ],
+   "sources": [
+    "https://mmasucka.com/news/"
+   ],
+   "posts": []
+  },
+  {
+   "id": "blaydes-vs-fortune-ufc-vegas-125",
+   "title": "Curtis Blaydes vs. Tyrell Fortune added to UFC Vegas 125 (Jan 23, 2027, Meta APEX)",
+   "people": [
+    "Curtis Blaydes",
+    "Tyrell Fortune"
+   ],
+   "event": "UFC Vegas 125 (Jan 23, 2027, Meta APEX, Las Vegas)",
+   "first_reported": "2026-12-26",
+   "facts": [
+    "UFC on Paramount+ account announced three bouts for UFC Vegas 125, including No. 6 heavyweight Curtis Blaydes (20-6) vs. No. 14 Tyrell Fortune (18-4, 1-1 UFC) (MiddleEasy Dec 26; MMA Junkie via Yahoo Dec 27)",
+    "Blaydes went 1-1 in 2026: decision loss to Josh Hokit at UFC 327 (Fight of the Night), then a decision win over Waldo Cortes-Acosta in September; former interim title challenger",
+    "Fortune, ex-Bellator, beat Marcin Tybura in his UFC debut, then lost to Rizvan Kuniev by knees in R3 at UFC Abu Dhabi (July 25). Same card: Neil Magny vs. Daniil Donchenko, Pat Sabatini vs. Vinicius Oliveira",
+    "Dec 27 1 PM run: HELD FOR EVENING (ranked-contender booking; modest, no star conflict). Plan: v2 Reel, left Curtis Blaydes (images/curtis-blaydes cutouts), right Tyrell Fortune (no cutouts or Drive photo; workflow must fetch Wikimedia; with no photo, hold for photo). 6 PM run decides if it's worth a slot. No betting language"
+   ],
+   "sources": [
+    "https://middleeasy.com/mma-news/curtis-blaydes-tyrell-fortune-ufc-vegas125-january23/",
+    "https://sports.yahoo.com/mma/articles/ufc-vegas-125-officially-adds-140136402.html",
+    "https://cagesidepress.com/2026/12/26/curtis-blaydes-tyrell-fortune-announced-ufc-vegas-125/"
+   ],
+   "posts": [],
+   "held_for_evening": true
+  },
+  {
    "id": "misc-dec-27-am",
    "title": "Dec 27 9 AM run: no qualifying stories; Tsarukyan vs. Chikadze still held for photo",
    "people": [],
