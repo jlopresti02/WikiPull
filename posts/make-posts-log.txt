@@ -1,40 +1,24 @@
-Searching Wikimedia Commons for: Mikuru Asakura
-  saved images/mikuru-asakura/01-rizin.png  [CC BY 4.0]
-Done: 1 image(s) saved.
-[0;93m2026-12-27 23:12:28.060082758 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Using background-removal model: birefnet-portrait
-  cutout images/mikuru-asakura/cutouts/01-rizin.png
-Done: 1 new cutout(s).
-Searching Wikimedia Commons for: Luiz Gustavo (fighter)
+Searching Wikimedia Commons for: Razhabali Shaidulloev
   No file names matched; falling back to looser results.
   No file names matched; falling back to looser results.
   No openly licensed images found.
 Done: 0 image(s) saved.
-Searching Wikimedia Commons for: Tyrell Fortune
-  saved images/tyrell-fortune/01-bradley-v-fortune-tournoi-gpso-2014-t135657-cropped.jpg  [CC BY 3.0]
+Searching Wikimedia Commons for: Razhabali Shaydullaev
+  No file names matched; falling back to looser results.
+  saved images/razhabali-shaydullaev/01-razhabali-shaidulloev.png  [CC BY 4.0]
 Done: 1 image(s) saved.
-[0;93m2026-12-27 23:13:46.599766815 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-27 23:16:57.972759262 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Using background-removal model: birefnet-portrait
-  cutout images/tyrell-fortune/cutouts/01-bradley-v-fortune-tournoi-gpso-2014-t135657-cropped.png
+  cutout images/razhabali-shaydullaev/cutouts/01-razhabali-shaidulloev.png
 Done: 1 new cutout(s).
 
 == 2026-12-27-1815-asakura-fight-off.json
-$ fetch.py Mikuru Asakura --count 5
-$ cutout.py /home/runner/work/WikiPull/WikiPull/images/mikuru-asakura
-Image: {'type': 'fighter', 'name': 'Mikuru Asakura'} -> fighter images/mikuru-asakura/cutouts/01-rizin.png  headline: Fight Off
+Image: {'type': 'fighter', 'name': 'Mikuru Asakura', 'file': '01-rizin'} -> fighter images/mikuru-asakura/cutouts/01-rizin.png  headline: Fight Off
 v2 left: images/mikuru-asakura/cutouts/01-rizin.png
-$ fetch.py Luiz Gustavo (fighter) --count 5
-v2 right: silhouette
-Music: music/action-sport/01-crystals.mp3 from 164.0s
+$ fetch.py Razhabali Shaidulloev --count 5
+$ fetch.py Razhabali Shaydullaev --count 5
+$ cutout.py /home/runner/work/WikiPull/WikiPull/images/razhabali-shaydullaev
+v2 right: images/razhabali-shaydullaev/cutouts/01-razhabali-shaidulloev.png
+Music: music/action-sport/03-acrobat.mp3 from 158.75s
 Rendered posts/2026-12-27-1815-asakura-fight-off/post.png (fighter)
 Rendered posts/2026-12-27-1815-asakura-fight-off/reel.mp4 (format v2)
-
-== 2026-12-27-1816-blaydes-vs-fortune.json
-Image: {'type': 'fighter', 'name': 'Curtis Blaydes', 'file': '01-curtis-blaydes-at-ufc-221'} -> fighter images/curtis-blaydes/cutouts/01-curtis-blaydes-at-ufc-221.png  headline: Heavy Test
-v2 left: images/curtis-blaydes/cutouts/01-curtis-blaydes-at-ufc-221.png
-$ fetch.py Tyrell Fortune --count 5
-$ cutout.py /home/runner/work/WikiPull/WikiPull/images/tyrell-fortune
-v2 right: images/tyrell-fortune/cutouts/01-bradley-v-fortune-tournoi-gpso-2014-t135657-cropped.png
-Music: music/action-sport/02-jet-peks-vs-nick-tremo-feat-son-of-the-sun-beat-to.mp3 from 156.25s
-Rendered posts/2026-12-27-1816-blaydes-vs-fortune/post.png (fighter)
-Rendered posts/2026-12-27-1816-blaydes-vs-fortune/reel.mp4 (format v2)

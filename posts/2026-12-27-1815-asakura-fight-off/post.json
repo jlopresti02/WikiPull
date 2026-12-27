@@ -4,12 +4,12 @@
   "visual": [
     {
       "type": "fighter",
-      "name": "Mikuru Asakura"
+      "name": "Mikuru Asakura",
+      "file": "01-rizin"
     },
     {
       "type": "fighter",
-      "name": "Luiz Gustavo (fighter)",
-      "headline": "Gustavo Out"
+      "name": "Razhabali Shaidulloev"
     }
   ],
   "color": "#d2202f",
@@ -39,19 +39,23 @@
     "hook": "Asakura vs Gustavo",
     "left": [
       {
-        "name": "Mikuru Asakura"
+        "name": "Mikuru Asakura",
+        "file": "01-rizin"
       }
     ],
     "right": [
       {
-        "name": "Luiz Gustavo (fighter)"
+        "name": "Razhabali Shaidulloev"
+      },
+      {
+        "name": "Razhabali Shaydullaev"
       }
     ],
-    "story": "Champion Luiz Gustavo hurt his knee, so his Dec 31 rematch with Asakura is off.",
+    "story": "Champion Luiz Gustavo hurt his knee, so his Dec 31 rematch with Asakura is off; Shaidulloev now headlines.",
     "chips": [
       "DEC 31 · NAGOYA",
-      "KNEE INJURY",
-      "NO REPLACEMENT"
+      "GUSTAVO KNEE INJURY",
+      "SHAIDULLOEV NOW HEADLINES"
     ],
     "options": [
       "REBOOK",
@@ -64,10 +68,9 @@
       "credit": "ホタテマン0010 / CC BY 4.0"
     },
     "right_subject": {
-      "kind": "graphic",
-      "graphic": "mystery",
-      "image": null,
-      "credit": null
+      "kind": "fighter",
+      "image": "images/razhabali-shaydullaev/cutouts/01-razhabali-shaidulloev.png",
+      "credit": "ホタテマン0010 / CC BY 4.0"
     }
   },
   "subject": {
@@ -75,7 +78,7 @@
     "image": "images/mikuru-asakura/cutouts/01-rizin.png",
     "credit": "ホタテマン0010 / CC BY 4.0"
   },
-  "music": "music/action-sport/01-crystals.mp3",
-  "music_credit": "\"Crystals\" by Professor Kliq / CC BY-SA 3.0",
-  "music_start": 164.0
+  "music": "music/action-sport/03-acrobat.mp3",
+  "music_credit": "\"Acrobat\" by Howard M. Branson / CC BY-SA 3.0",
+  "music_start": 158.75
 }
