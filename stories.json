@@ -2,6 +2,25 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-27-10pm",
+   "title": "Dec 27 10 PM run: no qualifying stories; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-27",
+   "facts": [
+    "Quiet Sunday evening since the 6 PM run: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Already logged: Blaydes vs. Fortune (HEAVY/Yahoo recap Dec 27, posted 7:30 PM); Asakura vs. Gustavo canceled (posted 7:00 PM). Skipped (talk, old or no booking): Brandon Moreno wants a boxing match with Joshua Van (talk); McGregor 'not done' (Dec 24, no booking); Sherdog year-end awards; Macy Chiasson retirement (Dec 9) and Zhumagulov vacating Oktagon title (Dec 3) are old",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no Giga Chikadze photo in Drive; event Dec 30). Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338",
+    "ONE, PFL/MVP, RIZIN (Super RIZIN 6 Dec 31, nothing new beyond the logged cancellation), adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 27 count 2 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Chimaev 'Shutout' 59; Doumbe 70; Poirier 233; Ferguson 63; Merab 207; tonight's Asakura/Blaydes not in analytics yet; not recovering"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/mma/articles/2026-ufc-fight-winner-gets-223003182.html",
+    "https://www.sherdog.com/"
+   ],
+   "posts": []
+  },
+  {
    "id": "asakura-vs-gustavo-super-rizin-6-canceled",
    "title": "Luiz Gustavo vs. Mikuru Asakura rematch at Super RIZIN 6 (Dec 31, Nagoya) canceled; Gustavo knee injury",
    "people": [
