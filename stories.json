@@ -2,6 +2,25 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-28-pm",
+   "title": "Dec 28 1 PM run: no qualifying stories; nothing held for evening",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-28",
+   "facts": [
+    "Quiet since the 9 AM run: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Skipped (talk/routine): Jake Paul weighing retirement after Doumbe KO, Bidarian pitches Ngannou vs. Jon Jones (MMA News/The National, boxing talk, no agreement); McGregor knee scan this week, 2027 target (no booking); Mayweather open to McGregor bare-knuckle rematch (no booking); OKTAGON 100 Jotko missed then made weight, title fight on Dec 29 (not a star); UFC Vegas 125 adds Sabatini vs. Oliveira, Magny vs. Donchenko (routine); Usman Nurmagomedov on Topuria, Pyfer on Chimaev, Jason Jackson wants UFC, Pimblett BJJ stripe (talk); Gilbert Urbina out of UFC Dallas (already logged, not a star)",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no new Drive files since Oct 15, no Giga Chikadze photo; event Dec 30). Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338",
+    "ONE, PFL/MVP, RIZIN, adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 28 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Blaydes 137; Asakura 13; Chimaev 60; Doumbe 70; Poirier 235; Ferguson 63; Merab 207; mixed, not recovering"
+   ],
+   "sources": [
+    "https://www.mmanews.com/article/mma-news-today-december-28-2026",
+    "https://mmasucka.com/news/pat-sabatini-vs-vinicius-oliveira-official-for-ufc-vegas-125-featherweight-showdown/"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-28-am",
    "title": "Dec 28 9 AM run: no qualifying stories; Tsarukyan vs. Chikadze still held for photo",
    "people": [],
