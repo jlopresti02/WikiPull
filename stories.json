@@ -2,6 +2,26 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-29-6pm",
+   "title": "Dec 29 6 PM run: no qualifying stories; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-29",
+   "facts": [
+    "Since the 1 PM run: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Skipped (talk/old): Islam Makhachev accuses Ilia Topuria of ducking Arman Tsarukyan (Sherdog, Dec 29; talk, no booking); Fiziev vs. Ribovics UFC Vegas 126 headliner (Yahoo/Sherdog recap Dec 29; first reported Dec 4, skipped before); MMA Fighting names Justin Gaethje 2026 Fighter of the Year (awards); ONE SAMURAI 7 Kholmirzaev vs. Wakamatsu rematch (announced Dec 5, old; ONE Trial Reels off)",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no new Drive files; event Dec 30). Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338",
+    "ONE, PFL/MVP, RIZIN, boxing and adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 29 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Blaydes 162; Asakura 30; Chimaev 61; Doumbe 70; Poirier 236; Ferguson 63; Merab 207; unchanged, not recovering"
+   ],
+   "sources": [
+    "https://www.sherdog.com/news/news/Islam-Makhachev-accuses-Ilia-Topuria-of-ducking-Arman-Tsarukyan-204151",
+    "https://sports.yahoo.com/mma/articles/ufc-announces-banger-main-event-143001323.html",
+    "https://sports.yahoo.com/mma/articles/mma-fighting-2026-fighter-justin-160000199.html"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-29-pm",
    "title": "Dec 29 1 PM run: no qualifying stories; nothing held for evening",
    "people": [],
