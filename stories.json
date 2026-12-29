@@ -2,6 +2,26 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-28-10pm",
+   "title": "Dec 28 10 PM run: no qualifying stories; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-28",
+   "facts": [
+    "Since the 6 PM run: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Skipped (talk/old): MVP CEO pitches Jon Jones vs. Francis Ngannou for Christmas Eve 2027 in Dubai (Sherdog, BJPenn; Gulf News calls it 'set' but MMA News says Jones' UFC contract stands in the way, no agreement; same pitch skipped at 1 PM); Jon Jones floats then rules out a UFC return vs. Ciryl Gane (MMA Mania, talk); Fiziev vs. Ribovics UFC Vegas 126 headliner Feb 27 (first reported Dec 4 by AgentMMA, old); Chimaev tier list (talk); Sherdog 2026 KO of the Year (awards)",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no new Drive files; event Dec 30). Shara vs. Chikadze presser brawl already skipped at 6 PM",
+    "ONE, PFL/MVP, RIZIN, boxing and adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 28 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Blaydes 137; Asakura 13; Chimaev 60; Doumbe 70; Poirier 235; Ferguson 63; Merab 207; unchanged, not recovering"
+   ],
+   "sources": [
+    "https://www.sherdog.com/news/news/MVP-CEO-pitches-Francis-Ngannou-vs-Jon-Jones-for-Christmas-Eve-2027-204140",
+    "https://www.mmanews.com/article/jon-jones-francis-ngannou-mvp-dubai-christmas-eve-2027",
+    "https://agentmma.com/news/93729-rafael-fiziev-vs-esteban-ribovics-to-headline-ufc-card-on-february-27"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-28-6pm",
    "title": "Dec 28 6 PM run: no qualifying stories; nothing scheduled",
    "people": [],
