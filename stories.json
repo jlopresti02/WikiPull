@@ -2,6 +2,26 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-29-am",
+   "title": "Dec 29 9 AM run: no qualifying stories; nothing held for evening",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-29",
+   "facts": [
+    "Quiet overnight since the Dec 28 10 PM run: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Skipped (talk/old): Joe Rogan on staying silent during Josh Hokit's White House remark (MMA News, talk); Merab Dvalishvili blames Shara Magomedov for the Chikadze presser brawl (talk; brawl skipped Dec 28 6 PM); McGregor kicking again ahead of knee scan (no booking); Fiziev vs. Ribovics UFC Vegas 126 now official (Bloody Elbow/MMA News; first reported Dec 4, skipped as old at 10 PM); Jones vs. Ngannou MVP pitch (skipped twice); Curmel Moton leaves Mayweather Promotions (boxing business); OKTAGON 100 Jotko vs. Muradov is tonight (not a star)",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no new Drive files; event Dec 30). Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338",
+    "ONE, PFL/MVP, RIZIN, boxing and adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 29 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Blaydes 162; Asakura 30; Chimaev 61; Doumbe 70; Poirier 236; Ferguson 63; Merab 207; not recovering"
+   ],
+   "sources": [
+    "https://www.mmanews.com/",
+    "https://www.newsnow.co.uk/h/Sport/MMA/UFC",
+    "https://bloodyelbow.com/2026/12/29/another-dana-white-leak-gets-confirmed-as-ufc-announces-rafael-fiziev-main-event-for-seventh-2027-card/"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-28-10pm",
    "title": "Dec 28 10 PM run: no qualifying stories; nothing scheduled",
    "people": [],
