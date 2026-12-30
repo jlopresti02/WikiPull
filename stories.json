@@ -2,6 +2,27 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-30-am",
+   "title": "Dec 30 9 AM run: no qualifying stories; nothing held for evening",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-30",
+   "facts": [
+    "Quiet overnight since the Dec 29 10 PM run: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Skipped: Kudo world champion Kristina Stepanyan died at 27 (MMA News; not a star, adjacent, no breaking-news bar); unbeaten RIZIN champion (Shaidullaev) still wants a UFC title after choosing MVP MMA (talk); McGregor knee scan still pending, no result (no booking); Gaethje vs. Tsarukyan for UFC 338 still only reported since Dec 14, nothing official; Matt Brown on 2026's biggest upset (talk)",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no new Drive files; HYPE Armenia is tonight, Dec 30; drop after the event unless the result itself qualifies). Super RIZIN 6 is Dec 31 in Nagoya",
+    "ONE, PFL/MVP, boxing and adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 30 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Blaydes 163; Asakura 30; Chimaev 61; Doumbe 71; Poirier 237; Ferguson 64; Merab 207; unchanged, not recovering"
+   ],
+   "sources": [
+    "https://www.mmanews.com/",
+    "https://www.mmanews.com/article/mma-news-today-december-29-2026",
+    "https://agentmma.com/news/94115-gaethje-vs-tsarukyan-reportedly-targeted-for-ufc-338-in-anaheim-nothing-official",
+    "https://www.sherdog.com/news/news/Conor-McGregor-eyes-2027-UFC-return-as-he-awaits-scan-on-injured-knee-204130"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-29-10pm",
    "title": "Dec 29 10 PM run: no qualifying stories; nothing scheduled",
    "people": [],
