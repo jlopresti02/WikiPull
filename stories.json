@@ -11,7 +11,9 @@
     "Posted: tsarukyan-out-of-raf-17-vs-cejudo as v2 Reel 'Both Off' for 7:00 PM, with the HYPE Armenia cancellation folded in",
     "Dropped: tsarukyan-vs-chikadze-hype-armenia hold (bout scrapped)",
     "Skipped: Gilbert Urbina out of UFC Dallas vs. Robert Valentin (torn deltoid; not a star); Gaethje vs. Tsarukyan UFC 338 still only reported; year-end awards (talk); Shara Magomedov vs. Gegard Mousasi HYPE grappling (adjacent, Trial Reels off)",
-    "ONE, PFL/MVP, RIZIN, boxing: nothing new that qualifies. No new Drive images or Sketch Videos; Metricool queue was empty; Dec 30 count 1 of 4"
+    "ONE, PFL/MVP, RIZIN, boxing: nothing new that qualifies. No new Drive images or Sketch Videos; Metricool queue was empty; Dec 30 count 1 of 4",
+    "GitHub Actions Make posts run sat queued ~20 min with no runner; cancelled it and rendered make_posts.py in the run itself, committed as 'Make posts'",
+    "Reels views (IGRE23): Blaydes 163; Asakura 30; Chimaev 61; Doumbe 71; Poirier 237; Ferguson 64; Merab 207; unchanged, not recovering"
    ],
    "sources": [
     "https://agentmma.com/news/94472-gilbert-urbina-out-of-ufc-dallas-with-torn-deltoid-bout-with-valentin-scrapped"
@@ -64,7 +66,10 @@
      "post": "2026-12-30-1815-tsarukyan-both-off",
      "kind": "new",
      "format": "reel",
-     "style": "v2"
+     "style": "v2",
+     "scheduled_for": "2026-12-30T19:00:00-05:00",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=2284218283222255243",
+     "image": "fighter (Wikimedia cutouts: Tsarukyan 02, Cejudo 01)"
     }
    ]
   },
