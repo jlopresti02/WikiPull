@@ -1,0 +1,30 @@
+{
+  "story_id": "tsarukyan-out-of-raf-17-vs-cejudo",
+  "headline": "Both Off",
+  "visual": [
+    {"type": "fighter", "name": "Arman Tsarukyan", "file": "02-arman-tsarukyan-2026"},
+    {"type": "fighter", "name": "Henry Cejudo", "file": "01-henry-cejudo-54235464255-cropped"}
+  ],
+  "color": "#d2202f",
+  "caption": "Arman Tsarukyan lost both of his grappling matches in one day, without stepping on the mat.\nSmart move or not? 👇\n\nHe pulled out of his RAF 17 headliner against Henry Cejudo (Jan 23, Charlotte), citing UFC commitments. Then Giga Chikadze withdrew from their HYPE Armenia main event in Yerevan; SB Nation reports he was hurt in a press conference clash with Shara Magomedov. A UFC 338 fight with Justin Gaethje is reported, not official.\n\n🔥 Hot take: Tsarukyan is right to save everything for the UFC belt.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "UFC", "RAF17", "ArmanTsarukyan", "HenryCejudo"],
+  "sources": ["SB Nation", "Yahoo Sports", "LowKick MMA"],
+  "music_pool": "espn",
+  "question": "Smart move or not?",
+  "hot_take": "Tsarukyan is *right* to save it all for the belt.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "UFC · LIGHTWEIGHT",
+    "kicker": "UFC CALLING?",
+    "hook": "Tsarukyan vs Cejudo off",
+    "left": [{"name": "Arman Tsarukyan", "file": "02-arman-tsarukyan-2026"}],
+    "right": [{"name": "Henry Cejudo", "file": "01-henry-cejudo-54235464255-cropped"}],
+    "story": "Tsarukyan left RAF 17 for UFC plans, then his HYPE match was scrapped too.",
+    "chips": ["RAF 17 · OUT", "HYPE ARMENIA · OFF", "UFC 338 · REPORTED"],
+    "options": ["SMART", "NOT"],
+    "question": "Smart move or not?"
+  }
+}

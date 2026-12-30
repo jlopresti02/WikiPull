@@ -2,6 +2,23 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-30-6pm",
+   "title": "Dec 30 6 PM run: posted held Tsarukyan story (RAF 17 out + HYPE Armenia match scrapped)",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-30",
+   "facts": [
+    "Posted: tsarukyan-out-of-raf-17-vs-cejudo as v2 Reel 'Both Off' for 7:00 PM, with the HYPE Armenia cancellation folded in",
+    "Dropped: tsarukyan-vs-chikadze-hype-armenia hold (bout scrapped)",
+    "Skipped: Gilbert Urbina out of UFC Dallas vs. Robert Valentin (torn deltoid; not a star); Gaethje vs. Tsarukyan UFC 338 still only reported; year-end awards (talk); Shara Magomedov vs. Gegard Mousasi HYPE grappling (adjacent, Trial Reels off)",
+    "ONE, PFL/MVP, RIZIN, boxing: nothing new that qualifies. No new Drive images or Sketch Videos; Metricool queue was empty; Dec 30 count 1 of 4"
+   ],
+   "sources": [
+    "https://agentmma.com/news/94472-gilbert-urbina-out-of-ufc-dallas-with-torn-deltoid-bout-with-valentin-scrapped"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-30-pm",
    "title": "Dec 30 1 PM run: one story held for evening (Tsarukyan out of RAF 17); nothing scheduled",
    "people": [],
@@ -22,25 +39,34 @@
   },
   {
    "id": "tsarukyan-out-of-raf-17-vs-cejudo",
-   "title": "Arman Tsarukyan pulls out of RAF 17 wrestling match vs. Henry Cejudo, citing upcoming UFC commitments",
+   "title": "Arman Tsarukyan pulls out of RAF 17 vs. Henry Cejudo; same day, his HYPE Armenia match vs. Giga Chikadze is scrapped",
    "people": [
     "Arman Tsarukyan",
     "Henry Cejudo"
    ],
    "event": "RAF 17",
    "first_reported": "2026-12-30",
-   "held_for_evening": true,
    "facts": [
     "Arman Tsarukyan withdrew from his RAF 17 headliner against Henry Cejudo (Jan. 23, Charlotte), citing upcoming UFC commitments (SB Nation via Yahoo Sports, Dec 30 12:35 PM ET; LowKick MMA via Championship Rounds)",
     "His next appearance will be in the UFC; nothing official from the UFC yet. Gaethje vs. Tsarukyan at UFC 338 (Mar. 13, Anaheim) is still only reported",
     "No replacement for Cejudo named yet. Tsarukyan is on a six-fight UFC win streak and went 10-1 in RAF this year",
-    "Plan: regular v2 Reel, left Tsarukyan (02-arman-tsarukyan-2026), right Cejudo (01-henry-cejudo-54235464255-cropped); frame as the UFC title-shot angle, word the UFC 338 part as a report. 6 PM/10 PM runs decide; drop if overtaken (e.g. UFC makes the fight official, then post that instead)"
+    "Plan: regular v2 Reel, left Tsarukyan (02-arman-tsarukyan-2026), right Cejudo (01-henry-cejudo-54235464255-cropped); frame as the UFC title-shot angle, word the UFC 338 part as a report. 6 PM/10 PM runs decide; drop if overtaken (e.g. UFC makes the fight official, then post that instead)",
+    "Dec 30 6 PM run: update folded in: Giga Chikadze withdrew from the HYPE Armenia grappling main event vs. Tsarukyan the same day (Yerevan, Dec 30); SB Nation reports Chikadze was hurt in a confrontation with Shara Magomedov at a press conference; MMA Sucka says no clear confirmation of what happened. Tsarukyan told the crowd he didn't know what happened and apologized. Posted as one v2 Reel 'Both Off'"
    ],
    "sources": [
     "https://sports.yahoo.com/mma/articles/arman-tsarukyan-withdraws-raf-17-173516333.html",
-    "https://lowkickmma.com/arman-tsarukyan-out-raf-possible-ufc-title-fight"
+    "https://lowkickmma.com/arman-tsarukyan-out-raf-possible-ufc-title-fight",
+    "https://sports.yahoo.com/mma/articles/live-hype-armenia-results-bullet-195256960.html",
+    "https://mmasucka.com/news/arman-tsarukyan-suffers-last-minute-fight-cancellation-after-giga-chikadze-withdraws-from-hype-fc/"
    ],
-   "posts": []
+   "posts": [
+    {
+     "post": "2026-12-30-1815-tsarukyan-both-off",
+     "kind": "new",
+     "format": "reel",
+     "style": "v2"
+    }
+   ]
   },
   {
    "id": "misc-dec-30-am",
@@ -383,15 +409,15 @@
     "Chikadze's grappling debut; UFC parted ways with him in November after a first-round stoppage loss to Joanderson Brito at UFC 331; he lost to Zabit Magomedsharipov by pin in his RAF wrestling debut (EssentiallySports, Middle Easy)",
     "Tsarukyan's 5th HYPE headliner; he is also booked vs. Henry Cejudo at RAF 17 (Jan 23, Charlotte). Same card: Shara Magomedov vs. Gegard Mousasi (already logged), Mokaev vs. Tevanyan",
     "Dec 26 9 AM run: HELD FOR EVENING as a star booking (Chimaev-MVP grappling precedent). Plan: v2 Reel, left Arman Tsarukyan (images/arman-tsarukyan cutout 02-arman-tsarukyan-2026), right Giga Chikadze (no cutouts or Drive photo; workflow must fetch a Wikimedia photo, check the face; with no photo, hold for photo). No betting language",
-    "Dec 26 6 PM run: queued v2 Reel 2026-12-26-1815-tsarukyan-vs-chikadze, but Giga Chikadze has no Drive or Wikimedia photo (right side rendered as silhouette). HELD FOR PHOTO, not scheduled; re-queue from git history with a Chikadze Drive photo before Dec 30"
+    "Dec 26 6 PM run: queued v2 Reel 2026-12-26-1815-tsarukyan-vs-chikadze, but Giga Chikadze has no Drive or Wikimedia photo (right side rendered as silhouette). HELD FOR PHOTO, not scheduled; re-queue from git history with a Chikadze Drive photo before Dec 30",
+    "Dec 30 6 PM run: DROPPED, bout scrapped (Chikadze withdrew); covered inside tsarukyan-out-of-raf-17-vs-cejudo"
    ],
    "sources": [
     "https://www.essentiallysports.com/ufc-mma-news-arman-tsarukyan-confirms-opponent-for-next-hype-fc-headliner-on-same-card-featuring-shara-bullet/",
     "https://sports.yahoo.com/mma/articles/arman-tsarukyan-vs-giga-chikadze-111910300.html",
     "https://middleeasy.com/mma-news/arman-tsarukyan-giga-chikadze-hype-armenia-december30/"
    ],
-   "posts": [],
-   "held_for_photo": true
+   "posts": []
   },
   {
    "id": "misc-dec-26-6pm",
