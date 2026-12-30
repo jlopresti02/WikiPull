@@ -2,6 +2,26 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-29-10pm",
+   "title": "Dec 29 10 PM run: no qualifying stories; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-29",
+   "facts": [
+    "Since the 6 PM run: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Skipped (talk/business/minor): Arman Tsarukyan open to Diego Lopes for the vacant UFC lightweight title (Sherdog/LowKick, talk, no booking); Usman Nurmagomedov hints at a sooner Tsarukyan fight (talk); Dana White says UFC plans TNT/TBS simulcasts in 2027 (Sherdog/Fightful, business, Trial Reels off); Alex Apodaca vs. Darya Zheleznyakova Feb 27 and Bella Mir's conqueror books UFC Vegas 126 debut (not stars); Shaidullaev on keeping two titles and MVP (talk); Josh Hokit vs. Will Compton RAF callout (talk)",
+    "Still held for photo: tsarukyan-vs-chikadze-hype-armenia (no new Drive files; event Dec 30, goes stale after it). Still unconfirmed: Gaethje vs. Tsarukyan for UFC 338",
+    "ONE, PFL/MVP, RIZIN, boxing and adjacent: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Dec 29 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Blaydes 162; Asakura 30; Chimaev 61; Doumbe 70; Poirier 236; Ferguson 63; Merab 207; unchanged, not recovering"
+   ],
+   "sources": [
+    "https://www.sherdog.com/news/news/Dana-White-says-UFC-plans-to-expand-TV-coverage-to-TNT-or-TBS-in-2027-204157",
+    "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027/",
+    "https://www.newsnow.co.uk/h/Sport/MMA/UFC"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-29-6pm",
    "title": "Dec 29 6 PM run: no qualifying stories; nothing scheduled",
    "people": [],
