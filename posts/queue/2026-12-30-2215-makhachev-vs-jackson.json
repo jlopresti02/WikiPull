@@ -1,0 +1,73 @@
+{
+  "story_id": "makhachev-signs-with-raf",
+  "headline": "Mat Over Belt",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Islam Makhachev",
+      "file": "drive-islam-makhachev"
+    },
+    {
+      "type": "fighter",
+      "name": "Jason Jackson (fighter)"
+    },
+    {
+      "type": "fighter",
+      "name": "Carlos Prates"
+    }
+  ],
+  "color": "#0f8a5f",
+  "caption": "UPDATE: Islam Makhachev skipped a UFC title defense, and now he's wrestling a former Bellator champ instead.\nSmart move or not? 👇\n\nRAF made it official: the UFC welterweight champion faces Jason Jackson in the RAF 17 main event, Jan. 23 in Charlotte, replacing Tsarukyan vs. Cejudo. That's one week before the UFC 336 date he passed on.\n\n🔥 Hot take: The champ should be defending the belt, not wrestling.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "RAF17",
+    "IslamMakhachev",
+    "JasonJackson"
+  ],
+  "sources": [
+    "Sherdog",
+    "MMA News",
+    "Bloody Elbow"
+  ],
+  "music_pool": "espn",
+  "question": "Smart move or not?",
+  "hot_take": "The champ should be *defending* the belt, not wrestling.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "RAF 17 · MAIN EVENT",
+    "kicker": "CHAMP VS EX-CHAMP",
+    "hook": "Makhachev vs Jackson",
+    "left": [
+      {
+        "name": "Islam Makhachev",
+        "file": "drive-islam-makhachev"
+      }
+    ],
+    "right": [
+      {
+        "name": "Jason Jackson (fighter)"
+      },
+      {
+        "name": "Jason Jackson"
+      },
+      {
+        "name": "Carlos Prates"
+      }
+    ],
+    "story": "Makhachev headlines RAF 17 vs. ex-Bellator champ Jason Jackson, a week before the UFC date he passed on.",
+    "chips": [
+      "JAN 23 · CHARLOTTE",
+      "REPLACES TSARUKYAN",
+      "UFC 336 · JAN 30"
+    ],
+    "options": [
+      "SMART",
+      "NOT"
+    ],
+    "question": "Smart move or not?"
+  }
+}
