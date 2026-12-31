@@ -10,7 +10,8 @@
    "facts": [
     "Posted held story: shaydullaev-21-0-final-rizin-win-super-rizin-6",
     "Sweep since 1 PM: no new UFC/PFL/MVP/ONE booking, title change, major injury/withdrawal or signing from a reputable outlet; Gaethje vs. Tsarukyan UFC 338 still only reported; boxing/adjacent nothing that qualifies (Trial Reels off)",
-    "No new Drive images or Sketch Videos; Metricool queue empty before this run; Dec 31 count 1 of 4; no breaking-news exception"
+    "No new Drive images or Sketch Videos; Metricool queue empty before this run; Dec 31 count 1 of 4; no breaking-news exception",
+    "Reels views (IGRE23): unchanged since 1 PM (Makhachev 130, Tsarukyan 153, Blaydes 166, Asakura 36, Chimaev 63, Doumbe 75, Poirier 238); not a clear recovery"
    ],
    "sources": [],
    "posts": []
@@ -79,7 +80,9 @@
      "post": "2026-12-31-1815-shaydullaev-21-0",
      "kind": "new",
      "format": "reel",
-     "style": "v2"
+     "style": "v2",
+     "scheduled_for": "2026-12-31T19:00:00-05:00",
+     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-7167380914961297611"
     }
    ]
   },
