@@ -10,7 +10,8 @@
    "facts": [
     "Posted: makhachev-signs-with-raf update, v2 REEL 'Mat Over Belt'",
     "Skipped: Ronda Rousey and Travis Browne expecting a baby boy (personal, not major MMA news); Super RIZIN 6 weigh-ins, Vugar Karamov and Tatsuki Shinotsuka missed weight (not stars); Larissa Pacheco on being shut out of the market, Aleksandre Topuria ranking Ilia over Khabib/McGregor, Buckley calling out Strickland, Valter Walker offer, Tsarukyan open to Lopes (talk)",
-    "ONE, PFL/MVP, boxing and adjacent: nothing new that qualifies. No new Drive images or Sketch Videos; Metricool queue empty; Dec 30 count 2 of 4"
+    "ONE, PFL/MVP, boxing and adjacent: nothing new that qualifies. No new Drive images or Sketch Videos; Metricool queue empty; Dec 30 count 2 of 4",
+    "Reels views (IGRE23): Blaydes 163; Asakura 30; Chimaev 61; Doumbe 71; Poirier 237; Ferguson 64; Merab 207; Tsarukyan (7 PM) not reported yet; not recovering"
    ],
    "sources": [
     "https://www.sherdog.com/news/news/Super-Rizin-6-weighin-results-Two-fighters-miss-weight-in-Nagoya-204165",
@@ -38,7 +39,7 @@
     "Missed by the Dec 18 6 PM/10 PM and Dec 19 9 AM runs; found Dec 19 1 PM. Qualifies as major news (a champion's major signing). RAF 16 (Chimaev vs. Evans) is tonight, Dec 19",
     "Dec 19 1 PM run: HELD FOR EVENING (reach-recovery rules). Plan for 6 PM run: regular v2 REEL, left Islam Makhachev (Drive photo, e.g. drive-islam-makhachev or drive-double-champ-1; serious/intense, not the funny one), right Jordan Burroughs (no cutout yet; workflow fetches Wikimedia, check face) or Colby Covington (has cutouts) as fallback; tag 'RAF · UFC CHAMP'; kicker 'CHAMP GOES WRESTLING'; headline e.g. 'RAF BOUND'; question 'BURROUGHS OR COLBY?'; hashtags MMA, UFC, RAF, IslamMakhachev, JordanBurroughs; sources Heavy, The Independent. Drop if RAF 16 produces a bigger Makhachev update (then post that instead)",
     "Dec 19 6 PM run: no bigger Makhachev update found; posted as v2 REEL (left drive-double-champ-1, right Jordan Burroughs / Colby Covington fallback)",
-    "Dec 30 UPDATE: RAF announced (X, 'MAIN EVENT UPDATE') Makhachev vs. former Bellator welterweight champion Jason Jackson (36) as the new RAF 17 main event, Jan. 23 in Charlotte, replacing Tsarukyan vs. Cejudo after Tsarukyan withdrew; one week before the UFC 336 (Jan. 30, Toronto) date Makhachev passed on, where Prates vs. Morales is for the interim title. No new opponent for Cejudo named (Sherdog, MMA News, Bloody Elbow, Dec 30). Posted as v2 REEL 'Mat Over Belt' (opponent named = genuine update)"
+    "Dec 30 UPDATE: RAF announced (X, 'MAIN EVENT UPDATE') Makhachev vs. former Bellator welterweight champion Jason Jackson (36) as the new RAF 17 main event, Jan. 23 in Charlotte, replacing Tsarukyan vs. Cejudo after Tsarukyan withdrew; one week before the UFC 336 (Jan. 30, Toronto) date Makhachev passed on, where Prates vs. Morales is for the interim title. No new opponent for Cejudo named (Sherdog, MMA News, Bloody Elbow, Dec 30). Posted as v2 REEL 'Mat Over Belt' (opponent named = genuine update); right column Carlos Prates (the UFC 336 title fight he passed on) because Jason Jackson has no openly licensed photo; first render framed Prates under 'CHAMP VS EX-CHAMP', re-queued with tag 'UFC · WELTERWEIGHT', kicker 'PRATES CAN WAIT?'"
    ],
    "sources": [
     "https://heavy.com/sports/ufc/ufc-champion-islam-makhachev-signs-raf/",
@@ -62,7 +63,10 @@
      "post": "2026-12-30-2215-makhachev-vs-jackson",
      "kind": "update",
      "format": "reel",
-     "style": "v2"
+     "style": "v2",
+     "scheduled_for": "2026-12-30T22:20:00-05:00",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=7320789045707360568",
+     "image": "drive-islam-makhachev + Carlos Prates (01-carlos-prates-2026); Jason Jackson has no openly licensed photo"
     }
    ]
   },
