@@ -1,0 +1,65 @@
+{
+  "story_id": "makhachev-signs-with-raf",
+  "headline": "Mat Over Belt",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Islam Makhachev",
+      "file": "drive-islam-makhachev"
+    },
+    {
+      "type": "fighter",
+      "name": "Carlos Prates",
+      "file": "01-carlos-prates-2026"
+    }
+  ],
+  "color": "#0f8a5f",
+  "caption": "UPDATE: Islam Makhachev passed on Carlos Prates and a UFC title defense, and now he's wrestling a former Bellator champ instead.\nSmart move or not? 👇\n\nRAF made it official: the UFC welterweight champion faces Jason Jackson in the RAF 17 main event, Jan. 23 in Charlotte. That's one week before UFC 336, where Prates fights Michael Morales for the interim belt.\n\n🔥 Hot take: The champ should be defending the belt, not wrestling.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "UFC",
+    "RAF17",
+    "IslamMakhachev",
+    "CarlosPrates"
+  ],
+  "sources": [
+    "Sherdog",
+    "MMA News",
+    "Bloody Elbow"
+  ],
+  "music_pool": "espn",
+  "question": "Smart move or not?",
+  "hot_take": "The champ should be *defending* the belt, not wrestling.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "UFC · WELTERWEIGHT",
+    "kicker": "PRATES CAN WAIT?",
+    "hook": "Makhachev skips Prates",
+    "left": [
+      {
+        "name": "Islam Makhachev",
+        "file": "drive-islam-makhachev"
+      }
+    ],
+    "right": [
+      {
+        "name": "Carlos Prates",
+        "file": "01-carlos-prates-2026"
+      }
+    ],
+    "story": "Makhachev wrestles Jason Jackson at RAF 17 on Jan. 23, a week before Prates fights for his interim belt.",
+    "chips": [
+      "RAF 17 · JAN 23",
+      "VS JASON JACKSON",
+      "UFC 336 · INTERIM"
+    ],
+    "options": [
+      "SMART",
+      "NOT"
+    ],
+    "question": "Smart move or not?"
+  }
+}
