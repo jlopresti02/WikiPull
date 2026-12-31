@@ -1,0 +1,35 @@
+{
+  "story_id": "shaydullaev-21-0-final-rizin-win-super-rizin-6",
+  "headline": "21-0",
+  "visual": [
+    {"type": "fighter", "name": "Razhabali Shaydullaev", "file": "01-razhabali-shaidulloev"},
+    {"type": "fighter", "name": "Alexander Volkanovski", "file": "drive-alexander-volkanovski-champ"}
+  ],
+  "color": "#f5c518",
+  "caption": "Razhabali Shaydullaev just closed out RIZIN at 21-0, and the UFC still doesn't have him.\nMVP or UFC? 👇\n\nThe unbeaten RIZIN featherweight champ choked out Kyoma Akimoto in round 3 at Super RIZIN 6 in Nagoya. It's reported as his final RIZIN fight before he moves to Jake Paul's MVP MMA.\n\n🔥 Hot take: An unbeaten 21-0 champ belongs in the UFC title picture.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "RIZIN", "SuperRIZIN6", "RazhabaliShaydullaev", "MVPMMA"],
+  "sources": ["Sherdog", "MMA Fighting", "Bloody Elbow"],
+  "music_pool": "espn",
+  "question": "MVP or UFC?",
+  "hot_take": "An unbeaten 21-0 champ *belongs* in the UFC title picture.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "SUPER RIZIN 6 · NAGOYA",
+    "kicker": "STILL UNBEATEN",
+    "hook": "Shaydullaev 21-0",
+    "left": [
+      {"name": "Razhabali Shaydullaev", "file": "01-razhabali-shaidulloev"},
+      {"name": "Razhabali Shaidulloev"}
+    ],
+    "right": [
+      {"name": "Alexander Volkanovski", "file": "drive-alexander-volkanovski-champ"}
+    ],
+    "story": "Shaydullaev submitted Kyoma Akimoto in round 3 to keep his RIZIN title in his reported final RIZIN fight.",
+    "chips": ["21-0", "RNC · R3 2:23", "NEXT: MVP MMA"],
+    "options": ["MVP", "UFC"],
+    "question": "MVP or UFC?"
+  }
+}
