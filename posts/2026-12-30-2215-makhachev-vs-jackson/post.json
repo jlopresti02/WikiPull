@@ -68,6 +68,24 @@
       "SMART",
       "NOT"
     ],
-    "question": "Smart move or not?"
-  }
+    "question": "Smart move or not?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/islam-makhachev/cutouts/drive-islam-makhachev.png",
+      "credit": "WWIT MMA News"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/carlos-prates/cutouts/01-carlos-prates-2026.png",
+      "credit": "Sexto Round / CC BY 3.0"
+    }
+  },
+  "subject": {
+    "kind": "fighter",
+    "image": "images/islam-makhachev/cutouts/drive-islam-makhachev.png",
+    "credit": "WWIT MMA News"
+  },
+  "music": "music/sports/02-professional-sports-require-passionate-supporters.mp3",
+  "music_credit": "\"Professional Sports Require Passionate Supporters 邦題：サポーターあってのプロスポーツな件\" by Ambient Samurai - Ichiro NAKAGAWA / CC BY 3.0",
+  "music_start": 164.75
 }
