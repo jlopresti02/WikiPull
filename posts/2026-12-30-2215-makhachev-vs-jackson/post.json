@@ -9,21 +9,18 @@
     },
     {
       "type": "fighter",
-      "name": "Jason Jackson (fighter)"
-    },
-    {
-      "type": "fighter",
-      "name": "Carlos Prates"
+      "name": "Carlos Prates",
+      "file": "01-carlos-prates-2026"
     }
   ],
   "color": "#0f8a5f",
-  "caption": "UPDATE: Islam Makhachev skipped a UFC title defense, and now he's wrestling a former Bellator champ instead.\nSmart move or not? 👇\n\nRAF made it official: the UFC welterweight champion faces Jason Jackson in the RAF 17 main event, Jan. 23 in Charlotte, replacing Tsarukyan vs. Cejudo. That's one week before the UFC 336 date he passed on.\n\n🔥 Hot take: The champ should be defending the belt, not wrestling.\nDisagree? Tell me why you're wrong.",
+  "caption": "UPDATE: Islam Makhachev passed on Carlos Prates and a UFC title defense, and now he's wrestling a former Bellator champ instead.\nSmart move or not? 👇\n\nRAF made it official: the UFC welterweight champion faces Jason Jackson in the RAF 17 main event, Jan. 23 in Charlotte. That's one week before UFC 336, where Prates fights Michael Morales for the interim belt.\n\n🔥 Hot take: The champ should be defending the belt, not wrestling.\nDisagree? Tell me why you're wrong.",
   "hashtags": [
     "MMANews",
     "UFC",
     "RAF17",
     "IslamMakhachev",
-    "JasonJackson"
+    "CarlosPrates"
   ],
   "sources": [
     "Sherdog",
@@ -38,9 +35,9 @@
   "reel": true,
   "format": "v2",
   "v2": {
-    "tag": "RAF 17 · MAIN EVENT",
-    "kicker": "CHAMP VS EX-CHAMP",
-    "hook": "Makhachev vs Jackson",
+    "tag": "UFC · WELTERWEIGHT",
+    "kicker": "PRATES CAN WAIT?",
+    "hook": "Makhachev skips Prates",
     "left": [
       {
         "name": "Islam Makhachev",
@@ -49,20 +46,15 @@
     ],
     "right": [
       {
-        "name": "Jason Jackson (fighter)"
-      },
-      {
-        "name": "Jason Jackson"
-      },
-      {
-        "name": "Carlos Prates"
+        "name": "Carlos Prates",
+        "file": "01-carlos-prates-2026"
       }
     ],
-    "story": "Makhachev headlines RAF 17 vs. ex-Bellator champ Jason Jackson, a week before the UFC date he passed on.",
+    "story": "Makhachev wrestles Jason Jackson at RAF 17 on Jan. 23, a week before Prates fights for his interim belt.",
     "chips": [
-      "JAN 23 · CHARLOTTE",
-      "REPLACES TSARUKYAN",
-      "UFC 336 · JAN 30"
+      "RAF 17 · JAN 23",
+      "VS JASON JACKSON",
+      "UFC 336 · INTERIM"
     ],
     "options": [
       "SMART",
@@ -85,7 +77,7 @@
     "image": "images/islam-makhachev/cutouts/drive-islam-makhachev.png",
     "credit": "WWIT MMA News"
   },
-  "music": "music/sports/02-professional-sports-require-passionate-supporters.mp3",
-  "music_credit": "\"Professional Sports Require Passionate Supporters 邦題：サポーターあってのプロスポーツな件\" by Ambient Samurai - Ichiro NAKAGAWA / CC BY 3.0",
-  "music_start": 164.75
+  "music": "music/sports/03-blood-sport-war.mp3",
+  "music_credit": "\"Blood Sport War\" by Nothing, I Know / CC BY 3.0",
+  "music_start": 8.5
 }
