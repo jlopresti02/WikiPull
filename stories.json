@@ -2,6 +2,24 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-dec-31-pm",
+   "title": "Dec 31 1 PM run: no new qualifying stories; Shaydullaev 21-0 still held for evening; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2026-12-31",
+   "facts": [
+    "Since the 9 AM run: no new UFC/PFL/ONE booking, title change, major injury/withdrawal or star signing from a reputable outlet",
+    "Skipped (talk/minor/logged): Trevor Wittman says he'd tell Justin Gaethje to retire over hand problems, Gaethje undecided (MMA News roundup; talk, no decision); Andre Petroski replaces Gilbert Urbina vs. Robert Valentin at UFC Dallas Jan 16 (not a star); RIZIN Hawaii set for Mar 27, 2027 in Honolulu (event date, no stars booked); Rogan says he urged Dana White toward kickboxing over boxing (talk); Shara Magomedov chokes out Gegard Mousasi at HYPE Armenia (Dec 30, adjacent grappling, Trial Reels off, logged); Shinya Aoki farewell win (skipped at 9 AM)",
+    "Still held for evening: shaydullaev-21-0-final-rizin-win-super-rizin-6 (6 PM run to post at 7 PM if it still stands up)",
+    "ONE, PFL/MVP, boxing and adjacent: nothing new that qualifies. No new Drive images or Sketch Videos; Metricool queue empty; Dec 31 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Makhachev (Dec 30 10:20 PM) 130; Tsarukyan 'Both Off' 153; Blaydes 166; Asakura 36; Chimaev 63; Doumbe 75; Poirier 238; unchanged since 9 AM, not a clear recovery"
+   ],
+   "sources": [
+    "https://www.mmanews.com/article/mma-news-today-december-31-2026"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-31-am",
    "title": "Dec 31 9 AM run: Super RIZIN 6 results; Shaydullaev 21-0 held for evening; nothing scheduled",
    "people": [],
