@@ -1,8 +1,8 @@
 
-== 2026-12-30-2215-makhachev-vs-jackson.json
-Image: {'type': 'fighter', 'name': 'Islam Makhachev', 'file': 'drive-islam-makhachev'} -> fighter images/islam-makhachev/cutouts/drive-islam-makhachev.png  headline: Mat Over Belt
-v2 left: images/islam-makhachev/cutouts/drive-islam-makhachev.png
-v2 right: images/carlos-prates/cutouts/01-carlos-prates-2026.png
-Music: music/sports/03-blood-sport-war.mp3 from 8.5s
-Rendered posts/2026-12-30-2215-makhachev-vs-jackson/post.png (fighter)
-Rendered posts/2026-12-30-2215-makhachev-vs-jackson/reel.mp4 (format v2)
+== 2026-12-31-1815-shaydullaev-21-0.json
+Image: {'type': 'fighter', 'name': 'Razhabali Shaydullaev', 'file': '01-razhabali-shaidulloev'} -> fighter images/razhabali-shaydullaev/cutouts/01-razhabali-shaidulloev.png  headline: 21-0
+v2 left: images/razhabali-shaydullaev/cutouts/01-razhabali-shaidulloev.png
+v2 right: images/alexander-volkanovski/cutouts/drive-alexander-volkanovski-champ.png
+Music: music/news-intro/01-intro-a-new-song.mp3 from 22.25s
+Rendered posts/2026-12-31-1815-shaydullaev-21-0/post.png (fighter)
+Rendered posts/2026-12-31-1815-shaydullaev-21-0/reel.mp4 (format v2)
