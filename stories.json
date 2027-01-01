@@ -2,6 +2,52 @@
  "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
  "stories": [
   {
+   "id": "misc-jan-1-am",
+   "title": "Jan 1 9 AM run: MVP's PFL roster cuts held for evening; nothing scheduled",
+   "people": [],
+   "event": null,
+   "first_reported": "2027-01-01",
+   "facts": [
+    "Held for evening: mvp-cuts-pfl-roster-mckee-bilostennyi",
+    "Skipped (not a star / talk / logged): Larry Landless, early UFC referee, died after cancer (MMA News; not a name this audience knows); Makhmud Muradov wins a second OKTAGON title (minor promotion); Pimblett says he's been told he returns in March, nothing signed (talk); Donn Davis defends PFL legacy (talk); Jones vs. Ngannou betting lines / MVP eyeing it (no booking, betting); Usman Nurmagomedov hints at Tsarukyan fight (talk); Sherdog year-end awards",
+    "UFC/ONE/boxing/adjacent: nothing new that qualifies (Trial Reels off). No new Drive images or Sketch Videos; Metricool queue empty; Jan 1 count 0 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Shaydullaev (Dec 31 7 PM) 135; Makhachev 191; Tsarukyan 'Both Off' 187; steady, not a clear recovery"
+   ],
+   "sources": [
+    "https://www.mmanews.com/"
+   ],
+   "posts": []
+  },
+  {
+   "id": "mvp-cuts-pfl-roster-mckee-bilostennyi",
+   "title": "Jake Paul's MVP cuts a large part of the PFL roster, including heavyweight champ Sergei Bilostennyi and A.J. McKee",
+   "people": [
+    "A. J. McKee",
+    "Sergei Bilostennyi",
+    "Jake Paul",
+    "Nakisa Bidarian",
+    "Dalton Rosta"
+   ],
+   "event": "MVP MMA (PFL merger)",
+   "first_reported": "2026-12-31",
+   "held_for_evening": true,
+   "facts": [
+    "MVP said on New Year's Eve it is 'reshaping' the roster by releasing a number of PFL contract fighters; PFL brand going away for MVP MMA in 2027 (MMA Junkie via Yahoo)",
+    "Released: PFL heavyweight champion Sergei Bilostennyi (16-4; won the title from Nemkov Nov 14), first reported by MMA Junkie's Nolan King; ex-Bellator featherweight champ A.J. McKee (Helwani, verified by MMA Junkie); also Dalton Rosta, Josh Fremd, Daniel Marcos, Robbie Ring, Jackson Glass (MMA Fighting's Mike Heck)",
+    "Helwani: sources guess 60-80% of the roster could be affected; MVP reportedly still without a broadcast deal. Eblen, Thad Jean, Ditcheva status undetermined",
+    "Jan 1: MVP CEO Nakisa Bidarian defended the cuts on X ('Being fighter-first doesn't mean having the largest roster'), says PFL's model didn't work (MiddleEasy); KSI slammed the holiday timing (Sportskeeda/MMA News)",
+    "Jan 1 9 AM run: qualifies as a major release/business shake-up with a reigning champ; held for the evening (reach recovery, 7 PM+). Plan: v2 Reel, left A. J. McKee (alt 'AJ McKee'; no cutouts yet, workflow must fetch, else swap), right Jake Paul (images/jake-paul), headline 'CHAMP CUT' or 'MASS CUTS', hot take e.g. 'Cutting a *reigning* champ says MVP isn't building, it's shrinking.' Bilostennyi has no photo in Drive/images; only use him if a photo is fetched. Check for follow-ups (more names, Eblen/Ditcheva status) before posting"
+   ],
+   "sources": [
+    "https://sports.yahoo.com/mma/articles/former-bellator-champ-j-mckee-211109167.html",
+    "https://www.mmanews.com/article/sergei-bilostenniy-dalton-rosta-cut-jake-paul-mvp",
+    "https://middleeasy.com/mma-news/nakisa-bidarian-mvp-roster-cuts-pfl-economics",
+    "https://bloodyelbow.com/2026/12/31/pfl-heavyweight-champion-sergei-bilostennyi-among-reported-roster-cuts-made-by-jake-pauls-mvp/",
+    "https://www.sportskeeda.com/mma/news-the-timing-incredibly-insensitive-ksi-slams-jake-paul-s-mvp-mma-cutting-roster-holidays"
+   ],
+   "posts": []
+  },
+  {
    "id": "misc-dec-31-10pm",
    "title": "Dec 31 10 PM run: no new qualifying stories; nothing scheduled",
    "people": [],
