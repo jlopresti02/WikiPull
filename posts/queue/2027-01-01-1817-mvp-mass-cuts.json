@@ -1,0 +1,66 @@
+{
+  "story_id": "mvp-cuts-pfl-roster-mckee-bilostennyi",
+  "headline": "Mass Cuts",
+  "visual": [
+    {
+      "type": "fighter",
+      "name": "Jake Paul",
+      "file": "02-jake-paul-53116882732"
+    },
+    {
+      "type": "fighter",
+      "name": "KSI",
+      "file": "02-ksi2019"
+    }
+  ],
+  "color": "#111111",
+  "caption": "Jake Paul's MVP just cut a reigning PFL champ, and KSI is calling out the timing.\nSmart move or disaster? 👇\n\nMVP released a big part of the old PFL roster, including heavyweight champ Sergei Bilostennyi, A.J. McKee and Sergio Pettis. Manager Ali Abdelaziz says nearly 30 of his fighters were cut and raises legal questions.\n\n🔥 Hot take: Cutting a reigning champ means MVP is shrinking, not building.\nDisagree? Tell me why you're wrong.",
+  "hashtags": [
+    "MMANews",
+    "MVPMMA",
+    "PFL",
+    "JakePaul",
+    "KSI"
+  ],
+  "sources": [
+    "MMA Junkie",
+    "MMA Fighting",
+    "Bloody Elbow",
+    "MMA News"
+  ],
+  "music_pool": "espn",
+  "question": "Smart or disaster?",
+  "hot_take": "Cutting a reigning champ means MVP is *shrinking*, not building.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "MVP MMA · PFL ROSTER",
+    "kicker": "CHAMP CUT",
+    "hook": "Paul vs KSI",
+    "left": [
+      {
+        "name": "Jake Paul",
+        "file": "02-jake-paul-53116882732"
+      }
+    ],
+    "right": [
+      {
+        "name": "KSI",
+        "file": "02-ksi2019"
+      }
+    ],
+    "story": "Jake Paul's MVP released a big part of the PFL roster, including heavyweight champ Sergei Bilostennyi.",
+    "chips": [
+      "PFL CHAMP CUT",
+      "McKEE & PETTIS OUT",
+      "~30 FROM ONE MANAGER"
+    ],
+    "options": [
+      "SMART",
+      "DISASTER"
+    ],
+    "question": "Smart or disaster?"
+  }
+}
