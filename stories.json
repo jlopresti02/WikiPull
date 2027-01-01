@@ -3,14 +3,15 @@
  "stories": [
   {
    "id": "misc-jan-1-6pm",
-   "title": "Jan 1 6 PM run: posted held MVP cuts story (McKee vs. Sterling angle); no other new qualifying stories",
+   "title": "Jan 1 6 PM run: posted held MVP cuts story as 'Mass Cuts' (Jake Paul vs. KSI), 7 PM; no other new qualifying stories",
    "people": [],
    "event": null,
    "first_reported": "2027-01-01",
    "facts": [
-    "Posted held mvp-cuts-pfl-roster-mckee-bilostennyi with new facts (Abdelaziz legal questions, McKee calls out Sterling)",
+    "Posted held mvp-cuts-pfl-roster-mckee-bilostennyi with new facts (Abdelaziz legal questions, McKee calls out Sterling). McKee and Sergio Pettis photos could not be fetched (two renders held for silhouettes); final Reel uses Jake Paul vs. KSI",
     "Skipped: Kudo world champion Kristina Stepanyan died at 27 (not MMA, not a known name); Tsarukyan disputes Cormier on Makhachev RAF (talk); Fiziev vs. Ribovics (logged); Mayweather Bangkok speculation (boxing, no booking; Trial Reels off); New Year's roundups",
-    "ONE: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Jan 1 count 1 of 4; no breaking-news exception"
+    "ONE: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Jan 1 count 1 of 4; no breaking-news exception",
+    "Reels views (IGRE23): Shaydullaev 135; Makhachev 191; Tsarukyan 'Both Off' 187; steady, not a clear recovery"
    ],
    "sources": [
     "https://sports.yahoo.com/mma/articles/ufc-mma-world-mourn-death-142700145.html"
@@ -93,7 +94,9 @@
      "post": "2027-01-01-1817-mvp-mass-cuts",
      "kind": "new",
      "format": "reel",
-     "style": "v2"
+     "style": "v2",
+     "scheduled_for": "2027-01-01T19:00:00-05:00",
+     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7159326&openWithPostUuid=-4319713491438449451"
     }
    ]
   },
