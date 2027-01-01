@@ -1,0 +1,37 @@
+{
+  "story_id": "mvp-cuts-pfl-roster-mckee-bilostennyi",
+  "headline": "Mass Cuts",
+  "visual": [
+    {"type": "fighter", "name": "A. J. McKee"},
+    {"type": "fighter", "name": "AJ McKee"},
+    {"type": "fighter", "name": "Aljamain Sterling", "file": "01-alijamain-sterling-at-ufc-228"}
+  ],
+  "color": "#111111",
+  "caption": "A.J. McKee got cut by Jake Paul's MVP, and now he wants Aljamain Sterling.\nUFC or MVP? 👇\n\nMVP is releasing a big part of the old PFL roster, including heavyweight champ Sergei Bilostennyi. Manager Ali Abdelaziz says nearly 30 of his fighters were cut, and he's raising legal questions.\n\n🔥 Hot take: Cutting a reigning champ means MVP is shrinking, not building.\nDisagree? Tell me why you're wrong.",
+  "hashtags": ["MMANews", "MVPMMA", "PFL", "AJMcKee", "AljamainSterling"],
+  "sources": ["MMA Junkie", "MMA Fighting", "Bloody Elbow"],
+  "music_pool": "espn",
+  "question": "UFC or MVP?",
+  "hot_take": "Cutting a reigning champ means MVP is *shrinking*, not building.",
+  "hot_tagline": "Disagree? Tell me why you're wrong.",
+  "follow_card": true,
+  "reel": true,
+  "format": "v2",
+  "v2": {
+    "tag": "MVP MMA · PFL ROSTER",
+    "kicker": "CUT BY MVP",
+    "hook": "McKee vs Sterling?",
+    "left": [
+      {"name": "A. J. McKee"},
+      {"name": "AJ McKee"},
+      {"name": "A.J. McKee"}
+    ],
+    "right": [
+      {"name": "Aljamain Sterling", "file": "01-alijamain-sterling-at-ufc-228"}
+    ],
+    "story": "MVP released a big part of the PFL roster, and free agent A.J. McKee is now calling out Aljamain Sterling.",
+    "chips": ["PFL CHAMP CUT", "~30 FROM ONE MANAGER", "McKEE: FREE AGENT"],
+    "options": ["UFC", "MVP"],
+    "question": "UFC or MVP?"
+  }
+}
