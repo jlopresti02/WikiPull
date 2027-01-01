@@ -61,7 +61,8 @@
     "Nakisa Bidarian",
     "Dalton Rosta",
     "Aljamain Sterling",
-    "Ali Abdelaziz"
+    "Ali Abdelaziz",
+    "Sergio Pettis"
    ],
    "event": "MVP MMA (PFL merger)",
    "first_reported": "2026-12-31",
@@ -72,7 +73,8 @@
     "Jan 1: MVP CEO Nakisa Bidarian defended the cuts on X ('Being fighter-first doesn't mean having the largest roster'), says PFL's model didn't work (MiddleEasy); KSI slammed the holiday timing (Sportskeeda/MMA News)",
     "Jan 1 9 AM run: qualifies as a major release/business shake-up with a reigning champ; held for the evening (reach recovery, 7 PM+). Plan: v2 Reel, left A. J. McKee (alt 'AJ McKee'; no cutouts yet, workflow must fetch, else swap), right Jake Paul (images/jake-paul), headline 'CHAMP CUT' or 'MASS CUTS', hot take e.g. 'Cutting a *reigning* champ says MVP isn't building, it's shrinking.' Bilostennyi has no photo in Drive/images; only use him if a photo is fetched. Check for follow-ups (more names, Eblen/Ditcheva status) before posting",
     "Jan 1 1 PM run: scale now reported as hundreds; Sergio Pettis says he is 'one of 350' released and confirmed his exit, as did McKee; Helwani says 'into the hundreds'; Ditcheva, Fabian Edwards (posted 'the end'), Loughnane, Alfie Davis, Paul Hughes, Usman Nurmagomedov status unclear; MVP to reveal 2027 schedule 'in the coming weeks' (BBC Sport via Yahoo, Jan 1). Still held for the 6 PM run; consider kicker '350 CUT' / headline 'MASS CUTS', and Sergio Pettis as an alternate left photo if McKee can't be fetched",
-    "Jan 1 6 PM run: Ali Abdelaziz says nearly 30 of his fighters were released, questions why MVP merged with no clear plan or TV deal and says there are 'serious legal questions'; Bidarian calls the cuts 'incredibly difficult, but necessary' and denies the 350 figure; PFL middleweight champ Johnny Eblen says he was retained (MMA Junkie via Yahoo). McKee, now a free agent, says on his stream he wants to 'beat up' Aljamain Sterling (MMA Junkie via Yahoo). Posted as v2 Reel 'Mass Cuts' (McKee vs. Sterling)"
+    "Jan 1 6 PM run: Ali Abdelaziz says nearly 30 of his fighters were released, questions why MVP merged with no clear plan or TV deal and says there are 'serious legal questions'; Bidarian calls the cuts 'incredibly difficult, but necessary' and denies the 350 figure; PFL middleweight champ Johnny Eblen says he was retained (MMA Junkie via Yahoo). McKee, now a free agent, says on his stream he wants to 'beat up' Aljamain Sterling (MMA Junkie via Yahoo). Posted as v2 Reel 'Mass Cuts' (McKee vs. Sterling)",
+    "Jan 1 6 PM run: first render (2027-01-01-1815-mvp-mass-cuts, McKee vs. Sterling) not scheduled: no photo of A.J. McKee found (silhouette). Re-queued as 2027-01-01-1816-mvp-mass-cuts with Jake Paul (left) vs. Sergio Pettis (right)"
    ],
    "sources": [
     "https://sports.yahoo.com/mma/articles/former-bellator-champ-j-mckee-211109167.html",
@@ -86,7 +88,7 @@
    ],
    "posts": [
     {
-     "post": "2027-01-01-1815-mvp-mass-cuts",
+     "post": "2027-01-01-1816-mvp-mass-cuts",
      "kind": "new",
      "format": "reel",
      "style": "v2"
