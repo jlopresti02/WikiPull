@@ -61,6 +61,24 @@
       "SMART",
       "DISASTER"
     ],
-    "question": "Smart or disaster?"
-  }
+    "question": "Smart or disaster?",
+    "left_subject": {
+      "kind": "fighter",
+      "image": "images/jake-paul/cutouts/02-jake-paul-53116882732.png",
+      "credit": "Erik Drost / CC BY 2.0"
+    },
+    "right_subject": {
+      "kind": "fighter",
+      "image": "images/ksi/cutouts/02-ksi2019.png",
+      "credit": "MTV International / CC BY-SA 3.0"
+    }
+  },
+  "subject": {
+    "kind": "fighter",
+    "image": "images/jake-paul/cutouts/02-jake-paul-53116882732.png",
+    "credit": "Erik Drost / CC BY 2.0"
+  },
+  "music": "music/action-sport/01-crystals.mp3",
+  "music_credit": "\"Crystals\" by Professor Kliq / CC BY-SA 3.0",
+  "music_start": 164.0
 }

@@ -1,14 +1,8 @@
-Searching Wikimedia Commons for: Sergio Pettis
-  No file names matched; falling back to looser results.
-  No file names matched; falling back to looser results.
-  No openly licensed images found.
-Done: 0 image(s) saved.
 
-== 2027-01-01-1816-mvp-mass-cuts.json
+== 2027-01-01-1817-mvp-mass-cuts.json
 Image: {'type': 'fighter', 'name': 'Jake Paul', 'file': '02-jake-paul-53116882732'} -> fighter images/jake-paul/cutouts/02-jake-paul-53116882732.png  headline: Mass Cuts
 v2 left: images/jake-paul/cutouts/02-jake-paul-53116882732.png
-$ fetch.py Sergio Pettis --count 5
-v2 right: silhouette
-Music: music/news-intro/03-channeling-power-into-a-new-dimension-intro.mp3 from 168.5s
-Rendered posts/2027-01-01-1816-mvp-mass-cuts/post.png (fighter)
-Rendered posts/2027-01-01-1816-mvp-mass-cuts/reel.mp4 (format v2)
+v2 right: images/ksi/cutouts/02-ksi2019.png
+Music: music/action-sport/01-crystals.mp3 from 164.0s
+Rendered posts/2027-01-01-1817-mvp-mass-cuts/post.png (fighter)
+Rendered posts/2027-01-01-1817-mvp-mass-cuts/reel.mp4 (format v2)
