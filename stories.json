@@ -2,6 +2,24 @@
   "about": "Ledger of every story WWIT MMA News has posted. The hourly run reads this before posting, so the same story is never posted twice unless there is a real update. Newest stories first.",
   "stories": [
     {
+      "id": "misc-jan-2-pm",
+      "title": "Jan 2 1 PM run: no new qualifying stories; nothing held or scheduled",
+      "people": [],
+      "event": null,
+      "first_reported": "2027-01-02",
+      "facts": [
+        "Sweep since 9 AM Jan 2: no new UFC/ONE/PFL booking, title change, major injury/withdrawal or star signing",
+        "Skipped: Liz Carmouche released by MVP MMA (Heavy; part of the already-posted MVP cuts story, no new major fact); Daniel Cormier turns down an RAF offer (Fighters Only; talk); Joe Lopez on Volkanovski split and Makhachev 'fake belt' jab (already skipped at 9 AM); Petroski replaces Urbina at UFC Dallas and Fiziev vs. Ribovics (already logged)",
+        "ONE: nothing new. No new Drive images or Sketch Videos; Metricool queue empty; Jan 2 count 0 of 4; no breaking-news exception",
+        "Reels views (IGRE23): unchanged since 9 AM: 'Mass Cuts' 115, Shaydullaev 147, Makhachev 193, Tsarukyan 'Both Off' 188; flat, no clear recovery"
+      ],
+      "sources": [
+        "https://fightersonly.com/article/ext/94348",
+        "https://www.newsnow.co.uk/h/Sport/MMA/UFC"
+      ],
+      "posts": []
+    },
+    {
       "id": "misc-jan-2-am",
       "title": "Jan 2 9 AM run: no new qualifying stories; nothing held or scheduled",
       "people": [],
